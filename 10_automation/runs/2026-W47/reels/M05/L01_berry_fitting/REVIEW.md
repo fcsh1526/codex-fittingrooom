@@ -1,5 +1,7 @@
 # M05 L01 深莓紅紗裙全身定裝 v1
 
+12/02｜使用者指出已接受的 19.5 秒合併版中段切鏡仍略有卡頓。未指定秒點，12 秒兩支素材的拼接處是可檢視的位置之一，原因尚未確認。下支在運動中保留連續畫格，並以原速檢查接點前後的速度、構圖與聲音。[鞋面進光的運鏡預演](../../M03/velvet_light/REVIEW.md)
+
 ## 11/27 合併版發布核准與 Drive 交付
 
 使用者看過 19.5 秒合併版後回覆「這片可以，放入drive連同文案，可以發IG」。核准對象為本頁窗框接裙襬的 v1 匯出。已原檔交付 [W47 成片](https://drive.google.com/file/d/1O1tyhK8UvyBYDoa_iIl3LFe1hYW4lZtO/view?usp=drivesdk) 與 [IG Reel 文案](https://docs.google.com/document/d/10K7URHFCxFq_4kOAySk-GACDz1lzllw1a6q-vOEAuFs/edit)。兩者均核對位於 [800.Codex IG／2026-W47](https://drive.google.com/drive/folders/1vQhzg7Bih3JcC7Q_iSlNQ7hEStvW-Eax)。影片大小 5,314,243 位元組與本機一致，Google Docs 正文已回讀。IG 狀態為可發布、待手動發文，貼文網址與時間尚無。
