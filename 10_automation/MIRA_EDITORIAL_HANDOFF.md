@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/02｜W47 M03《鞋面進光》接到同鞋進光的修正確認。已從 Grok 原片剪出 10 秒有聲 v2，用同一隻靠窗鞋的轉動呈現絨光，再回全身。[原片、修剪與待審試片](runs/2026-W47/reels/M03/velvet_light/REVIEW.md)
+
 12/02｜B 線中段切鏡略卡已記入[原片審查](runs/2026-W47/reels/M05/L01_berry_fitting/REVIEW.md)。W47 M03《鞋面進光》已完成酒紅絲絨鞋定裝候選與 12 秒連續運鏡預演，待首圖確認後進人物動態。[分鏡與素材](runs/2026-W47/reels/M03/velvet_light/REVIEW.md)
 
 12/01｜本對話聚焦 Reel 製作。使用者肯定 A、B 兩支，尤其喜歡 B 的 19.5 秒合併版。新造型適合用服裝細節做揭曉時，優先參考[窗框成片與下次企劃方法](workflow_audits/2026-11-26_Df6_nBeA1eq/READOUT.md)。
