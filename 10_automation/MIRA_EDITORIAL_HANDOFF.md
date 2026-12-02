@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/02｜W47 M04《轉個身，看褲型》定裝首圖 v1 已確認。19 秒有聲試片完成，從正面轉向青瓷盤，側面讀褲管，屈膝時接回全身。待觀看。[試片與審查紀錄](runs/2026-W47/reels/M04/ceramic_curve/REVIEW.md)
+
 12/02｜《鞋面進光》20 秒有聲 v3 已按使用者指示[封存於本機](runs/2026-W47/reels/M03/velvet_light/REVIEW.md)。新片改用 W47 M04 氣球褲。已完成《轉個身，看褲型》19 秒分鏡與陶器展間定裝首圖 v1，待看圖。[新片分鏡、首圖與素材識別](runs/2026-W47/reels/M04/ceramic_curve/REVIEW.md)
 
 12/02｜使用者已看過《鞋面進光》20 秒 v3，認為影片流暢，並詢問鞋子是否為焦點。[回饋與導演判讀](runs/2026-W47/reels/M03/velvet_light/REVIEW.md)
