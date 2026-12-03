@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/03｜接手先讀[六步製作與換手](../11_skills/mira-reel-director/references/six-steps.md)。每支進行中的片在此留「案名、版本、工作表連結、目前步驟、下一動作」。[Sol 接手練習](workflow_audits/2026-12-03_creative/HANDOFF.md)只驗證交接。書店兩案仍是紙上示範，未指定開拍。鞋案 v6 已收到回饋，無新續拍指示。
+
 12/03｜新片開案已接上[三案選故事、兩案預演與首次試看](../11_skills/mira-reel-director/references/directing-to-edit.md)。[三支抽格回查與暖白褲紙上示範](workflow_audits/2026-12-03_creative/REVIEW.md)記錄依據、限制及接下來怎麼量。W49 週企劃缺席，示範借 W47 M02 造型。鞋案 v6 留在整片回饋階段。
 
 12/03｜使用者指出《鞋面進光》v6 的紅黑色差有趣，後段缺少看點。已回查《窗框》從透光揭曉、裙襬動態到人物收尾的成片編排。[鞋案回饋](runs/2026-W47/reels/M03/velvet_light/REVIEW.md)／[窗框成片選剪](runs/2026-W47/reels/M05/L01_berry_fitting/REVIEW.md)。

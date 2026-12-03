@@ -9,6 +9,8 @@ description: >-
 
 # Mira Reel Director
 
+Use the [six production steps and handoff](references/six-steps.md) in order. On resuming a film, verify the latest scoped evidence and continue from the first unresolved step. Keep the current step, next action and return condition in the film's working sheet. Record any justified exceptions. A change of model does not expand approval.
+
 For each new concept, use the opening section of the [directing workflow](references/directing-to-edit.md) and keep the [director sheet](assets/director-sheet.template.md) or equivalent evidence in the project. Compare distinct audience expectations before choosing shots. Reconsider the story after seeing the material. Show a first cut without giving away its payoff. For a scoped revision, reuse the existing decision and reopen the earliest weak step.
 
 For new films and re-edits, follow [從分鏡到剪輯台](references/directing-to-edit.md). Use the same directing sheet through the timed storyboard, camera blocking, footage selection and rough cut. If the pivotal action fails, revisit what the audience is waiting for before choosing coverage. Use the current film's existing approval scope.

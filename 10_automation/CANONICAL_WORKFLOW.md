@@ -1,5 +1,7 @@
 # Mira Canonical Production Workflow
 
+2026-12-03｜新片及換模型接手依[六步製作與換手](../11_skills/mira-reel-director/references/six-steps.md)。單片工作表頂端保留當前步驟、證據、權限及下一動作，退回時寫明理由。導演與製作可分工，也可由同一模型接續。最新授權以對應版本收據為準。
+
 2026-12-03｜新 Reel 先依[創意選案與試看](../11_skills/mira-reel-director/references/directing-to-edit.md)比較三個不同觀看理由、預演兩案，再選劇本與素材。手動案與週簡報共用[導演工作表](../11_skills/mira-reel-director/assets/director-sheet.template.md)。既有稿接續最近一次決定。首剪先讓觀眾看片再解說，回填哪一拍值得留下及何處失去期待。[實例與檢驗方式](workflow_audits/2026-12-03_creative/REVIEW.md)
 
 2026-11-20｜Reel 的單片企劃、分鏡、運鏡與剪輯依[從分鏡到剪輯台](../11_skills/mira-reel-director/references/directing-to-edit.md)串接。先用關鍵格播放整片節拍，再依實際可用動作重讀當初的觀看期待。缺少揭曉時回到對應分鏡決定重寫或補拍。W47 M01 的 v3 回驗及工作流示範見[案例](workflow_audits/2026-11-20_directing/REVIEW.md)。

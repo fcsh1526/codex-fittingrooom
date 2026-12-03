@@ -66,6 +66,15 @@ class ProductionTests(unittest.TestCase):
             sheet = brief.read_text(encoding='utf-8')
             self.assertIn('先留三案', sheet)
             self.assertIn('先看後說', sheet)
+            self.assertIn('目前步驟', sheet)
+            self.assertIn('有效核准', sheet)
+            self.assertIn('失敗回第幾步', sheet)
+            headings = [s.split('｜')[0] for s in sheet.splitlines()
+                        if s.startswith('### ') and s[4:5].isdigit()]
+            self.assertEqual(headings, [
+                '### 1. 創意發想', '### 2. 導演選案', '### 3. 兩案分鏡預演',
+                '### 4. 正式製作', '### 5. 剪輯再創作', '### 6. 不預告答案的試看與回填',
+            ])
         briefs[0].write_text('已選片並記下理由', encoding='utf-8')
         build(self.root, self.run)
         self.assertEqual(briefs[0].read_text(encoding='utf-8'), '已選片並記下理由')
