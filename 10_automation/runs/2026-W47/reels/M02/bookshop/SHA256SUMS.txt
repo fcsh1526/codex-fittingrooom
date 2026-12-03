@@ -6,3 +6,5 @@ daa108c7b09338fa72df11240f8a98665b637e1f3109a92f5b9e20b5e4e63180  10_automation/
 d164ad9f7e3b4ce1c0febb3558e9210c11fb712b52e2bc6a576c0a300a56a5d9  10_automation/runs/2026-W47/reels/M02/bookshop/03.mp4
 98b77b02383b66be504061410c86e5421f5f4ace40d4d65689fb2ae3b2646f61  10_automation/runs/2026-W47/generated_images/2026-W47-002/looks/2026-W47-002-L01/reel/M02_L01_book_v1.png
 7f788a1836c5620f1ce414408074d121c9fc7019f044c94f7749d9746b523288  10_automation/runs/2026-W47/generated_images/2026-W47-002/looks/2026-W47-002-L01/reel/M02_L01_book_v2.png
+52703243f44171ed849138497e062ec9c0dd1d98f99a5cb4e3d2e0287d08826a  10_automation/runs/2026-W47/generated_images/2026-W47-002/looks/2026-W47-002-L01/reel/M02_L01_blue_book_reaction_v1.png
+7370b5a0ec07eb1caf9e26c53cbf121061a599b0b6ea412a4721b2b888262527  10_automation/runs/2026-W47/generated_images/2026-W47-002/looks/2026-W47-002-L02/reel/M02_L02_blue_book_v1.png
