@@ -34,7 +34,7 @@ class ProductionTests(unittest.TestCase):
             w.writerows(data)
 
     def test_shape_and_counterbalance(self):
-        manifest = json.loads(build(self.root,self.run).read_text())
+        manifest = json.loads(build(self.root,self.run).read_text(encoding='utf-8'))
         self.assertEqual(5,len(manifest['reels']))
         self.assertTrue(all(len(r['views']) == 4 for r in manifest['reels']))
         self.assertTrue(all(r['storyboard'] == [] for r in manifest['reels']))
@@ -49,14 +49,26 @@ class ProductionTests(unittest.TestCase):
 
     def test_rerun_preserves_review_and_schedule(self):
         path = build(self.root,self.run)
-        data = json.loads(path.read_text())
+        data = json.loads(path.read_text(encoding='utf-8'))
         data['reels'][0]['qa']['user_approval']='accepted'
-        path.write_text(json.dumps(data))
+        path.write_text(json.dumps(data), encoding='utf-8')
         schedule = self.run/'reels/four_week_trial.csv'
         schedule.write_text('manually scheduled')
         build(self.root,self.run)
-        self.assertEqual('accepted',json.loads(path.read_text())['reels'][0]['qa']['user_approval'])
+        self.assertEqual('accepted',json.loads(path.read_text(encoding='utf-8'))['reels'][0]['qa']['user_approval'])
         self.assertEqual('manually scheduled',schedule.read_text())
+
+    def test_new_briefs_include_concept_selection_and_preserve_edits(self):
+        folder = build(self.root, self.run).parent
+        briefs = list(folder.glob('*_brief.md'))
+        self.assertEqual(len(briefs), 5)
+        for brief in briefs:
+            sheet = brief.read_text(encoding='utf-8')
+            self.assertIn('先留三案', sheet)
+            self.assertIn('先看後說', sheet)
+        briefs[0].write_text('已選片並記下理由', encoding='utf-8')
+        build(self.root, self.run)
+        self.assertEqual(briefs[0].read_text(encoding='utf-8'), '已選片並記下理由')
 
     def test_cross_model_pair_rejected(self):
         self.looks[0]['model_profile_id']='M02'

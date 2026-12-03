@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/03｜新片開案已接上[三案選故事、兩案預演與首次試看](../11_skills/mira-reel-director/references/directing-to-edit.md)。[三支抽格回查與暖白褲紙上示範](workflow_audits/2026-12-03_creative/REVIEW.md)記錄依據、限制及接下來怎麼量。W49 週企劃缺席，示範借 W47 M02 造型。鞋案 v6 留在整片回饋階段。
+
 12/03｜使用者指出《鞋面進光》v6 的紅黑色差有趣，後段缺少看點。已回查《窗框》從透光揭曉、裙襬動態到人物收尾的成片編排。[鞋案回饋](runs/2026-W47/reels/M03/velvet_light/REVIEW.md)／[窗框成片選剪](runs/2026-W47/reels/M05/L01_berry_fitting/REVIEW.md)。
 
 12/03｜W47 M03《鞋面進光》v5 因桌椅飄移及正面推近退回。v6 以原視線接右側畫外朋友，在固定機位中側身回話、起身往右離場，已比對家具遮擋前後的位置。[24.54 秒試片與檢查](runs/2026-W47/reels/M03/velvet_light/REVIEW.md)

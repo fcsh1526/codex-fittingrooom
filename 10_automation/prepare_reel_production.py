@@ -1,8 +1,12 @@
-"""Build five two-look production records without overwriting editorial work."""
+"""Prepare the weekly look inventory and a directing sheet for each new Reel."""
 import argparse
 import csv
 import json
 from pathlib import Path
+
+
+DIRECTOR_SHEET = (Path(__file__).resolve().parents[1] / "11_skills" /
+                  "mira-reel-director" / "assets" / "director-sheet.template.md")
 
 
 def rows(path):
@@ -86,7 +90,15 @@ def build(root, run):
     for record in records:
         brief = target.parent / f"{record['reel_id']}_brief.md"
         if not brief.exists():
-            brief.write_text(f"# {record['reel_id']}\n\n主題：{record['theme']}\n\n兩套：{' / '.join(record['look_ids'])}\n\n製作資料唯一來源：`production_manifest.json` 中相同 reel_id。\n\n先填觀眾問題、A/B 形式與四個畫面來源，定整支視覺主題後再逐鏡寫分鏡、提示詞版本與實際生成設定。交付影片不烙字；若畫面文字確有必要，另給使用者 Instagram 編輯器手動加字提醒。QA、耗時、成片和發布網址分別記錄；空白不表示通過。\n", encoding='utf-8')
+            sheet = DIRECTOR_SHEET.read_text(encoding='utf-8')
+            brief.write_text(
+                f"# {record['reel_id']}｜{record['theme']}\n\n"
+                f"本週造型素材 {' / '.join(record['look_ids'])}。同一模特兒，依故事決定入片套數。\n\n"
+                "依專案 11_skills/mira-reel-director/references/directing-to-edit.md 開案。"
+                "製作設定、素材核准、品檢、耗時與發布網址回填 production_manifest.json 的同一 reel_id。"
+                "交付乾淨無字版，IG 加字建議另附。\n\n"
+                + sheet.replace('# 單片導演與剪輯工作表', '## 單片導演與剪輯工作表', 1),
+                encoding='utf-8')
     schedule = target.parent / 'four_week_trial.csv'
     if not schedule.exists():
         with schedule.open('w', encoding='utf-8-sig', newline='') as stream:

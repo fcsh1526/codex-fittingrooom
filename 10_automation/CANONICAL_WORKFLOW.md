@@ -1,5 +1,7 @@
 # Mira Canonical Production Workflow
 
+2026-12-03｜新 Reel 先依[創意選案與試看](../11_skills/mira-reel-director/references/directing-to-edit.md)比較三個不同觀看理由、預演兩案，再選劇本與素材。手動案與週簡報共用[導演工作表](../11_skills/mira-reel-director/assets/director-sheet.template.md)。既有稿接續最近一次決定。首剪先讓觀眾看片再解說，回填哪一拍值得留下及何處失去期待。[實例與檢驗方式](workflow_audits/2026-12-03_creative/REVIEW.md)
+
 2026-11-20｜Reel 的單片企劃、分鏡、運鏡與剪輯依[從分鏡到剪輯台](../11_skills/mira-reel-director/references/directing-to-edit.md)串接。先用關鍵格播放整片節拍，再依實際可用動作重讀當初的觀看期待。缺少揭曉時回到對應分鏡決定重寫或補拍。W47 M01 的 v3 回驗及工作流示範見[案例](workflow_audits/2026-11-20_directing/REVIEW.md)。
 
 2026-11-11 使用者明確修正整片導演方向。整體分鏡要有多個有趣、活潑、節奏快且功能不同的鏡頭，連續安排人物反應、動作、景別與服裝看點的發展。三層觀看目的須落實到整片的節拍、期待與回收，逐鏡自然是其中一項檢查。六種既有剪輯方法都可依內容選用及組合，包含左右並排；本次指示取代較早左右比較暫停的範圍。鏡數與秒數依當片設計，保留必要讀衣時間與自然動作因果。
