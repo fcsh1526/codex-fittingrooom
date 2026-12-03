@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/03｜W47 M03《鞋面進光》v5 因桌椅飄移及正面推近退回。v6 以原視線接右側畫外朋友，在固定機位中側身回話、起身往右離場，已比對家具遮擋前後的位置。[24.54 秒試片與檢查](runs/2026-W47/reels/M03/velvet_light/REVIEW.md)
+
 12/03｜W47 M03《鞋面進光》v4 光影段獲「還可以」回饋。依指示續拍起身、露齒笑、朝畫外朋友走出右側，剪成 25.71 秒 v5 待審。[試片與實際接點](runs/2026-W47/reels/M03/velvet_light/REVIEW.md)
 
 12/02｜W47 M04 陶器展間 19 秒版因看點不清及動態褲型膨脹[退件](runs/2026-W47/reels/M04/ceramic_curve/REVIEW.md)。使用者釐清[《窗框》的逐步揭曉與俏皮收尾](runs/2026-W47/reels/M05/L01_berry_fitting/REVIEW.md)。沿用原片完成 M03 [雙鞋色差揭曉 16 秒 v4](runs/2026-W47/reels/M03/velvet_light/REVIEW.md)，待審。
