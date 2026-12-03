@@ -1,0 +1,8 @@
+c2f48139b40772b245c2c8c768bbe55151499687e1b55767c200fe4f013ee52c  10_automation/runs/2026-W47/reels/M02/bookshop/board01.png
+daa108c7b09338fa72df11240f8a98665b637e1f3109a92f5b9e20b5e4e63180  10_automation/runs/2026-W47/reels/M02/bookshop/board02.png
+58e16a0ca7532a3738d0530cd5b0786592bdbeaaffaafaeddcf31faae84b29d0  10_automation/runs/2026-W47/reels/M02/bookshop/board02b.png
+437080409643b14a679a66beecfdad5c7e95a0451fe6c6bbae02ebd43c1af0eb  10_automation/runs/2026-W47/reels/M02/bookshop/01.mp4
+20a1f97f341768224660a893c14779b6fd7f2db783e2daee1716e8652b0d6974  10_automation/runs/2026-W47/reels/M02/bookshop/02.mp4
+d164ad9f7e3b4ce1c0febb3558e9210c11fb712b52e2bc6a576c0a300a56a5d9  10_automation/runs/2026-W47/reels/M02/bookshop/03.mp4
+98b77b02383b66be504061410c86e5421f5f4ace40d4d65689fb2ae3b2646f61  10_automation/runs/2026-W47/generated_images/2026-W47-002/looks/2026-W47-002-L01/reel/M02_L01_book_v1.png
+7f788a1836c5620f1ce414408074d121c9fc7019f044c94f7749d9746b523288  10_automation/runs/2026-W47/generated_images/2026-W47-002/looks/2026-W47-002-L01/reel/M02_L01_book_v2.png
