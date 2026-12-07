@@ -1,5 +1,7 @@
 # W47｜冷暖之間，換一個看得見的細節
 
+12/07 最新｜[快照亭](reels/M01/early_shadow/REVIEW.md)已取得 L4。初版在準備環境時停止，改用筆記本 v2，尚無影片。
+
 12/07 後續｜[快照亭](reels/M01/early_shadow/REVIEW.md)暫停 Grok 等額度重置。雲端試拍工具已備，尚無動態結果。
 
 12/07｜[M01 快照亭](reels/M01/early_shadow/REVIEW.md)已確認 L02 定裝 v2 與故事。出紙測試完成，待網站驗證後開始動態試拍。

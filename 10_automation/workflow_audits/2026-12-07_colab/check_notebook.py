@@ -51,27 +51,51 @@ with tempfile.TemporaryDirectory(dir=ROOT/'tmp') as tmp:
     released=[]
     colab=NS(drive=NS(mount=lambda p:None,flush_and_unmount=lambda:None),
              runtime=NS(unassign=lambda:released.append(1)))
-    torch=NS(float32=1,bfloat16=2,Generator=lambda dev:NS(manual_seed=lambda seed:seed),
+    torch=NS(__version__='2.8.0+cu128',float32=1,bfloat16=2,Generator=lambda dev:NS(manual_seed=lambda seed:seed),
              inference_mode=contextlib.nullcontext,cuda=NS(is_available=lambda:True,is_bf16_supported=lambda:True,
              get_device_properties=lambda n:NS(name='NVIDIA L4',total_memory=22*2**30),max_memory_allocated=lambda:0))
     fake={'google.colab':colab,'IPython.display':NS(display=lambda x:None,Video=lambda *a,**kw:None,Image=lambda **kw:None),
           'torch':torch,'psutil':NS(virtual_memory=lambda:NS(available=45*2**30)),
           'diffusers':NS(WanImageToVideoPipeline=MockPipe,AutoencoderKLWan=MockPipe)}
+    fail_install=True
+    imports_checked=[]
     def dispatch(cmd,**kw):
         if cmd[0]=='ffmpeg': return real_run(cmd,**kw)
-        if cmd[1:3] in (['-m','venv'],['-m','pip']): return
+        assert cmd[0]==sys.executable
+        if cmd[1:4]==['-m','pip','install']:
+            assert Path(cmd[cmd.index('-c')+1]).read_text().strip()=='torch=='+torch.__version__
+            if fail_install:
+                kw['stderr'].write(b'x'*2400+b' https://example.invalid/?key=hidden\nBearer hidden\n'
+                                   b'token=hidden\nhf_hidden\npackage unavailable')
+                raise subprocess.CalledProcessError(1,cmd)
+            return
+        if cmd[1]=='-c':
+            compile(cmd[2],'<imports>','exec')
+            imports_checked.append(True)
+            return
         assert cmd[1]=='-u'
+        assert imports_checked
         with patch.object(sys,'argv',cmd[2:]),patch('importlib.metadata.version',return_value='mock'):
             exec(Path(cmd[2]).read_text(encoding='utf8'),{})
+        assert json.loads(Path(cmd[4]).read_text(encoding='utf8'))['stage']=='decoded'
     with patch.dict(sys.modules,fake),patch('shutil.disk_usage',return_value=NS(free=80*2**30)),patch('subprocess.run',dispatch):
         try: ns['run_once']()
         except RuntimeError as e: assert 'v2' in str(e)
         else: raise AssertionError('wrong source was accepted')
         assert not checked and len(released)==1
         ns['SOURCE_HASH']=ns['digest'](source)
+        try: ns['run_once']()
+        except RuntimeError as e: assert 'package unavailable' in str(e) and 'hidden' not in str(e)
+        else: raise AssertionError('pip failure was ignored')
+        failed=next((folder/'takes').iterdir())
+        failure=json.loads((failed/'receipt.json').read_text(encoding='utf8'))
+        assert failure['status']=='failed' and failure['stage']=='install' and failure['returncode']==1
+        assert len(failure['error'])<=1800 and 'hidden' not in failure['error']
+        assert not checked and not imports_checked and len(released)==2
+        fail_install=False
         ns['run_once']()
-        assert checked==['synthetic'] and len(released)==2
-        dest=next((folder/'takes').iterdir())
+        assert checked==['synthetic'] and len(released)==3
+        dest=next(p for p in (folder/'takes').iterdir() if p!=failed)
         receipt=json.loads((dest/'receipt.json').read_text(encoding='utf8'))
         assert receipt['status']=='saved_for_review'
         assert ns['digest'](dest/'take.mp4')==receipt['video_sha256']
