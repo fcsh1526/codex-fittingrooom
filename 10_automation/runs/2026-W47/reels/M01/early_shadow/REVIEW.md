@@ -1,5 +1,16 @@
 # 試行 02｜《還有一張？》
 
+**12/07 後續｜Grok 額度用盡，等重置。** 使用者詢問 Colab 自行運行影片模型的可行性。維持原故事和已核准定裝 v2。暫停 Grok 驗證與送件。本次只查文件，未切換正式製作工具，未啟動 GPU、上傳或扣點。
+
+### 備用生成方式評估
+
+- [Google AI Pro](https://support.google.com/googleone/answer/14534406?hl=zh-Hant)與 [Colab 說明](https://research.google.com/colaboratory/faq.html)列出符合資格者每月 200 CCU。需查實際分配的 GPU、顯示記憶體、系統記憶體、暫存空間及每小時耗點。外部 API 費用另計。
+- [MiniMax H3](https://huggingface.co/MiniMaxAI/MiniMax-H3)公開權重，採社群授權。要固定起始畫面，選 FL2VA，僅載入該工作需要的元件。[Diffusers 硬體說明](https://huggingface.co/docs/diffusers/main/en/api/pipelines/minimax_h3)列出單張 80 GB 顯卡搭配系統記憶體，或 24–32 GB 顯卡搭配 int8 與分批載入。壓縮後權重仍可能需約 75 GB 主記憶體，另留執行空間和下載空間。採用前核對授權。
+- 資源不足時先評估 [Wan2.2 TI2V 5B](https://github.com/Wan-Video/Wan2.2)，官方有 24 GB 顯卡設定。若要先完成本片，也可評估 [Flow 首圖生成](https://support.google.com/flow/answer/16353334)，額度另計。
+- 建議先試一個短鏡頭。固定原圖、直幅、機位及動作，提領藏笑再放開。比較五官、指尖、領子與拉鍊、簾褶及眼神，分記下載、載入、生成耗時與實際扣點。待有可用鏡頭後再估每段可用素材成本。各模型結果尚未實測。
+
+### 先前接續位置
+
 **12/07｜第 4 步，已核准定裝 v2 及 04 故事，待 Grok 驗證。** 使用者對定裝及故事回覆「ok」，接著指示「繼續」。無須再請看同一張圖。只用 M01_booth_v2.png 試拍，尚未上傳或送出生成。W50 缺週發布結構，本案沿用 W47。尚無成片核准。
 
 Sol 已做[四格相紙出紙鏡頭](strip_live.py)。主對話用[測試剪輯](test_strip.py)將線稿的四次快門放進紙條，沿用配樂。已核對開始、出紙中、出完及片尾四個畫面，第四格最後出現，停留時四格均可見。[05 有聲預演](05.mp4)是本機線稿，正式版要換成動態原片中實際選定的四格。SHA-256 `f780ae0882c1e890aaa931dca4578767f6edb3522577c3c896bfa1ad077d0006`。

@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/07 後續｜[快照亭備用生成評估](runs/2026-W47/reels/M01/early_shadow/REVIEW.md)。Grok 等額度重置，暫停驗證。定裝 v2 與故事已確認。Colab 的 MiniMax H3、Wan 及另用 Flow 均僅評估，尚無動態試拍。
+
 12/07｜[快照亭](runs/2026-W47/reels/M01/early_shadow/REVIEW.md)故事及定裝 v2 已核准。出紙尾鏡已有 05 線稿測試。Grok 顯示人機驗證，尚未送出試拍。通過後直接試提領。W50 尚缺週發布結構，續做 W47 單片。
 
 12/04｜試行 02 [《還有一張？》](runs/2026-W47/reels/M01/early_shadow/REVIEW.md)第 4 步待看圖。W49 缺週企劃，選 W47 M01 L02 深藍立領外套。先看 17 秒有聲線稿 04 和快照亭定裝 v2。確認後先試提領藏笑，尚未送 Grok。
