@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/07 後續｜[快照亭第一次雲端連線](workflow_audits/2026-12-07_colab/README.md)已獲單段試拍同意。尚未取得 L4，沒有試片。接續從一般瀏覽器登入並核對工作階段。
+
 12/07｜[快照亭雲端試拍](workflow_audits/2026-12-07_colab/README.md)已備妥免本機安裝的 Colab 筆記本、私人定裝 v2 及 Flow 提示。先試提領。未啟動 GPU，仍待實測。H3 開放權重有地域限制，暫緩用於全球可見 Reel。
 
 12/07 後續｜[快照亭備用生成評估](runs/2026-W47/reels/M01/early_shadow/REVIEW.md)。Grok 等額度重置，暫停驗證。定裝 v2 與故事已確認。Colab 的 MiniMax H3、Wan 及另用 Flow 均僅評估，尚無動態試拍。
