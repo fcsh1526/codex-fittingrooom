@@ -1,5 +1,7 @@
 # W47｜冷暖之間，換一個看得見的細節
 
+12/07 後續｜[快照亭](reels/M01/early_shadow/REVIEW.md)暫停 Grok 等額度重置。雲端試拍工具已備，尚無動態結果。
+
 12/07｜[M01 快照亭](reels/M01/early_shadow/REVIEW.md)已確認 L02 定裝 v2 與故事。出紙測試完成，待網站驗證後開始動態試拍。
 
 12/04｜M01 L02 新案[《還有一張？》](reels/M01/early_shadow/REVIEW.md)完成兩案預演、快照改稿及聲音。定裝 v2 待看。另案 L01 灰外套版本與核准範圍不變。

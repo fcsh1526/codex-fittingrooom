@@ -1,0 +1,30 @@
+# Mira 雲端試拍選型｜2026-12-07
+
+[快照亭工作表](../../runs/2026-W47/reels/M01/early_shadow/REVIEW.md)已確認第一張定裝。Grok 等額度重置。目標是先交一個能用的提領鏡頭，同時建立免本機安裝、換電腦也能重跑的試拍方式。此處是文件查核、程式準備與離線驗證，尚無實際 GPU 速度、費用或畫質排名。
+
+## 選擇
+
+- 單次趕片先用 [Flow 起始畫格](https://support.google.com/flow/answer/16353334?hl=en)和[同題提示](Flow.txt)。省去環境和權重下載。依當天介面核對模型、直幅、長度、浮水印及扣點。[Flow 額度](https://support.google.com/flow/answer/16526234?hl=en)和 Colab 分開。
+- 要消化 Colab 點數和保留可重現參數，用 [Mira 筆記本](Mira_Wan_Colab.ipynb)試 [Wan2.2 TI2V 5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B-Diffusers/tree/b8fff7315c768468a5333511427288870b2e9635)，模型頁標示 Apache 2.0。選擇依據是可用核准首圖、單卡方案及發布用途。素材、人物、音樂和平台揭露仍按原流程檢查。
+- H3 的視覺效果未在本案比較。[MiniMax 授權](https://huggingface.co/MiniMaxAI/MiniMax-H3/raw/main/LICENSE)第 I、V.4 節限制美國、歐盟、英國與韓國，亦涵蓋輸出使用、散布與展示。附件 A.12 要求公開內容明顯揭露機器生成。一般 Colab 主機位置與全球可見 IG 的地域適用性尚未釐清。取得適用許可或確認代管服務條款前，公開發布線先不採這組權重。這是製作取捨，沒有認定所有 IG 使用都違規。
+
+## 查核 dseditor 及其他做法
+
+查閱 [h3-colab-skill 固定版本](https://github.com/dseditor/h3-colab-skill/tree/8d4bbb18c3a0bc53d0bfcd8a730aa829699f22c2)的介紹、登入和派工程式、遠端執行、工作流組裝、影片圖及排錯。它在本機安裝工具、保存登入狀態、管理遠端工作並收回輸出。借用單次開機共用下載、先檢查成本、存版本和停機的思路。未安裝或執行該專案。Mira 版沒有外部控制服務、公開隧道、常駐本機計時器或貼授權碼步驟，也沒有無人值守派工。瀏覽器需有人起動和授權。
+
+作者另有[直接開 Colab 的版本](https://github.com/dseditor/minimax-h3-colab)。其縮小模型、特定工作流與附加權重改變了資源需求，能解釋為何 L4 有實作案例。桌面專案列過 L4 約 160 秒產出 5 秒 480p 參考影片，這是作者特定配置的單例，不能套到原版、首圖模式或 Wan。[ComfyUI 原生 H3 文件](https://docs.comfy.org/tutorials/video/minimax/minimax-h3)也列出較小的權重及不同首圖與參考圖工作流。之前提到的約 75 GB 主記憶體只適用於 [Diffusers 特定壓縮配置](https://huggingface.co/docs/diffusers/main/en/api/pipelines/minimax_h3)。任何衍生權重另核各自授權。
+
+[Google 台灣方案說明](https://support.google.com/googleone/answer/14534406?hl=zh-Hant)列符合資格的 Pro 每月 200 CCU。作者表中的約 400 點與費率不能當帳戶保證。[Colab FAQ](https://research.google.com/colaboratory/faq.html)說明資源浮動、額度合併及執行限制。操作前讀實際餘額與耗點速度。
+
+## 私人 Drive 與重跑
+
+私人資料夾名為 Mira Colab Studio。定裝 v2、提示和筆記本已放入，逐檔核對 SHA-256 及未共用狀態。私人連結留在交付對話。公開庫保存無輸出、無金鑰的程式和作法。換帳號要先將核准的 M01_booth_v2.png 放入「我的雲端硬碟」下同名目錄。不要公開含預覽或登入資訊的副本。
+
+1. 用同帳號在 Colab 開啟私人筆記本，或從 [GitHub 版本開啟](https://colab.research.google.com/github/fcsh1526/codex-fittingrooom/blob/main/10_automation/workflow_audits/2026-12-07_colab/Mira_Wan_Colab.ipynb)。先看說明，再選專屬 L4、高 RAM，勾 start_one_take 後執行。按 Google 提示授權掛載 Drive，這會讓執行階段可讀寫雲端硬碟。程式指定讀取核准檔及寫入本次輸出，模型在 VM 執行。套件站和 Hugging Face 供下載，未將照片送進外部生成 API。
+2. [Wan 官方](https://github.com/Wan-Video/Wan2.2)有 24 GB 顯卡方案。Mira 使用 [Diffusers 的首圖管線](https://github.com/huggingface/diffusers/blob/v0.36.0/src/diffusers/pipelines/wan/pipeline_wan_i2v.py)和分批載入，預留 30 GiB 可用 RAM、45 GiB 初始磁碟，僅接受 L4。這些是本筆記本保守起點，尚待測量。第一次下載約 34 GB。預設一段 121 格、24 fps、480 × 864、30 步。全尺寸模式為 704 × 1280、50 步。交付剪輯再按 9:16 核對。
+3. 每次建立 takes 下的新目錄，存 take.mp4、review.jpg、receipt.json。安裝與生成共 60 分鐘逾時，包含下載。授權、排隊、寫回等時間另計。預設嘗試釋放專屬執行階段。瀏覽器中斷、寫回失敗、意外停止都須查看「管理工作階段」。要連拍才保留 GPU，同次可重用下載快取。關閉後下次重新下載。
+4. [離線測試](check_notebook.py)用假 GPU、假 Drive、代用畫格及真 FFmpeg，驗證預設不送件、機型和容量檢查、錯圖拒收、編解碼、六格抽樣、收據與釋放呼叫。沒有實測 Colab 套件安裝、掛載、模型推論、實際釋放或扣點。已核對私人初版筆記本 SHA-256 為 aa0c25a94ed3ef8b7b2d033ddf2d5b79074623def019844af5e012cb371a794a。
+
+## 決定是否繼續
+
+第一輪每條實測路線各取一段提領。保持同圖、機位、動作和無字，分記實際秒數及解析度。先看眼神與衣領動作，再查臉、手、拉鍊、鞋和簾褶。記每輪前後餘額、等待時間、可剪秒數與退件原因。各自計算包含失敗在內的耗點除以可用秒數，零可用時記失敗。不同種類點數分開，跨服務比較等候時間、可用秒數及是否需額外付費。首鏡可用才排後續。
