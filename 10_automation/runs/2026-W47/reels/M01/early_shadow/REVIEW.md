@@ -1,5 +1,15 @@
 # 試行 02｜《還有一張？》
 
+**12/07｜第 4 步，已核准定裝 v2 及 04 故事，待 Grok 驗證。** 使用者對定裝及故事回覆「ok」，接著指示「繼續」。無須再請看同一張圖。只用 M01_booth_v2.png 試拍，尚未上傳或送出生成。W50 缺週發布結構，本案沿用 W47。尚無成片核准。
+
+Sol 已做[四格相紙出紙鏡頭](strip_live.py)。主對話用[測試剪輯](test_strip.py)將線稿的四次快門放進紙條，沿用配樂。已核對開始、出紙中、出完及片尾四個畫面，第四格最後出現，停留時四格均可見。[05 有聲預演](05.mp4)是本機線稿，正式版要換成動態原片中實際選定的四格。SHA-256 `f780ae0882c1e890aaa931dca4578767f6edb3522577c3c896bfa1ad077d0006`。
+
+下一步在 Grok Imagine 完成人機驗證後，以 720p、6 秒、關閉音訊試一次提領。先檢查自然遮嘴和手指，再決定是否延續靠近鏡頭。預定提示如下。
+
+> A single continuous live-action fashion shot in a vintage photo booth. Fixed full-length camera, same woman and exact outfit. With both hands already holding the navy collar, she playfully tucks her chin down and draws the two collar edges together just enough to hide her smile. Her eyes crinkle with restrained amusement looking straight into the lens. Hold the peek for one beat. She then lifts her chin, lets the collar fall open to its original shape, releases it and lowers both arms naturally to her sides. She tries to compose a serious expression for the next photo, then breaks into a warm genuine smile. Natural real-time movement. Feet stay planted. Preserve zipper height, ivory top, hands, curtain folds, door frame and lighting throughout. No talking, no flashes, no cuts, no camera movement, no text.
+
+### 初次送看
+
 2026-12-04，第 4 步待看圖。請先看 [04 有聲線稿](04.mp4)和[定裝 v2](../../../generated_images/2026-W47-001/looks/2026-W47-001-L02/reel/M01_booth_v2.png)。導演選快照故事，目錄沿用競案時的暫名。M01 v4 身份已核准，新圖、劇本和成片尚無使用者回饋。本輪兩次靜態生成，Grok 零次。確認 v2 後先試抿笑、收下巴、提領再鬆開。只要看到嘴角被領邊短暫擋住且眼睛仍在笑即可。不要拉長衣領。下一位可直接照下表接手。
 
 ## 1–3｜競案與試看
