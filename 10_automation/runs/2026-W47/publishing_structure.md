@@ -1,5 +1,7 @@
 # W47｜冷暖之間，換一個看得見的細節
 
+12/08 接續｜[快照亭](reels/M01/early_shadow/REVIEW.md)回到 Grok 試拍。Colab 暫停，日後另測。
+
 12/08 最新｜[快照亭](reels/M01/early_shadow/REVIEW.md)已備妥 v4，支援標準 RAM 的試拍設定，待實機驗證。
 
 12/08｜[快照亭](reels/M01/early_shadow/REVIEW.md)接續原定裝與故事，Colab v3 先測 T4。
