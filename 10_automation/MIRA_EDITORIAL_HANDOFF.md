@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/08 最新｜[《還有一張？》第一鏡](runs/2026-W47/reels/M01/early_shadow/REVIEW.md)已取回 Grok 原片。提領、裝正經和笑開均可辨認。下一步核對原速節奏與第二拍接點，勿重送第一鏡。
+
 12/08 接續｜使用者暫停 Colab 實驗，回到 Mira 六步製作及 Grok Imagine。[《還有一張？》](runs/2026-W47/reels/M01/early_shadow/REVIEW.md)從第 4 步接續，沿用已核准的故事 04 和定裝 v2，先試提領藏笑。仍用內建瀏覽器，避免操作本機桌面。
 
 12/08 最新｜[快照亭 Colab v4](workflow_audits/2026-12-07_colab/README.md)已加入標準 RAM 的 T4 試拍流程。離線檢查通過，依使用者指示暫停瀏覽器和 GPU，未實機生成。
