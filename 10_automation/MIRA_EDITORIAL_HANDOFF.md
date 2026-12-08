@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/08 最新｜[快照亭 Colab v4](workflow_audits/2026-12-07_colab/README.md)已加入標準 RAM 的 T4 試拍流程。離線檢查通過，依使用者指示暫停瀏覽器和 GPU，未實機生成。
+
 12/08｜[快照亭 Colab v3](workflow_audits/2026-12-07_colab/README.md)解除 L4 限制，優先以可取得的 T4 試拍。使用內建瀏覽器，交次級模型處理製作與判讀。接續 W47，日曆週 W50 尚無發布結構。
 
 12/07 最新｜[快照亭首跑與修正 v2](workflow_audits/2026-12-07_colab/README.md)。Chrome 已分配 L4 並掛載 Drive，建立 Python 環境失敗，沒有影片。已更新私人筆記本，接續用 v2。
