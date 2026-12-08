@@ -1,12 +1,20 @@
 # Mira 雲端試拍選型｜2026-12-07
 
+## 12/08 依實際 GPU 調整試拍
+
+使用者昨日排隊後只有 T4 可用。舊版即使在 Colab 選到 T4，也會因程式檢查 L4 名稱和 BF16 而提早退出。v2 曾送出排隊，原 Chrome 已由使用者關閉。12/08 查核時 Drive 只有初版失敗收據，無法確定 v2 停在哪一步。這次接續 W47 快照亭，保留核准定裝、提領藏笑的動作和單次試拍範圍。
+
+v3 預選 T4，使用者可在 Colab 改選可用的 GPU。程式依實際能力和記憶體調整，不自動升級機型或購點。先確認帳戶沒有同一鏡頭在執行。分別記錄硬體取得、雲端硬碟掛載、權重載入成功、開始推論、寫回影片及原速審查。單看模型名稱或排隊狀態無法判定已載入。其他專案的 [T4 實驗](https://github.com/unslothai/unsloth/pull/12476)使用不同環境及短片規格，本案另行驗證。
+
+使用者希望節省主模型用量。優先交由次級模型負責程式、測試、操作判斷與收據判讀，瀏覽器僅用對話內建分頁，不操作本機桌面。這次 Sol 和 Terra 子代理均未取得內建分頁，主對話僅轉接必要操作。能從 Drive 查核時優先讀簡短狀態。若 Google 要求授權，交由使用者在 Google 畫面完成。以下 12/07 記錄保留當時設定。
+
 ## Chrome 首跑與修正 v2
 
 12/07 後續已取得 L4。先前顯示「正在分配」時尚無可見工作階段，不能由此認定無法連線。一般 Chrome 中的首次執行已通過硬體、編碼、Drive 掛載與核准圖雜湊檢查。Python 3.13.16、L4 顯示記憶體 22 GiB、可用 RAM 50.85 GiB、磁碟 235.58 GiB。
 
 私人 takes/20261207T072807Z_ffa9c1 只有失敗收據。36.1 秒是程式執行到失敗的時間。Colab 畫面顯示建立 venv 的子程序回傳 1，底層訊息未保存。未下載模型或生成影片，無從判斷表演與成本。GPU 已釋放，另開的 CPU 連線測試也已結束，確認零作用中工作階段。帳戶餘額變化混合不同機型且可能延遲，不當作單片成本。
 
-[筆記本 v2](Mira_Wan_Colab.ipynb) 已在原私人 Drive 檔更新並逐位元核對。只用專屬 Colab 暫時機器，沿用其 Python 和 Torch，另開處理程序驗證套件再載入模型。補上各階段、失敗摘要及釋放測試。保持 L4、定裝 v2、原動作、種子與規格。離線檢查通過，實際試片待核對。若原分頁還顯示舊版，重新載入並確認標題 v2，勿直接重跑舊程式。
+[當時的筆記本 v2](https://github.com/fcsh1526/codex-fittingrooom/blob/fa8fe3c/10_automation/workflow_audits/2026-12-07_colab/Mira_Wan_Colab.ipynb) 已在原私人 Drive 檔更新並逐位元核對。只用專屬 Colab 暫時機器，沿用其 Python 和 Torch，另開處理程序驗證套件再載入模型。補上各階段、失敗摘要及釋放測試。保持 L4、定裝 v2、原動作、種子與規格。離線檢查通過，實際試片待核對。若原分頁還顯示舊版，重新載入並確認標題 v2，勿直接重跑舊程式。
 
 ## 第一次連線紀錄
 
@@ -32,12 +40,19 @@
 
 ## 私人 Drive 與重跑
 
+| v3 自動模式 | 畫面與步數 | 執行方式 |
+|---|---|---|
+| 可用顯示記憶體 10 至不足 20 GiB，如一般 T4 | 288 × 512，12 步 | 先在 CPU 處理文字，再分批將模型移入 GPU |
+| 可用顯示記憶體至少 20 GiB | 480 × 864，30 步 | 支援原生 BF16 時依模型切換 CPU 與 GPU，否則沿用分批方式 |
+
+兩者皆為 121 格、24 fps，約 5 秒。仍須通過運算能力、系統 RAM、磁碟及實際運算檢查。低記憶體版先看流程及動作，勿把預覽畫質當正式成片。權重只快取在本次雲端機器，釋放後須重新下載。
+
 私人資料夾名為 Mira Colab Studio。定裝 v2、提示和筆記本已放入，逐檔核對 SHA-256 及未共用狀態。私人連結留在交付對話。公開庫保存無輸出、無金鑰的程式和作法。換帳號要先將核准的 M01_booth_v2.png 放入「我的雲端硬碟」下同名目錄。不要公開含預覽或登入資訊的副本。
 
-1. 用同帳號在 Colab 開啟私人筆記本，或從 [GitHub 版本開啟](https://colab.research.google.com/github/fcsh1526/codex-fittingrooom/blob/main/10_automation/workflow_audits/2026-12-07_colab/Mira_Wan_Colab.ipynb)。先看說明，再選專屬 L4、高 RAM，勾 start_one_take 後執行。按 Google 提示授權掛載 Drive，這會讓執行階段可讀寫雲端硬碟。程式指定讀取核准檔及寫入本次輸出，模型在 VM 執行。套件站和 Hugging Face 供下載，未將照片送進外部生成 API。
-2. [Wan 官方](https://github.com/Wan-Video/Wan2.2)有 24 GB 顯卡方案。Mira 使用 [Diffusers 的首圖管線](https://github.com/huggingface/diffusers/blob/v0.36.0/src/diffusers/pipelines/wan/pipeline_wan_i2v.py)和分批載入，預留 30 GiB 可用 RAM、45 GiB 初始磁碟，僅接受 L4。這些是本筆記本保守起點，尚待測量。第一次下載約 34 GB。預設一段 121 格、24 fps、480 × 864、30 步。全尺寸模式為 704 × 1280、50 步。交付剪輯再按 9:16 核對。
+1. 用同帳號在 Colab 開啟私人筆記本，或從 [GitHub 版本開啟](https://colab.research.google.com/github/fcsh1526/codex-fittingrooom/blob/main/10_automation/workflow_audits/2026-12-07_colab/Mira_Wan_Colab.ipynb)。確認標題 v3，在專屬工作階段選可用 GPU，開啟大量 RAM（若可選），勾 start_one_take 後執行一次。按 Google 提示授權掛載 Drive，這會讓執行階段可讀寫雲端硬碟。程式指定讀取核准檔及寫入本次輸出，模型在 VM 執行。套件站和 Hugging Face 供下載，未將照片送進外部生成 API。
+2. [Wan 官方](https://github.com/Wan-Video/Wan2.2)有 24 GB 顯卡方案。Mira 使用 [Diffusers 的首圖管線](https://github.com/huggingface/diffusers/blob/v0.36.0/src/diffusers/pipelines/wan/pipeline_wan_i2v.py)，由[試拍筆記本](Mira_Wan_Colab.ipynb)檢查實際資源。第一次需下載約 34 GB。T4 先測較小的直幅預覽，較大顯卡可保留原草稿規格。實際畫幅與步數見各次收據。
 3. 每次建立 takes 下的新目錄，存 take.mp4、review.jpg、receipt.json。安裝與生成共 60 分鐘逾時，包含下載。授權、排隊、寫回等時間另計。預設嘗試釋放專屬執行階段。瀏覽器中斷、寫回失敗、意外停止都須查看「管理工作階段」。要連拍才保留 GPU，同次可重用下載快取。關閉後下次重新下載。
-4. [離線測試](check_notebook.py)用假 GPU、假 Drive、代用畫格及真 FFmpeg，驗證預設不送件、機型和容量檢查、錯圖拒收、編解碼、六格抽樣、收據與釋放呼叫。沒有實測 Colab 套件安裝、掛載、模型推論、實際釋放或扣點。已核對私人初版筆記本 SHA-256 為 aa0c25a94ed3ef8b7b2d033ddf2d5b79074623def019844af5e012cb371a794a。
+4. [離線測試](check_notebook.py)用假 GPU、假 Drive、代用畫格及真 FFmpeg，驗證預設不送件、機型和容量檢查、錯圖拒收、編解碼、六格抽樣、收據與釋放呼叫。離線結果無法證明實機能成功載入或生成。
 
 ## 決定是否繼續
 

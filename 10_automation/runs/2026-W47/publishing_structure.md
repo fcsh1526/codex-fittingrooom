@@ -1,5 +1,7 @@
 # W47｜冷暖之間，換一個看得見的細節
 
+12/08｜[快照亭](reels/M01/early_shadow/REVIEW.md)接續原定裝與故事，Colab v3 先測 T4。
+
 12/07 最新｜[快照亭](reels/M01/early_shadow/REVIEW.md)已取得 L4。初版在準備環境時停止，改用筆記本 v2，尚無影片。
 
 12/07 後續｜[快照亭](reels/M01/early_shadow/REVIEW.md)暫停 Grok 等額度重置。雲端試拍工具已備，尚無動態結果。
