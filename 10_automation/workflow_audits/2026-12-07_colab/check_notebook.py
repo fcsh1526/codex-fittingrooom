@@ -93,19 +93,23 @@ class MockVAE:
 
 
 class MockTransformer:
+    def __init__(self, dtype):
+        self.dtype = dtype
+        self.config = NS(image_dim=None)
+
     @classmethod
     def from_pretrained(cls, path, **kwargs):
         assert path.name == 'transformer' and kwargs['use_safetensors']
         assert kwargs['local_files_only'] and kwargs['low_cpu_mem_usage']
-        obj = cls()
-        obj.dtype = kwargs['torch_dtype']
-        obj.config = NS(image_dim=None)
-        return obj
+        return cls(kwargs['torch_dtype'])
 
     def enable_group_offload(self, **kwargs):
         assert kwargs == dict(onload_device='cuda:0', offload_device='cpu',
                               offload_type='block_level', num_blocks_per_group=4)
         self.execution_device = kwargs['onload_device']
+
+    def set_attention_backend(self, name):
+        self.attention_backend = name
 
 
 def check_runs(ns, root):
@@ -138,7 +142,7 @@ def check_runs(ns, root):
             assert snapshot.name == ns['REVISION'] and kwargs['vae'].tiled
             assert kwargs['use_safetensors'] and kwargs['local_files_only'] and kwargs['low_cpu_mem_usage']
             assert kwargs['torch_dtype'] == 'bfloat16'
-            transformer = NS(dtype=kwargs['torch_dtype'], config=NS(image_dim=None))
+            transformer = MockTransformer(kwargs['torch_dtype'])
             return cls(None, object(), kwargs['vae'], None, transformer, kwargs['expand_timesteps'])
 
         def encode_prompt(self, **kwargs):
@@ -156,6 +160,7 @@ def check_runs(ns, root):
             prior = read_receipt()
             assert prior['stage'] == 'generating' and prior['model_loaded']
             assert prior['load_seconds'] >= 0 and prior['denoise_steps_done'] == 0
+            assert prior['transformer_attention_backend'] == self.transformer.attention_backend
             assert kwargs['num_frames'] == 121 and kwargs['guidance_scale'] == 5
             assert kwargs['output_type'] == 'np' and self.vae.tiled and self._execution_device == 'cuda:0'
             profile = prior['quality']
@@ -163,6 +168,7 @@ def check_runs(ns, root):
                 assert kwargs['image'].size == (288, 512) and kwargs['num_inference_steps'] == 12
                 assert 'prompt' not in kwargs and 'negative_prompt' not in kwargs
                 assert self.text_encoder is None and self.vae.device == 'cuda:0'
+                assert self.transformer.attention_backend == '_native_efficient'
                 for key in ('prompt_embeds', 'negative_prompt_embeds'):
                     tensor = kwargs[key]
                     assert tensor.dtype == 'float16' and tensor.device == 'cuda:0'
@@ -171,6 +177,7 @@ def check_runs(ns, root):
                 assert kwargs['num_inference_steps'] == 30
                 assert kwargs['prompt'] == ns['PROMPT'] and kwargs['negative_prompt'] == ns['NEGATIVE']
                 assert self.text_encoder is not None and 'prompt_embeds' not in kwargs
+                assert self.transformer.attention_backend == '_native_flash'
             attempts.append(profile)
             for step in range(kwargs['num_inference_steps']):
                 latent = MockTensor(finite=(state.fail != 'nonfinite' or step == 0))
