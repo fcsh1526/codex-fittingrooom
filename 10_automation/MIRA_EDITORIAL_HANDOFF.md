@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/09 最新｜[快照亭前三張有聲預覽](runs/2026-W47/reels/M01/early_shadow/REVIEW.md)已完成。v6 已獲同意並試拍一次。勿重送第二鏡。第四聲反應及出紙待製。
+
 12/09 最新｜[快照亭](runs/2026-W47/reels/M01/early_shadow/REVIEW.md)調色已確認。全身 v6 傳至 Grok 待明確同意。第二鏡尚未送件。
 
 12/09 接續｜[快照亭膚色修正](runs/2026-W47/reels/M01/early_shadow/REVIEW.md)已出調色預覽，待看全身與膚色。未送第二鏡。
