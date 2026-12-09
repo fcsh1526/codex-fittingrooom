@@ -1,5 +1,17 @@
 # 試行 02｜《還有一張？》
 
+## 12/09｜《還有一張？》完整初剪 v1
+
+使用者對前三張回覆「很好，繼續」。本次續接原近景，未另傳圖片。Grok 原片選單的「擴展」可續拍，「擴展影片」播放器按鈕只放大預覽。較長提示嘗試後未見可用成品，扣點未知。短提示得到[十二秒延長版](https://grok.com/imagine/post/b25d164d-709d-426c-9818-09d5a37d05e4?conversation=84f66595-f926-4365-9ee5-d2205cb5f4d2)。頁面曾延遲顯示新縮圖，應先查作品時長及歷史再決定是否重送。
+
+> Same locked booth camera, same woman and warm light. Her smile relaxes. Thinking the photos are done, she tips her head sideways and leans closer to inspect the lens. A tiny light catches her attention. Still leaning in, she raises her eyebrows and parts her lips in a surprised little O, then laughs. Keep her face visible, hands down, no cut, no flash, no text.
+
+表演只有輕微靠近和抿嘴，沒有明顯驚訝。採用第四聲無倒數、隨後笑開的反應。是否看得出「以為結束」待真人回饋。前三聲有提示音，第三聲後兩音收束。第 221 格突發快門，第 270 格切至模擬出紙口。四張取自同一批畫面，依序為前三張預覽格 48、105、154 和延長原片格 209 經調色。第四張裁得最近，最後從上方出現。保留出完後約 1.86 秒供閱讀。出紙口為製作的動畫，沒有另拍實景。
+
+[重製剪輯、聲音及取格](booth_finish.py)讀取 wide01/three_photos.mp4 與 fourth/extended.mp4，使用 [strip_live.py](strip_live.py)。延長原片 289 格，SHA-256 a0a07af5f583de2f4be3e46cb3fdfe4a259cb24b9d532cd481a034585e62e267。只取格 145–257 接在預覽格 156 後。相紙另存 fourth/four_prints.png。
+
+本機 fourth/one_more_v1.mp4 為 16.25 秒、720 × 1280、24 fps、H.264、48 kHz AAC 立體聲。SHA-256 9c5e6dd39949280a84a54326c27c18b37d921a000e7568c372e8033367b2a3ae。已完整解碼 390 格，音峰 −3.9 dB。檢視延長段表情、兩段接點、第四聲前後和出紙順序抽格。未完成全段一倍速視聽驗收。完整初剪待使用者回饋，未交付 Drive 或發布。Git 僅同步文字和程式，媒體留本機。
+
 ## 12/09｜全身已取回，前三張有聲預覽
 
 使用者明確回覆「同意」採用 v6 並上傳 Grok 製作第二鏡，隨後指示繼續。先前待授權狀態解除。主對話使用內建瀏覽器，依下方英文提示送件一次。[作品](https://grok.com/imagine/post/67ad17d1-9bd8-4014-b8bb-de4c9208f3f6?conversation=657ef4e5-5629-45ff-ba38-a4ef65c1dbcc)。本機 wide01/wide.mp4 為 704 × 1248、24 fps、145 格、6.04 秒無聲。SHA-256 b62ec344472ec2449ace360dbd9910b998de61f7986927a471cf18a78fcef42a。
