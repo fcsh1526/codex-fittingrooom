@@ -1,5 +1,17 @@
 # 試行 02｜《還有一張？》
 
+## 12/09｜膚色連戲修正，待看預覽
+
+使用者指出臉似乎變黑。取額頭中央及左右臉頰小區域，按 RGB 加權估算畫面亮度（0–255），用於同片比較。角度、陰影及取樣位置會影響結果。v4 約 187、192、194。take02 第 0 格接近，放領前及 v6 原圖已較暗，舊預覽全身約 174、180、178。剪接輸出只占部分差異。往後檢查臉部時一併比較起始圖、動作後和成片輸出的膚色，避免只看五官與構圖。
+
+本機 take02/wide_cut_tone_v2_24.mp4 及 tone_final.jpg。保留原圖與原片。近景逐漸增加調色強度，全身沿用亮部曲線，稍減黃褐感，暗部盡量維持。這是整鏡調色，衣服亮處、手和背景也會受影響。全身抽格約 188、193、191，近景末段略亮。720 × 1280、24 fps、95 格、3.96 秒無聲。全段解碼及抽格檢查完成，未驗完整原速。SHA-256 35562ebbd685474b7025996c057df3432125b6a2df0ab1d8eddc4334d249f9c9。未生成新動態。全身仍為靜圖，待看調色與造型。正式動態到位後重新取樣，勿重複套色。
+
+重製指令（專案根目錄）
+
+```powershell
+& ./openmontage/.local/bin/ffmpeg.exe -loglevel error -i 10_automation/runs/2026-W47/reels/M01/early_shadow/take02/collar.mp4 -loop 1 -framerate 24 -i 10_automation/runs/2026-W47/generated_images/2026-W47-001/looks/2026-W47-001-L02/reel/M01_booth_v6_candidate.png -filter_complex "[0:v:0]trim=start_frame=40:end_frame=91,setpts=PTS-STARTPTS,scale=720:1280:in_color_matrix=bt709,format=gbrp,setsar=1,split[n0][n1];[n1]curves=r='0/0 0.28/0.28 0.58/0.61 0.82/0.856 1/1':g='0/0 0.25/0.25 0.52/0.567 0.69/0.745 1/1':b='0/0 0.25/0.25 0.52/0.575 0.65/0.713 1/1'[ng];[n0][ng]blend=all_expr='A+(B-A)*min(1,0.45+N/40)',fade=t=out:s=49:n=2:color=white,format=gbrp[a];[1:v]crop=756:1344:92:104,scale=720:1280,format=gbrp,setsar=1,trim=end_frame=44,setpts=PTS-STARTPTS,curves=r='0/0 0.28/0.28 0.58/0.61 0.82/0.856 1/1':g='0/0 0.25/0.25 0.52/0.567 0.69/0.745 1/1':b='0/0 0.25/0.25 0.52/0.575 0.65/0.713 1/1',fade=t=in:s=0:n=3:color=white,format=gbrp[b];[a][b]concat=n=2:v=1:a=0,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p[v]" -map "[v]" -an -r 24 -fps_mode cfr -c:v libx264 -crf 16 -color_primaries bt709 -color_trc bt709 -colorspace bt709 -color_range tv -movflags +faststart 10_automation/runs/2026-W47/reels/M01/early_shadow/take02/wide_cut_tone_v2_24.mp4
+```
+
 ## 12/09｜從放領前切到全身
 
 使用者回覆「dk3u3」，按注音暫讀為「可以」，保留 take02 近景。未擴及全身、成片或發布。以第 90 格（3.75 秒，從 0 起算）為動作參照，接[全身 v6 候選](../../../generated_images/2026-W47-001/looks/2026-W47-001-L02/reel/REVIEW.md)。雙手高低及領型可接，微笑略收，待使用者看圖。

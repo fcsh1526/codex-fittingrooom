@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/09 接續｜[快照亭膚色修正](runs/2026-W47/reels/M01/early_shadow/REVIEW.md)已出調色預覽，待看全身與膚色。未送第二鏡。
+
 12/09 接續｜[快照亭全身接鏡](runs/2026-W47/reels/M01/early_shadow/REVIEW.md)已做閃光剪接預覽。近景暫留，全身 v6 待看圖，尚未生成第二鏡動態。
 
 12/09 最新｜[快照亭 take02](runs/2026-W47/reels/M01/early_shadow/REVIEW.md)已用核准 v4 試拍一次。保留近景候選，勿重送。中段像手貼臉，尾笑短，待看動態。
