@@ -1,5 +1,16 @@
 # 快照亭靜態生成紀錄
 
+## 12/09｜全身接鏡
+
+v5 依序參照 take02/release90.png、快照亭 v4、M01_start_v4_full.png。M01_booth_v5_candidate.png SHA-256 76a254f5f9125d8ad7bff3d716a9a3b0b6f439dc34492d40b416a2dcbe563ff3。
+
+Make a single native 9:16 full-length fashion photograph. This is a continuity edit to image 1, the exact moment just before the woman releases both collar edges. Pull back on the same straight-on axis to show her entire outfit. Preserve the exact person, face, barely smiling closed lips, relaxed level gaze into the camera, low tied hair and loose strands, asymmetric hand heights and real finger grips of image 1. Use image 2 as high-resolution facial and garment detail for that same woman, image 3 only for her natural adult body proportions and face. No change to the action, head angle or light. Her hand on viewer left is slightly higher. Keep both dark cuff buttons, turned-up navy collar, off-white crewneck, single small silver zipper pull at mid chest, identical matte midnight navy twill and long sleeves. Complete her straight, slightly boxy hip-length jacket with a clean plain hem and subtle slanted welt pockets. Charcoal grey ankle-length straight tailored trousers with fine front creases, tiny sliver of ankle, matching polished black low lace-up Derby shoes, plain rounded toes. No bag. Natural relaxed stance with viewer-left shoe slightly forward, weight resting on other foot. Anatomically proportioned head, shoulders, torso and legs.
+The same deep wine-red pleated velvet photo booth curtain as image 1 fills the background and ends just above a worn dark russet linoleum floor. Very narrow ivory enamel booth jambs with slim metal trim at the extreme left and right. No other objects. Soft even frontal photo booth light, accurate warm skin and true dark navy. Full crown to both soles, person centered occupying about 82 percent of frame height, 8 percent headroom, 10 percent clear floor below nearest shoe. Real editorial photograph, natural face detail at full length. No inset, lettering, watermark, flash overlay, border, collage or graphic.
+
+v6 依序參照快照亭 v5、v4。M01_booth_v6_candidate.png SHA-256 6b7e10eb25fe2c69510bd10d5a4d521ca60e814146765ac5a233c70eb8068217。
+
+Outpaint image 1 on all four sides. Return a single 9:16 photograph. The only change is framing: show the SAME entire image 1 smaller, centered inside a wider view. Make her substantially smaller in frame. Her crown must be 10% down from the top and her nearest shoe must end at 88% down the frame, leaving a generous visible strip of rust brown floor below both shoes, about one full head of floor. Extend the real room naturally around her: more burgundy curtain inside, narrow ivory jambs and a little ivory booth wall at the sides, additional worn russet floor at bottom. Preserve exactly her existing face, natural body proportions, closed-mouth soft smile, hair, direct level gaze, hand heights and grip, cuff buttons, zipper, navy jacket, trousers, stance with viewer-right shoe nearer, both black Derby shoes, lighting and perspective from image 1. Reference 2 is the approved high-resolution face of this same woman to retain her exact features. Keep the gesture and outfit of image 1. No graphic borders, no words, no new objects or inserts.
+
 ## 2026-12-09｜近景候選
 
 按順序使用 M01_start_v4_full.png、M01_start_v4_face.png。只有快照亭 v3 另附 M01_booth_v2.png。內建影像生成各一次。原圖本機保存。
