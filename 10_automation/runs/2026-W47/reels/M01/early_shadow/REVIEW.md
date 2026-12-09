@@ -1,5 +1,21 @@
 # 試行 02｜《還有一張？》
 
+## 12/09｜take02 近景已取回
+
+以核准 v4 及下方提示送 Grok 一次。[作品](https://grok.com/imagine/post/1be7f9af-a9d9-4781-a787-df8fc6c01a70?conversation=84f66595-f926-4365-9ee5-d2205cb5f4d2)。Sol 無法連到主對話的內建瀏覽器，由主對話在內建瀏覽器完成。無本機桌面操作。原檔 take02/collar.mp4，SHA-256 88ca5ac4522c6dff702864673d0a4a1579d25dd8fa31536909d478232e6cb0a3。H.264、704 × 1248、24 fps、145 格、6.04 秒、無音軌。原片和對照圖留本機。
+
+全段解碼完成。已看 24 格時間表 review.jpg 及 faces.jpg 的原圖與第 0、72、110、144 格局部。播放器一倍速連續擷取中斷，未完成全段原速驗收。抽格中起始與放手後較接近 v4，紅簾和拉鍊穩定。約 2.5–3.5 秒低頭上望，畫面左手貼頰，領角沒有明顯遮住笑，不能宣稱遮嘴後身份已驗證。約 4.25 秒放手後仍微笑，5.5 秒後才笑開。
+
+導演保留近景候選，動態尚待使用者看過。可從約 1.7 秒起剪，縮短貼頰停留，快門後接同造型全身。若堅持藏笑，改設計起始姿態使領口靠近嘴角，勿拉長布料或照原提示重送。第四聲偷偷拍到的反應仍需另拍。無成片或發布核准。
+
+## 12/09｜核准快照亭 v4 首幀
+
+使用者回覆「v4 ok」。核准範圍為[這張近景](../../../generated_images/2026-W47-001/looks/2026-W47-001-L02/reel/REVIEW.md)作為故事 04 首鏡來源。保留原檔名及雜湊，取代 v2。take01 不沿用。全身接鏡要跟新圖的臉、袖扣、領型與紅簾一致。動態、成片及發布另審。
+
+take02 預定直幅、6 秒、720p、無聲。先核對第 0 格，提領時看布料是否被拉長、手是否擋眼，放手與笑開後再對照五官。另看原速動作、停留長度及可用剪點。
+
+> One continuous locked eye-level close portrait in this photo booth. Preserve her exact face, framing, navy jacket, cuffs, zipper and red curtain. She tries to stay serious for the photo. A tiny smile escapes. With her hands already holding opposite collar edges, she gives a small playful shrug and dips her chin just enough to briefly hide one corner of her smile behind the real collar. Her eyes smile. Hands stay apart, cheeks and eyes visible, fabric keeps its size. She releases the collar, straightens and tries to look composed again, then breaks into a warm spontaneous smile with time to see it. Natural subtle timing. No cut, zoom, flash, text or sound.
+
 ## 12/09｜首鏡停用，保留故事 04
 
 使用者覺得影片臉孔很怪，懷疑首幀已偏。前次審查重視提領與節奏，漏做同尺度臉部對照。v2 的歷史核准保留，本片暫停沿用。take01 只留診斷，勿抽作相紙或下一鏡參照。

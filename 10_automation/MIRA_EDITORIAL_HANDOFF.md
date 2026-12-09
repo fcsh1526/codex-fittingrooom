@@ -1,5 +1,9 @@
 # Mira 跨週編輯交接
 
+12/09 最新｜[快照亭 take02](runs/2026-W47/reels/M01/early_shadow/REVIEW.md)已用核准 v4 試拍一次。保留近景候選，勿重送。中段像手貼臉，尾笑短，待看動態。
+
+12/09 接續｜使用者核准[快照亭 v4 首幀](runs/2026-W47/reels/M01/early_shadow/REVIEW.md)。沿用故事 04，以新近景試拍。舊試片停用。
+
 12/09 最新｜[快照亭首鏡臉部複查](runs/2026-W47/reels/M01/early_shadow/REVIEW.md)。停用 take01。故事 04 保留，近景候選 v4 等使用者看臉，勿沿用舊全身鏡或送動態。
 
 12/08 最新｜[《還有一張？》第一鏡](runs/2026-W47/reels/M01/early_shadow/REVIEW.md)已取回 Grok 原片。提領、裝正經和笑開均可辨認。下一步核對原速節奏與第二拍接點，勿重送第一鏡。
