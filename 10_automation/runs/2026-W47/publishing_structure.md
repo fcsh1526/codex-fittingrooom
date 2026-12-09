@@ -1,5 +1,7 @@
 # W47｜冷暖之間，換一個看得見的細節
 
+12/09｜[快照亭](reels/M01/early_shadow/REVIEW.md)首鏡暫停。新近景 v4 待看圖。全身接鏡需對齊臉、袖口和領型。
+
 12/08｜[快照亭第一鏡](reels/M01/early_shadow/REVIEW.md)已取回 6.04 秒無聲試片，待查原速和接點。
 
 12/08 接續｜[快照亭](reels/M01/early_shadow/REVIEW.md)回到 Grok 試拍。Colab 暫停，日後另測。

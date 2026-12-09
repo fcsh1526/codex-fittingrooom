@@ -1,3 +1,5 @@
 file,model_consistency,body_proportion_consistency,reader_relatability,outfit_clarity,ai_realism,commerce_value,scene_lighting_integration,outfit_continuity,expression_liveliness,pose_variation,canva_frame_fit,publishable,status,notes
 M01_booth_v1.png,4,4,4,4,4,4,4,4,4,4,,no,superseded,Insufficient floor below shoe. Reel only.
-M01_booth_v2.png,4,4,4,4,4,4,4,4,4,4,,no,approved_for_motion,User approved the still and story. Collar movement untested.
+M01_booth_v2.png,4,4,4,4,4,4,4,4,4,4,,no,on_hold,Historical scores and approval retained. Face questioned after take01. Do not reuse for motion.
+M01_booth_v3_candidate.png,,,,,,,,,,,,no,not_selected,Closer view still carries the earlier expression.
+M01_booth_v4_candidate.png,,,,,,,,,,,,no,pending_visual_review,Check face first. Match cuffs and collar before a new full shot.

@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/09 最新｜[快照亭首鏡臉部複查](runs/2026-W47/reels/M01/early_shadow/REVIEW.md)。停用 take01。故事 04 保留，近景候選 v4 等使用者看臉，勿沿用舊全身鏡或送動態。
+
 12/08 最新｜[《還有一張？》第一鏡](runs/2026-W47/reels/M01/early_shadow/REVIEW.md)已取回 Grok 原片。提領、裝正經和笑開均可辨認。下一步核對原速節奏與第二拍接點，勿重送第一鏡。
 
 12/08 接續｜使用者暫停 Colab 實驗，回到 Mira 六步製作及 Grok Imagine。[《還有一張？》](runs/2026-W47/reels/M01/early_shadow/REVIEW.md)從第 4 步接續，沿用已核准的故事 04 和定裝 v2，先試提領藏笑。仍用內建瀏覽器，避免操作本機桌面。

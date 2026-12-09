@@ -1,5 +1,25 @@
 # 快照亭靜態生成紀錄
 
+## 2026-12-09｜近景候選
+
+按順序使用 M01_start_v4_full.png、M01_start_v4_face.png。只有快照亭 v3 另附 M01_booth_v2.png。內建影像生成各一次。原圖本機保存。
+
+### M01_booth_v3_candidate.png
+
+SHA-256 bdbf5f2b1c04f68d2c95ff730cd73b721637d56007f8b634346184b945a9cfa0
+
+Create ONE native vertical 9:16 photoreal still, the first frame of a fashion short in a vintage photo booth. Photograph the exact adult 25-year-old model from references 1 and 2. Reference 1 is the definitive straight-on face, proportions and low tied hair, reference 2 supplies facial detail. Preserve her individual eye shape, straight soft brows, gentle oval cheeks, natural nose and small softly defined lips, hair part and loose wisps. Reference 3 supplies ONLY the clothing, hand action and burgundy pleated velvet curtain. Ignore the facial features, lowered head and upward gaze in 3.
+
+A new, closer eye-level portrait in that same booth. Centered head through waist, whole crown with a little space above it, both hands and sleeves clearly visible. Curtain fills the background at this tighter framing. Natural portrait perspective. Match the matte midnight navy zip jacket, its upturned broad collar with two movable corners, small metal zipper halfway up and ivory crewneck knit underneath. Her shoulders are relaxed. Each hand lightly holds its own collar edge well apart beside her neck, fingers loosely curved around real fabric, thumbs behind it. Chin, mouth and cheeks completely unobstructed. She is trying to keep a straight face for a passport photo just before suppressing a laugh. Head level, looking comfortably straight into the booth lens, lips closed at rest with the faintest hint of amusement in the eyes. No smirk or raised brows. Soft broad frontal booth light, subtle catchlights, faithful natural skin texture, no harsh shadows below eyes, no facial retouching, glamour makeup or larger eyes. Intimate, believable contemporary fashion photography. No letters, frames, graphics, props or extra people.
+
+### M01_booth_v4_candidate.png
+
+SHA-256 beea518c6319e8cb8cb372dd6d428b4b96c0f53f6ae8afa2891f100960eece7c
+
+A single 9:16 vertical photographic portrait. Make a wardrobe and background variation of reference 1. Keep that very same adult woman's exact front-facing head, face, eyes, gaze, expression and hairstyle from image 1. Imagine the photographer took a few steps closer for a waist-up portrait of her a minute later. Reference 2 is a detail view of the same 25-year-old woman, for natural skin and lip texture only. Match the gentle, open, level gaze of image 1, relaxed soft straight brows, subtle delicate eyelids, dark brown eyes, soft cheeks and small natural rose lips resting together. Preserve her real asymmetries. Keep her head upright, her chin level and her face completely visible. Simple dark center-parted low tied hair with two loose fine strands. Very little makeup. The light is broad diffuse frontal fill like image 1, with clear soft eyes and even skin tones. Real, candid and understated.
+
+She is now standing inside an analog photo booth facing its lens at eye level, waiting for the first beep, trying to look composed. Behind her the whole background is softly pleated dark burgundy velvet curtain. She wears a matte deep midnight navy short cotton twill jacket with a substantial turned-up pointed shirt collar and one silver metal center zipper zipped up to mid chest over an ivory fine-knit crew neck tee. Both hands are in view, each hand gently pinches the edge of its own upright collar at the side of her neck, thumbs tucked behind fabric, fingers relaxed, hands well separated, elbows low. She has yet to lift it. The collar points stay just below her jaw. Crown through waist in frame, modest headroom, both shoulders visible, centered, normal portrait lens. A real fashion editorial still, natural detail, no writing, jewelry, props, graphic effects, borders or collage.
+
 2026-12-04，內建影像生成。第一張依序參照 02_brand/reference_models/M01_start_v4_face.png 與 M01_start_v4_full.png。第二張僅輸入第一張。核對值見[單片紀錄](../../../../../reels/M01/early_shadow/SHA256SUMS.txt)。
 
 ## M01_booth_v1.png
