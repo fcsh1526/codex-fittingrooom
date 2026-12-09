@@ -1,5 +1,13 @@
 # 試行 02｜《還有一張？》
 
+## 12/09｜膚色確認，第二鏡未送件
+
+使用者對膚色問題回覆「ok」。以 wide_cut_tone_v2_24.mp4 作為比對基準，保留原始 v6。自動權限審核拒絕將私人 v6 上傳 Grok，理由是本次回覆只明確涵蓋調色。待確認採用此全身圖並同意送至 Grok。零次生成。未核准成片或發布。
+
+確認後僅送一次 v6，9:16、720p、6 秒、無聲。立即鬆領以便接上近景，手自然落下，收笑拍第二張。保留鞋底和紅簾位置。回片再依實際亮度調色並查閃光兩側動作，避免重複提領或停格。預備提示如下。
+
+> Locked full-length photo booth shot, identical framing, face, outfit, soft frontal light and burgundy curtain throughout. Start in motion. She immediately releases both sides of her collar, letting her hands fall naturally to her sides, one just ahead of the other. The collar settles. Looking straight at the booth lens, she gently suppresses her smile, stands a little taller and holds a composed passport-photo expression for a beat. A tiny hint of amusement returns to her eyes. Natural breathing. Both shoes stay planted and fully visible. No zoom, cut, flash, text or sound.
+
 ## 12/09｜膚色連戲修正，待看預覽
 
 使用者指出臉似乎變黑。取額頭中央及左右臉頰小區域，按 RGB 加權估算畫面亮度（0–255），用於同片比較。角度、陰影及取樣位置會影響結果。v4 約 187、192、194。take02 第 0 格接近，放領前及 v6 原圖已較暗，舊預覽全身約 174、180、178。剪接輸出只占部分差異。往後檢查臉部時一併比較起始圖、動作後和成片輸出的膚色，避免只看五官與構圖。

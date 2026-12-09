@@ -1,5 +1,7 @@
 # W47｜冷暖之間，換一個看得見的細節
 
+12/09 接續｜[快照亭](reels/M01/early_shadow/REVIEW.md)沿用已確認的調色。全身試拍未送件。
+
 12/09｜[快照亭調色預覽](reels/M01/early_shadow/REVIEW.md)修正近景後段和全身偏暗。全身仍為靜圖。
 
 12/09｜[快照亭](reels/M01/early_shadow/REVIEW.md)全身 v6 待視覺確認。
