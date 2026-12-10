@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/10 最新｜[快照亭 H3 版](runs/2026-W47/reels/M01/early_shadow/REVIEW.md)已剪好並存回私人 Drive，第四張驚訝比較明顯。保留 v1，待使用者比較。
+
 12/09 最新｜[《還有一張？》16.25 秒完整初剪](runs/2026-W47/reels/M01/early_shadow/REVIEW.md)已含第四次快門、笑場與四格出紙，待看完整版本。
 
 12/09 最新｜[快照亭前三張有聲預覽](runs/2026-W47/reels/M01/early_shadow/REVIEW.md)已完成。v6 已獲同意並試拍一次。勿重送第二鏡。第四聲反應及出紙待製。

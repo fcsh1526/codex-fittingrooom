@@ -1,5 +1,28 @@
 # 試行 02｜《還有一張？》
 
+## 12/10｜H3 重試第四張，保留 v1
+
+使用者喜歡 12/09 的趣味，希望第四次快門更驚訝，指定改用 H3。使用者確認有權使用 H3_Cloud_Studio，並同意上傳笑臉尾格、投遞一支任務及使用 Colab GPU。先前 Grok 重試在開啟頁面時受用量審核阻擋，未另送 Grok。此次由主對話透過 Drive 交件與查收，Sol 負責後製。沒有操作本機瀏覽器。兩版均未獲發布授權。
+
+### 本次實際流程
+
+- 首幀取 take02/collar.mp4 第 144 格（從零起算）。原格 PNG 的 SHA-256 為 538832945e62e200b6da753987ba5331ce4d863430694e455eee16289f611e26。保留前三張，接回來後才依畫面調色。
+- 任務 mira-booth-surprise-20261210-01。依成功任務使用 manifest.jobs，模式 frames，first 指向 assets 下的首幀，頂層 assets 留空。單支 5 秒、9:16、720P、intensity off、seed 1210。原始任務檔留本機 fourth_h3，不把可直接投遞的任務或私人素材放入公開庫。
+- 12/10 台北時間 10:22 投遞，10:24 接單，10:40 開始，11:02 完成。G4、A100 無法分配，實際使用 L4。收據的 20.3 分鐘是 H3 執行時間，不能當成實際扣點。Drive 依資料夾直接列檔才能可靠看見 JSON 和 MP4，本次一般搜尋漏列這些檔案。running 包含等待時間，完成以 done 和輸出收據核對。
+- 來源為該工作區 outputs 同名目錄內 surprise01.mp4，704 × 1280、24 fps、5.17 秒，SHA-256 2228b3986e9df91a492c61a413c1380c299d49b52790f433ae8091314b9acfb0。原版另存 fourth/one_more_v1.mp4。
+
+### 表演指示
+
+> One continuous fixed photo-booth portrait, starting exactly from the supplied frame. The fictional 25-year-old woman thinks the photo session is over. Her broad smile relaxes, her lips close. She leans forward slightly and tilts her head to inspect the lens, curious. At about 2.5 seconds the booth unexpectedly clicks again. She visibly startles: both eyebrows lift quickly, eyes widen and her lips open into a small round O. She freezes in that unmistakably surprised expression for a full half second, looking straight into the lens, before breaking into a warm embarrassed laugh. Let the surprise register clearly before the laugh. Natural playful acting. Keep her exact facial features, skin tone, hair, navy jacket, stationary red curtain and soft constant lighting. Hands stay down. Entire face stays in frame. No spoken words, camera movement, cut, visible flash or text.
+
+這次把收笑、探看、眉眼突然張開、嘴成圓形和笑場分開寫，第四張更容易辨認。原片最大表情偏誇張，張嘴維持時間也偏長。這只支持本片選格，尚不能把差異全歸因於模型，兩版提示和生成方式都有改變。
+
+### 剪接與驗收
+
+[重製程式](fourth_h3/build_h3.py)沿用前三張配樂和相紙，捨棄 H3 原音。執行參數為 `--in-frame 0 --catch-frame 75 --out-frame 124 --native-flash-frame 71 --speed-range 79 103`。原片有短閃光，勿重疊第二次。第四聲對齊成片格 228（9.50 秒），相紙另取反應剛出現的格 232，較聲音晚 4 格。為保留臉部上下範圍，以暗酒紅補兩側。原片格 79–102 加速縮短張嘴，格 265 起出紙。下次可測試更小的嘴形和較短的停留。
+
+本機 fourth_h3/one_more_h3.mp4 及私人 Drive 同一任務輸出夾內同名檔，大小均為 6640556 位元組。本機 SHA-256 3d9663c0c46e9adddc7e65d90d5a43a79afe8b1bfe994d0f4c9a35f4a869bcec。相紙 four_prints.png 和抽格 review_cut.jpg 留在本機。已核對 v1 雜湊不變。新版 720 × 1280、24 fps、16.04 秒、48 kHz AAC，385 格完整解碼，峰值 −3.9 dB。已抽看接點、表情、膚色與出紙，未完成連續原速視聽。待使用者比較兩版。
+
 ## 12/09｜《還有一張？》完整初剪 v1
 
 使用者對前三張回覆「很好，繼續」。本次續接原近景，未另傳圖片。Grok 原片選單的「擴展」可續拍，「擴展影片」播放器按鈕只放大預覽。較長提示嘗試後未見可用成品，扣點未知。短提示得到[十二秒延長版](https://grok.com/imagine/post/b25d164d-709d-426c-9818-09d5a37d05e4?conversation=84f66595-f926-4365-9ee5-d2205cb5f4d2)。頁面曾延遲顯示新縮圖，應先查作品時長及歷史再決定是否重送。
