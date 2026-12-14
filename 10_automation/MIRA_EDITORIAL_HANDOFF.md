@@ -1,6 +1,6 @@
 # Mira 跨週編輯交接
 
-12/14｜[《到家了》10B 三套造型](workflow_audits/2026-12-14_home/10B.md)皆已核准。第 4 步，[第三回單支 H3 試拍與查收](workflow_audits/2026-12-14_home/10B_motion.md)。已送 mira-home-10b-03-20261214-01，優先查同一筆，勿重送。只獲准第三套試拍一次，未批准發布。
+12/14｜[《到家了》10B 三套造型](workflow_audits/2026-12-14_home/10B.md)皆已核准。第 4 步，[第三回 Grok 試拍及 H3 撤單紀錄](workflow_audits/2026-12-14_home/10B_motion.md)。第三套已生成一次，待看本機 tmp/mira-home10/10B/motion03/grok01/10B_03_grok_5s.mp4。先看提鞋和併腳是否有趣。H3 已撤，勿重送。前兩回未拍，未定版或發布。
 
 12/14｜[《到家了》10A、10B 兩版分鏡](workflow_audits/2026-12-14_home/README.md)。第 3 步已輸出兩支 15 秒靜音動畫，位置 tmp/mira-home10/10a.mp4 與 10b.mp4。待首看，先驗第三回的動作是否能看懂。未動用生成額度，尚未選案。
 
