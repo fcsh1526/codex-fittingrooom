@@ -1,5 +1,17 @@
 # Mira 試映室 01｜構圖、光線與第二次看見
 
+## 12/14 播放修正
+
+使用者回報舊頁可見介面但無片可播。舊版靠腳本設定相對路徑，原資料夾內的 04B 在 Edge 可播，無法判定使用者當時是哪一個預覽環節失敗。先前只用模擬元件測檔名切換，驗收不夠。
+
+新版 [index.html](index.html) 直接宣告八個原生播放器。一般資料夾版須和八個 MP4 放在一起。另用 [portable.py](portable.py) 將八個原檔內嵌成一個 HTML，避免單獨開啟時遺失影片。無腳本時顯示八個原生播放器。測試時在獨立 Edge 離線環境逐一播放、切換 A／B，確認播放時間和解碼畫格均有前進。檔名比對仍保留作輔助。
+
+本機 tmp/mira-study-1214 下的 Mira-Player.html 與原入口 Mira-1214/index.html 都是單檔版。Mira-All.mp4 為直接播放備案，順序 04、03、02、01，各先 B 再 A，組別起點約為 0、31、66、109 秒。Mira-1214-v2.zip 保留輕量網頁及八個獨立檔。**含影片的 HTML 和影片一樣屬私人媒體，不納入公開版本庫。** 重製時使用下方輸出目錄，另存到新的私人路徑。
+
+```powershell
+python -X utf8 10_automation/workflow_audits/2026-12-14_fashion_films/portable.py tmp/mira-comparison-new tmp/Mira-Player-new.html
+```
+
 2026-12-14。用 W47 既有影片測試三個導演手法，另剪一個同造型的短故事。W51 尚缺週發布結構。本輪屬研究試剪，不占[五案索引](../2026-12-03_creative/REVIEW.md)新案，不變更已交付版本及發布權限。
 
 ## 外片拆解

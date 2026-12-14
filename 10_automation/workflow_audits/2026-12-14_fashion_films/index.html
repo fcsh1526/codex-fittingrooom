@@ -14,34 +14,57 @@ nav button[aria-pressed=true]{color:#ffe2b7}nav button[aria-pressed=true]::after
 section button[aria-pressed=true]{background:#ebd9c4;color:#27201b}button:focus-visible{outline:2px solid #fff}
 p,details{color:#ccc2bb;font-size:14px}summary{cursor:pointer;color:#e5c6aa}#note{margin-top:10px}
 @media(max-width:690px){main{display:flex;flex-direction:column-reverse;gap:14px;justify-content:center;padding:12px 16px}video{width:min(100%,33vh)}aside{width:100%}h1{font-size:38px;display:inline;margin-right:12px}nav{display:flex;gap:5px;margin:14px 0}nav button{font-size:14px}nav button[aria-pressed=true]::after{content:""}button{padding:7px 18px}}
+[hidden]{display:none!important}figure{margin:0 auto 20px;max-width:100%}figcaption{text-align:center;font-size:14px;color:#e5c6aa;margin-bottom:6px}
+#films{width:100%;min-width:0}video{margin:auto}main{align-items:start}aside{padding-top:8vh}#error{color:#ffc79d}html:not(.ready) nav,html:not(.ready) section,html:not(.ready) details{display:none}
+@media(max-width:690px){aside{padding-top:0}main{align-items:center}html:not(.ready) main{flex-direction:column}}
 </style>
 <main><aside>
 <h1>Mira</h1><small>試映室　/　01</small>
 <nav aria-label="試剪組別"><button>01　展廳</button><button>02　日光</button><button>03　快照</button><button>04　畫框</button></nav>
-<section aria-label="版本"><button>A 版</button><button>B 版</button>　<button id="restart">重播</button></section>
-<p id="status" aria-live="polite"></p>
+<section aria-label="版本"><button>A 版</button><button>B 版</button>　<button id="restart">從頭播放</button></section>
+<p id="status" aria-live="polite">按影片下方的 ▶ 播放，往下捲動可看其他版本。</p><p id="error" role="alert" hidden></p>
 <details><summary>看過再讀　／　這次改了什麼</summary><div id="note"></div></details>
-</aside><video controls playsinline preload="auto" aria-label="試片"></video></main>
+</aside><div id="films">
+<figure id="m04b"><figcaption>04B　畫框</figcaption><video controls playsinline preload="auto" src="04b.mp4" aria-label="04B">請在瀏覽器開啟試片。</video></figure>
+<figure id="m04a"><figcaption>04A　畫框</figcaption><video controls playsinline preload="none" src="04a.mp4" aria-label="04A">請在瀏覽器開啟試片。</video></figure>
+<figure id="m03b"><figcaption>03B　快照</figcaption><video controls playsinline preload="none" src="03b.mp4" aria-label="03B">請在瀏覽器開啟試片。</video></figure>
+<figure id="m03a"><figcaption>03A　快照</figcaption><video controls playsinline preload="none" src="03a.mp4" aria-label="03A">請在瀏覽器開啟試片。</video></figure>
+<figure id="m02b"><figcaption>02B　日光</figcaption><video controls playsinline preload="none" src="02b.mp4" aria-label="02B">請在瀏覽器開啟試片。</video></figure>
+<figure id="m02a"><figcaption>02A　日光</figcaption><video controls playsinline preload="none" src="02a.mp4" aria-label="02A">請在瀏覽器開啟試片。</video></figure>
+<figure id="m01b"><figcaption>01B　展廳</figcaption><video controls playsinline preload="none" src="01b.mp4" aria-label="01B">請在瀏覽器開啟試片。</video></figure>
+<figure id="m01a"><figcaption>01A　展廳</figcaption><video controls playsinline preload="none" src="01a.mp4" aria-label="01A">請在瀏覽器開啟試片。</video></figure>
+</div></main>
 <script>
 const notes=[
 '只改取景。A 固定全身，B 從全身慢慢靠近，讓她笑完才退回。注意朋友的存在感。',
 '兩版時間、動作與音樂相同。A 看全身，B 在鞋尖、視線和窗光之間切換。哪一刻看懂鞋子為什麼變色？',
 'A 最後一次印出四張。B 先印三張，等她湊近才拍到第四張。留意相紙中斷會不會讓你以為影片結束了。',
 '8.71 至 12.92 秒，A 回到全身，B 留在中景。注意她轉回去看的是誰，及最後畫中人哪裡變了。'];
-const el=s=>document.querySelector(s),v=el('video'),tabs=[...document.querySelectorAll('nav button')],ab=[...document.querySelectorAll('section button')].slice(0,2);
-let group=-1,variant=-1;
+const el=s=>document.querySelector(s),tabs=[...document.querySelectorAll('nav button')],ab=[...document.querySelectorAll('section button')].slice(0,2);
+let group=-1,variant=-1,active;
+function warn(msg){el('#error').textContent=msg;el('#error').hidden=!msg}
+function failed(){warn('無法載入影片。請用 Edge 或 Chrome 開啟單檔版 Mira-Player.html，或直接播放 Mira-All.mp4。')}
+function start(v){v.play().catch(()=>{if(active===v&&v.error)failed();else if(active===v&&v.paused)warn('請按影片下方的 ▶ 開始播放。')})}
 function pick(g,b){
  if(g===group && b===variant)return;
- const same=group===g,keep=same&&g!==2&&!v.ended,at=keep?v.currentTime:0,play=same&&!v.paused;
- v.pause();group=g;variant=b;
+ const same=group===g,keep=same&&g!==2&&!active.ended,at=keep?active.currentTime:0,play=same&&!active.paused;
+ if(active)active.pause();
+ group=g;variant=b;warn('');
+ const id='0'+(g+1)+(b?'b':'a'),v=el('#m'+id+' video');active=v;
+ document.querySelectorAll('video').forEach(x=>{x.hidden=x!==v;x.parentElement.hidden=x!==v});
  if(!same)el('details').open=false;
  tabs.forEach((t,i)=>t.setAttribute('aria-pressed',i===g));
  ab.forEach((t,i)=>t.setAttribute('aria-pressed',i===b));
  el('#note').textContent=notes[g];
- el('#status').textContent='0'+(g+1)+' · '+(b?'B':'A')+'　'+(g===2?'兩版時間不同，切換後從頭播放。':'切換 A／B 可對照同一秒的畫面。');
- v.onloadedmetadata=()=>{v.currentTime=Math.min(at,v.duration);if(play)v.play().catch(()=>{});};
- v.src='0'+(g+1)+(b?'b':'a')+'.mp4';
+ el('#status').textContent='按影片下方的 ▶ 播放。'+(g===2?'兩版長度不同，切換後從頭播放。':'切換 A／B 可對照同一秒的畫面。');
+ v.onerror=()=>{if(v===active)failed()};
+ v.onplaying=()=>warn('');
+ if(v.error){failed();return}
+ const ready=()=>{if(v===active&&Number.isFinite(v.duration))v.currentTime=Math.min(at,v.duration)};
+ if(v.readyState>0)ready();else{v.onloadedmetadata=ready;v.preload='auto';v.load()}
+ if(play)start(v);
 }
 tabs.forEach((t,i)=>t.onclick=()=>pick(i,1));ab.forEach((t,i)=>t.onclick=()=>pick(group,i));
-el('#restart').onclick=()=>{v.currentTime=0;v.play().catch(()=>{});};pick(3,1);
+el('#restart').onclick=()=>{active.currentTime=0;start(active)};
+pick(3,1);document.documentElement.classList.add('ready');
 </script></html>
