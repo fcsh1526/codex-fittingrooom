@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/14｜使用者選定[《到家了》10B](workflow_audits/2026-12-14_home/10B.md)。第 4 步，第三天關門後的試拍圖在本機 tmp/mira-home10/10B/look03/reel/10B_03_v1.png，待使用者看圖。首兩天只有服裝方案。先核對人臉、持鞋與拖鞋，再驗第三回動態的腳下留白。未批准發布。
+
 12/14｜[《到家了》10A、10B 兩版分鏡](workflow_audits/2026-12-14_home/README.md)。第 3 步已輸出兩支 15 秒靜音動畫，位置 tmp/mira-home10/10a.mp4 與 10b.mp4。待首看，先驗第三回的動作是否能看懂。未動用生成額度，尚未選案。
 
 12/14｜[09B 回饋、09C 柱子換裝與門口三套參考](workflow_audits/2026-12-14_fashion_films_03/PILLAR_AND_DOOR.md)。09B 有點看不懂，保留柱子換裝作為主意。另剪本機 tmp/mira-lab03/pillar/09c.mp4，尚待試看。08B 未評。新 IG 參考的三輪動作另案預演。
