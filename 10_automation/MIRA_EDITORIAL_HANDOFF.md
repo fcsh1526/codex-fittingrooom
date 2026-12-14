@@ -1,6 +1,6 @@
 # Mira 跨週編輯交接
 
-12/14 試映室 02｜[Jacquemus、Miu Miu、Prada 拆解及三組試剪](workflow_audits/2026-12-14_fashion_films_02/README.md)。本機 tmp/mira-lab02/Mira-02.html 先開 07B，亦有 Mira-02.mp4 合併版。05 看同向接力，06 看反射與鞋，07 看書中動作。六版已測啟播，三支 B 播至結束。使用者回饋待收。上次 03B、04B 的趣味正評維持原範圍。
+12/14 試映室 02｜[三組試剪與使用者回饋](workflow_audits/2026-12-14_fashion_films_02/README.md)。本輪整體正評，05B 的俐落與流暢獲特別肯定。下次多套行進片優先參考 05B，與 03B、04B 的趣味正評分開。原影片及發布狀態維持。本機 tmp/mira-lab02/Mira-02.html 或 Mira-02.mp4。
 
 12/14 試看｜使用者肯定 [04B 畫框與 03B 快照](workflow_audits/2026-12-14_fashion_films/README.md)都很有趣。下支可試讓觀眾第二次看到同件衣服時發現變化。原因、A／B 優劣及發布均未確認，保留原交付版本。
 
