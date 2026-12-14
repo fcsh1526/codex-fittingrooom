@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mira — 試映室 02</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#191817;color:#f5f1eb;font:16px/1.6 system-ui,"Microsoft JhengHei",sans-serif}
+main{max-width:960px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:7vw;align-items:center;min-height:100svh;padding:3vh 5vw}
+video{display:block;background:#100f0e;aspect-ratio:9/16;width:min(100%,49vh);margin:auto;box-shadow:0 10px 60px #0007}
+h1{font:italic 74px/.9 Georgia,serif;margin:0 0 12px}small{letter-spacing:.17em;color:#d3b696}nav{margin:28px 0 18px;border-top:1px solid #59524d}
+button{font:inherit;cursor:pointer;background:none;border:1px solid #645d58;color:#e4dbd1;padding:10px 20px}
+nav button{width:100%;border:none;border-bottom:1px solid #59524d;text-align:left;padding:12px 4px;color:#b5aaa3}
+nav button[aria-pressed=true]{color:#ffe2b7}nav button[aria-pressed=true]::after{content:" ◀";float:right}
+section button[aria-pressed=true]{background:#ebd9c4;color:#27201b}button:focus-visible{outline:2px solid #fff}
+p,details{color:#ccc2bb;font-size:14px}summary{cursor:pointer;color:#e5c6aa}#note{margin-top:10px}
+@media(max-width:690px){main{display:flex;flex-direction:column-reverse;gap:14px;justify-content:center;padding:12px 16px}video{width:min(100%,33vh)}aside{width:100%}h1{font-size:38px;display:inline;margin-right:12px}nav{display:flex;gap:5px;margin:14px 0}nav button{font-size:14px}nav button[aria-pressed=true]::after{content:""}button{padding:7px 18px}}
+[hidden]{display:none!important}figure{margin:0 auto 20px;max-width:100%}figcaption{text-align:center;font-size:14px;color:#e5c6aa;margin-bottom:6px}
+#films{width:100%;min-width:0}video{margin:auto}main{align-items:start}aside{padding-top:8vh}#error{color:#ffc79d}html:not(.ready) nav,html:not(.ready) section,html:not(.ready) details{display:none}
+@media(max-width:690px){aside{padding-top:0}main{align-items:center}html:not(.ready) main{flex-direction:column}}
+</style>
+<main><aside>
+<h1>Mira</h1><small>試映室　/　02</small>
+<nav aria-label="試剪組別"><button>05　通勤</button><button>06　轉身</button><button>07　書店</button></nav>
+<section aria-label="版本"><button>A 版</button><button>B 版</button>　<button id="restart">從頭播放</button></section>
+<p id="status" aria-live="polite">按影片下方的 ▶ 播放，往下捲動可看其他版本。</p><p id="error" role="alert" hidden></p>
+<details><summary>看過再讀　／　這次改了什麼</summary><div id="note"></div></details>
+</aside><div id="films">
+<figure id="m07b"><figcaption>07B　書店</figcaption><video controls playsinline preload="auto" src="07b.mp4" aria-label="07B">請在瀏覽器開啟試片。</video></figure>
+<figure id="m07a"><figcaption>07A　書店</figcaption><video controls playsinline preload="none" src="07a.mp4" aria-label="07A">請在瀏覽器開啟試片。</video></figure>
+<figure id="m06b"><figcaption>06B　轉身</figcaption><video controls playsinline preload="none" src="06b.mp4" aria-label="06B">請在瀏覽器開啟試片。</video></figure>
+<figure id="m06a"><figcaption>06A　轉身</figcaption><video controls playsinline preload="none" src="06a.mp4" aria-label="06A">請在瀏覽器開啟試片。</video></figure>
+<figure id="m05b"><figcaption>05B　通勤</figcaption><video controls playsinline preload="none" src="05b.mp4" aria-label="05B">請在瀏覽器開啟試片。</video></figure>
+<figure id="m05a"><figcaption>05A　通勤</figcaption><video controls playsinline preload="none" src="05a.mp4" aria-label="05A">請在瀏覽器開啟試片。</video></figure>
+</div></main>
+<script>
+const notes=[
+'05．同樣五套通勤裝，A 直接切到下一套，B 讓兩個自己短暫並肩。是有接力感，還是被分界線搶走注意？',
+'06．A 從一開始就有兩套。B 等轉到側身才讓鞋子洩漏差異。何時注意到倒影和本人不同？',
+'07．A 封面印著照片，B 封面裡的人也舉起一本書。留意自己先看人物的眼睛還是封面。'];
+const el=s=>document.querySelector(s),tabs=[...document.querySelectorAll('nav button')],ab=[...document.querySelectorAll('section button')].slice(0,2);
+let group=-1,variant=-1,active;
+function warn(msg){el('#error').textContent=msg;el('#error').hidden=!msg}
+function failed(){warn('無法載入影片。請用 Edge 或 Chrome 開啟單檔版 Mira-02.html，或直接播放 Mira-02.mp4。')}
+function start(v){v.play().catch(()=>{if(active===v&&v.error)failed();else if(active===v&&v.paused)warn('請按影片下方的 ▶ 開始播放。')})}
+function pick(g,b){
+ if(g===group && b===variant)return;
+ const same=group===g,keep=same&&!active.ended,at=keep?active.currentTime:0,play=same&&!active.paused;
+ if(active)active.pause();
+ group=g;variant=b;warn('');
+ const id='0'+(g+5)+(b?'b':'a'),v=el('#m'+id+' video');active=v;
+ document.querySelectorAll('video').forEach(x=>{x.hidden=x!==v;x.parentElement.hidden=x!==v});
+ if(!same)el('details').open=false;
+ tabs.forEach((t,i)=>t.setAttribute('aria-pressed',i===g));
+ ab.forEach((t,i)=>t.setAttribute('aria-pressed',i===b));
+ el('#note').textContent=notes[g];
+ el('#status').textContent='按影片下方的 ▶ 播放。'+'切換 A／B 可對照同一秒的畫面。';
+ v.onerror=()=>{if(v===active)failed()};
+ v.onplaying=()=>warn('');
+ if(v.error){failed();return}
+ const ready=()=>{if(v===active&&Number.isFinite(v.duration))v.currentTime=Math.min(at,v.duration)};
+ if(v.readyState>0)ready();else{v.onloadedmetadata=ready;v.preload='auto';v.load()}
+ if(play)start(v);
+}
+tabs.forEach((t,i)=>t.onclick=()=>pick(i,1));ab.forEach((t,i)=>t.onclick=()=>pick(group,i));
+el('#restart').onclick=()=>{active.currentTime=0;start(active)};
+pick(2,1);document.documentElement.classList.add('ready');
+</script></html>
