@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mira — 試映室 01</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#191817;color:#f5f1eb;font:16px/1.6 system-ui,"Microsoft JhengHei",sans-serif}
+main{max-width:960px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:7vw;align-items:center;min-height:100svh;padding:3vh 5vw}
+video{display:block;background:#100f0e;aspect-ratio:9/16;width:min(100%,49vh);margin:auto;box-shadow:0 10px 60px #0007}
+h1{font:italic 74px/.9 Georgia,serif;margin:0 0 12px}small{letter-spacing:.17em;color:#d3b696}nav{margin:28px 0 18px;border-top:1px solid #59524d}
+button{font:inherit;cursor:pointer;background:none;border:1px solid #645d58;color:#e4dbd1;padding:10px 20px}
+nav button{width:100%;border:none;border-bottom:1px solid #59524d;text-align:left;padding:12px 4px;color:#b5aaa3}
+nav button[aria-pressed=true]{color:#ffe2b7}nav button[aria-pressed=true]::after{content:" ◀";float:right}
+section button[aria-pressed=true]{background:#ebd9c4;color:#27201b}button:focus-visible{outline:2px solid #fff}
+p,details{color:#ccc2bb;font-size:14px}summary{cursor:pointer;color:#e5c6aa}#note{margin-top:10px}
+@media(max-width:690px){main{display:flex;flex-direction:column-reverse;gap:14px;justify-content:center;padding:12px 16px}video{width:min(100%,33vh)}aside{width:100%}h1{font-size:38px;display:inline;margin-right:12px}nav{display:flex;gap:5px;margin:14px 0}nav button{font-size:14px}nav button[aria-pressed=true]::after{content:""}button{padding:7px 18px}}
+</style>
+<main><aside>
+<h1>Mira</h1><small>試映室　/　01</small>
+<nav aria-label="試剪組別"><button>01　展廳</button><button>02　日光</button><button>03　快照</button><button>04　畫框</button></nav>
+<section aria-label="版本"><button>A 版</button><button>B 版</button>　<button id="restart">重播</button></section>
+<p id="status" aria-live="polite"></p>
+<details><summary>看過再讀　／　這次改了什麼</summary><div id="note"></div></details>
+</aside><video controls playsinline preload="auto" aria-label="試片"></video></main>
+<script>
+const notes=[
+'只改取景。A 固定全身，B 從全身慢慢靠近，讓她笑完才退回。注意朋友的存在感。',
+'兩版時間、動作與音樂相同。A 看全身，B 在鞋尖、視線和窗光之間切換。哪一刻看懂鞋子為什麼變色？',
+'A 最後一次印出四張。B 先印三張，等她湊近才拍到第四張。留意相紙中斷會不會讓你以為影片結束了。',
+'8.71 至 12.92 秒，A 回到全身，B 留在中景。注意她轉回去看的是誰，及最後畫中人哪裡變了。'];
+const el=s=>document.querySelector(s),v=el('video'),tabs=[...document.querySelectorAll('nav button')],ab=[...document.querySelectorAll('section button')].slice(0,2);
+let group=-1,variant=-1;
+function pick(g,b){
+ if(g===group && b===variant)return;
+ const same=group===g,keep=same&&g!==2&&!v.ended,at=keep?v.currentTime:0,play=same&&!v.paused;
+ v.pause();group=g;variant=b;
+ if(!same)el('details').open=false;
+ tabs.forEach((t,i)=>t.setAttribute('aria-pressed',i===g));
+ ab.forEach((t,i)=>t.setAttribute('aria-pressed',i===b));
+ el('#note').textContent=notes[g];
+ el('#status').textContent='0'+(g+1)+' · '+(b?'B':'A')+'　'+(g===2?'兩版時間不同，切換後從頭播放。':'切換 A／B 可對照同一秒的畫面。');
+ v.onloadedmetadata=()=>{v.currentTime=Math.min(at,v.duration);if(play)v.play().catch(()=>{});};
+ v.src='0'+(g+1)+(b?'b':'a')+'.mp4';
+}
+tabs.forEach((t,i)=>t.onclick=()=>pick(i,1));ab.forEach((t,i)=>t.onclick=()=>pick(group,i));
+el('#restart').onclick=()=>{v.currentTime=0;v.play().catch(()=>{});};pick(3,1);
+</script></html>
