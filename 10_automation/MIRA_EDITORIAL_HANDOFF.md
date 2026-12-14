@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/14｜[四片回看與《窗框》接點對照](workflow_audits/2026-12-14_reel_review/README.md)。接下來用既有六步與[新版工作表](../11_skills/mira-reel-director/assets/director-sheet.template.md)試行，先看換掉單品是否改變故事，再查直幅構圖、動態極值及聲畫切點。已補快照亭結案到五案索引。W51 尚缺週發布結構，本次回顧 W47，未重開定版案。
+
 12/10 定版｜[《還有一張？》交接](runs/2026-W47/reels/M01/early_shadow/DELIVERY.md)。採用 16.04 秒 H3 版，成片與文案已存私人 Drive。製作結案，公開前先核對地域授權與 AI 揭露。
 
 12/10 最新｜[快照亭 H3 版](runs/2026-W47/reels/M01/early_shadow/REVIEW.md)已剪好並存回私人 Drive，第四張驚訝比較明顯。保留 v1，待使用者比較。
