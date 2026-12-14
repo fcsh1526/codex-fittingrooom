@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/14｜[09B 回饋、09C 柱子換裝與門口三套參考](workflow_audits/2026-12-14_fashion_films_03/PILLAR_AND_DOOR.md)。09B 有點看不懂，保留柱子換裝作為主意。另剪本機 tmp/mira-lab03/pillar/09c.mp4，尚待試看。08B 未評。新 IG 參考的三輪動作另案預演。
+
 12/14 試映室 03｜[通勤與柱廊的兩組對照](workflow_audits/2026-12-14_fashion_films_03/README.md)。用舊片結合 05B 的連續動作與 03B、04B 的延後揭曉。先看本機 tmp/mira-lab03/Mira-03.html 的 09B 和 08B，亦有 Mira-03.mp4。試看時先記哪一刻有趣、哪裡覺得停頓，再比較 A。尚未選版或變更交付。
 
 12/14 試映室 02｜[三組試剪與使用者回饋](workflow_audits/2026-12-14_fashion_films_02/README.md)。本輪整體正評，05B 的俐落與流暢獲特別肯定。下次多套行進片優先參考 05B，與 03B、04B 的趣味正評分開。原影片及發布狀態維持。本機 tmp/mira-lab02/Mira-02.html 或 Mira-02.mp4。

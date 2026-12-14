@@ -60,7 +60,7 @@ def contact():
             else:yield tile
     for b in (1,0):output('08'+'ab'[b],movie(b),n,music)
 
-def invitation():
+def invitation(single=False):
     white,invite,wave=map(load,(9,10,11))
     assert all(len(a)==145 for a in (white,invite,wave))
     n=384
@@ -93,10 +93,18 @@ def invitation():
                 mat.paste(right.crop((48,0,318,651)),(x,154))
                 ImageDraw.Draw(mat).rectangle((x-2,0,x+1,H),fill=paper)
             yield mat
+    if single:
+        # Resolve on the dress and smile before the gesture introduces a second story.
+        from itertools import islice
+        sound=score(288,12,[(0,74),(24,72),(48,69),(84,67),(115,69),(126,72),
+                            (144,76),(156,79),(180,76),(204,72),(239,67),(263,72)],
+                    [92,120,145,168],1)
+        output('09c',islice(movie(False),288),288,sound)
+        return
     for b in (1,0):output('09'+'ab'[b],movie(b),n,music)
 
 if __name__=='__main__':
     folder=Path(sys.argv[1])
     folder.mkdir(exist_ok=True,parents=True)
     output.__globals__['folder']=folder
-    {'contact':contact,'invitation':invitation}[sys.argv[2]]()
+    {'contact':contact,'invitation':invitation,'pillar':lambda:invitation(True)}[sys.argv[2]]()
