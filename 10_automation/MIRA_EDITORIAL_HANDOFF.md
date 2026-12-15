@@ -1,6 +1,6 @@
 # Mira 跨週編輯交接
 
-12/15｜[第 12 輪三角巾](workflow_audits/2026-12-15_scarf12/README.md)第 4 步。使用者核准 12A 定裝並指定 Grok，[動態試拍 01 及對照剪輯](workflow_audits/2026-12-15_scarf12/motion01.md)已備。只生成一次。先看本機 tmp/mira-scarf12/12A/motion/grok01/12A_dog_first_v2.mp4，再看 source.mp4。等候動作回饋，勿重送。W51 週排程未建。
+12/15｜[12A 接手與選版](workflow_audits/2026-12-15_scarf12/RESUME.md)。使用者選「狗先歪頭」的動作 B，指定完成 14 秒。接第 4 步補前段、剪整片，保留原片及 B v2。未交整片，未發布。W51 週排程未建。
 
 12/15｜[第 11 輪試看回饋](workflow_audits/2026-12-15_lab11/README.md)。11A 與 11B 都未讓使用者明顯看出趣味，舊素材可能是限制之一。保留[逐筆選衣查核](workflow_audits/2026-12-15_lab11/research.md)，不重剪該輪。
 
