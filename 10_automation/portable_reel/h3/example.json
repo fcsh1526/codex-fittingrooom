@@ -1,0 +1,16 @@
+{
+  "jobs": [
+    {
+      "id": "surprise01",
+      "type": "video",
+      "mode": "frames",
+      "first": "first.png",
+      "prompt": "One continuous fixed photo-booth portrait, starting exactly from the supplied frame. The fictional adult woman thinks the photo session is over. Her broad smile relaxes, her lips close. She leans forward slightly and tilts her head to inspect the lens, curious. At about 2.5 seconds the booth unexpectedly clicks again. She visibly startles: both eyebrows lift quickly, eyes widen and her lips open into a small round O. She freezes in that unmistakably surprised expression for a full half second, looking straight into the lens, before breaking into a warm embarrassed laugh. Let the surprise register clearly before the laugh. Natural playful acting. Keep her exact facial features, skin tone, hair, navy jacket, stationary red curtain and soft constant lighting. Hands stay down. Entire face stays in frame. No spoken words, camera movement, cut, visible flash or text.",
+      "seconds": 5,
+      "aspect": "9:16",
+      "resolution": "720P",
+      "intensity": "off",
+      "seed": 1210
+    }
+  ]
+}

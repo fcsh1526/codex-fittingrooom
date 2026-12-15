@@ -1,5 +1,7 @@
 # Mira 雲端製作交接
 
+12/15｜[Dot 可攜包](portable_reel/README.md)含無金鑰的六步流程、素材索引、後製、預檢及 [MiniMax H3 notebook](portable_reel/h3/Mira_H3_Colab.ipynb)。12/10 成功收據屬 Runner 任務。此移植版通過離線組圖，尚待 Colab GPU 實測，沒有原始執行筆記本的證據。
+
 成片、配對文案、Muse 直接發布和 IG 貼文回填見 [Reel 交接總表](IG_HANDOFF.md)。接手既有片先核對版本與發文證據。
 
 12/08｜[Colab 試拍及操作偏好](workflow_audits/2026-12-07_colab/README.md)。用內建瀏覽器，不操作本機桌面。優先交次級模型處理，依實際權限分工。試拍依可用 GPU 選規格。

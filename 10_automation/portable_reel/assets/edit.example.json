@@ -1,0 +1,15 @@
+{
+  "cuts": [
+    {
+      "file": "one.mp4",
+      "in": 0,
+      "out": 24
+    },
+    {
+      "file": "two.mp4",
+      "in": 12,
+      "out": 48
+    }
+  ],
+  "mix": null
+}

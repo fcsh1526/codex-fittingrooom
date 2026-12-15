@@ -1,0 +1,13 @@
+{
+  "fps": 24,
+  "panels": [
+    {
+      "image": "first.png",
+      "frames": 24
+    },
+    {
+      "image": "reveal.png",
+      "frames": 36
+    }
+  ]
+}
