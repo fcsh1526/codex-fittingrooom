@@ -8,6 +8,10 @@
 2. **Google Drive** 使用 [800.Codex IG](https://drive.google.com/drive/folders/1hFZQo0CI6noDgrawSnx9xqtq6RVO3DH_) 下的內容週資料夾，按企劃所屬週歸檔。先查既有資料夾 ID，避免以今天的週次另開重複資料夾。成片 MP4 配一份 Google 文件。私人備援、試片、生成任務與發片交付分開存放。GitHub 的連結不會授予 Drive 權限。
 3. **Muse → Instagram**。Muse 可以從 Drive 取用指定的影片與文案，自行在已授權的 IG 帳號發布，無須另派或等待其他發布代理。執行前確認當前環境能操作目標帳號，核對逐片發布指示、暫緩事項、已發布內容及既有排程。僅有檔案或舊紀錄缺回執，無法證明尚未發過。
 
+## 2026-W51｜給 Muse 的發布交接
+
+12/15 使用者已核准 **12A《誰學誰？》14 秒有聲 v1**，請 Muse 查重後在 @mira.fitroom.ai 發布一次。見[交接指示](https://docs.google.com/document/d/14jOmygb9l5_GFLHNRGIe0pyN4BwlJC1R0Ms5J4uyauc/edit?usp=drivesdk)、[正式影片](https://drive.google.com/file/d/1nW4Fv2CVZ8sj_y29CN6e7R5LhASZGSbd/view?usp=drivesdk)、[IG 正文](https://docs.google.com/document/d/1OfuGUxGN773gXtwmb1o6hC19TIF3IO5J7RyNVgzwNQc/edit?usp=drivesdk)及[單片收據](workflow_audits/2026-12-15_scarf12/DELIVERY.md)。保留原創配樂。交片完成，尚未收到 Muse 接手或 IG 排程／發文回報。請回填時間與貼文網址。
+
 ## W47 四組交付
 
 [2026-W47](https://drive.google.com/drive/folders/1vQhzg7Bih3JcC7Q_iSlNQ7hEStvW-Eax) 本次列出 4 支 MP4 與 4 份 Google 文件，逐一核對父資料夾、影片檔案資訊及文案內容。片名連到製作收據。最後一欄指 IG 實際貼文或排程證據。尚未核實的舊交付不能當成待發清單。
@@ -21,7 +25,7 @@
 
 **12/15 再核對。** W47 四支 Drive MP4 的 SHA-256 及文案內容與上次一致。前三支可交 Muse 先核對 IG 既有貼文及排程。查不到回執不代表尚未發文。H3 暫緩。這次沒有執行發文或排程。
 
-**12A《誰學誰？》待整片試看。** [14 秒有聲初剪](workflow_audits/2026-12-15_scarf12/fullcut.md)放在私人製作資料夾。另有 14 秒幾何預演與 6.04 秒試剪。均非發布檔。W51 尚無週排程。[10B](workflow_audits/2026-12-14_home/10B_edit.md)收到正面回饋，還沒有指定版本及發布核准。
+[10B](workflow_audits/2026-12-14_home/10B_edit.md)收到正面回饋，還沒有指定版本及發布核准。
 
 **歷史查重範圍。** W42 兩支、W43 通勤、W44 初批五支與追加五支、W45 五支仍有 Drive 素材。查 [Drive 索引](google_drive_archive_registry.json)與各片收據。W44 追加 M02 取[重做 11 秒版](runs/2026-W44/M02_restart_2026-10-30/PUBLISHING_HANDOFF.txt)，原同路線片廢棄。W45 M01／M02 的[上傳核准](runs/2026-W45/approvals/M01_M02_drive_upload_approval_2026-11-10.json)沒有授權代發。舊批次不自動加入新排程。
 

@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/15 最新｜[12A 交付收據](workflow_audits/2026-12-15_scarf12/DELIVERY.md)。使用者核准 14 秒有聲 v1 並指定 Muse 發布。已交付 [W51 單案](runs/2026-W51/publishing_structure.md) 成片、文案與指示，待 Muse 回報實際貼文。舊待審狀態已結束。
+
 12/15｜[12A 14 秒有聲初剪 v1](workflow_audits/2026-12-15_scarf12/fullcut.md)已存私人製作資料夾，等整片試看。近期 [W47 三支可交接查重](IG_HANDOFF.md)，IG 是否已發仍待核實。W44 追加 M02 後續另有[核准的 11 秒赴約版](runs/2026-W44/M02_restart_2026-10-30/PUBLISHING_HANDOFF.txt)，下方「廢棄」僅指舊同路線版本。
 
 12/15｜[12A 雲端素材入口](workflow_audits/2026-12-15_scarf12/RESUME.md)。私人 Drive 以資料夾名 `12A_誰學誰_製作素材_勿發布` 尋找，優先讀取選定的 B v2。可讀版本庫不代表已取得媒體，也不代表有播放能力。

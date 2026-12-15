@@ -10,6 +10,15 @@
   "week_assignment": "Content ISO week, not generation or upload calendar date",
   "creation_policy": "Search inside the exact root for the content week's folder; reuse its verified ID or create it if absent. Keep research versions distinct from first-wave media. Preserve existing file IDs/links when reorganizing.",
   "weeks": {
+    "2026-W51": {
+      "id": "1u_bjbV-21HaoXWZ_Ggo3aNlSy0QjaWf7",
+      "name": "2026-W51",
+      "parent_id": "1hFZQo0CI6noDgrawSnx9xqtq6RVO3DH_",
+      "path": "800.Codex IG/2026-W51",
+      "url": "https://drive.google.com/drive/folders/1u_bjbV-21HaoXWZ_Ggo3aNlSy0QjaWf7",
+      "folder_verified": "2026-12-15",
+      "delivery_receipt": "10_automation/workflow_audits/2026-12-15_scarf12/DELIVERY.md"
+    },
     "2026-W42": {
       "id": "1wmy-aZDvaAMeEHxmOkY1k-roZ7Hpp_nX",
       "name": "2026-W42",
