@@ -1,0 +1,49 @@
+# Mira Reel｜從成片到 Instagram 的交接總表
+
+2026-12-15 核對。Muse 或 Codex 負責製作與交付。依使用者說明，Grok bot 接手 Instagram 發布。接手人先看下面的版本與狀態，再開對應的 Drive 檔。這頁是交接紀錄，更新本頁不代表已派單。
+
+## 三個接手位置
+
+1. **GitHub main** 保存[製作進度](MIRA_EDITORIAL_HANDOFF.md)、[六步工作流](../11_skills/mira-reel-director/references/six-steps.md)、[資料夾索引](google_drive_archive_registry.json)、審片與授權收據、本頁的逐片索引及發布回填。僅見 W41 五支來源與三支試看片的 MP4。下列 W47 成片在 Drive。重剪仍需原素材，見[同步範圍](GITHUB_SYNC_SCOPE.md)。
+2. **Google Drive** 使用 [800.Codex IG](https://drive.google.com/drive/folders/1hFZQo0CI6noDgrawSnx9xqtq6RVO3DH_) 下的內容週資料夾，按企劃所屬週歸檔。先查既有資料夾 ID，避免以今天的週次另開重複資料夾。成片 MP4 配一份 Google 文件。私人備援、試片、生成任務與發片交付分開存放。GitHub 的連結不會授予 Drive 權限。
+3. **Grok bot → IG** 接手指定版本與文案。製作端不並行發第二次。Grok Imagine 試拍與 Grok bot 發布是不同工作。尚未核實 bot 是否監看資料夾、由誰啟動、如何排程，或在哪裡寫入最新回執。僅看到檔案時，不得推定已接單、已排程或未發過。
+
+## W47 四組交付
+
+[2026-W47](https://drive.google.com/drive/folders/1vQhzg7Bih3JcC7Q_iSlNQ7hEStvW-Eax) 本次列出 4 支 MP4 與 4 份 Google 文件，逐一核對父資料夾、影片檔案資訊及文案內容。片名連到製作收據。最後一欄指 bot 接單或 IG 實際貼文證據。尚未核實的舊交付不能當成待發清單。
+
+| 片名與收據 | Drive 影片 | Google 文件 | 交付時核准範圍 | Bot／IG 回執 |
+|---|---|---|---|---|
+| [窗框去哪了](runs/2026-W47/reels/M05/L01_berry_fitting/REVIEW.md) | [合併 v1 · 19.5 秒](https://drive.google.com/file/d/1O1tyhK8UvyBYDoa_iIl3LFe1hYW4lZtO/view?usp=drivesdk) | [文案](https://docs.google.com/document/d/10K7URHFCxFq_4kOAySk-GACDz1lzllw1a6q-vOEAuFs/edit?usp=drivesdk) | 使用者同意發 IG | 未核實 |
+| [幫朋友留個位子](runs/2026-W47/reels/M05/L01_gallery_A/REVIEW.md) | [A 線 v5 · 12 秒](https://drive.google.com/file/d/1JktfmRk267dZf79mqROq7gx_5XoiawRB/view?usp=drivesdk) | [文案](https://docs.google.com/document/d/1NSlX-Wd9Fqlgf-X7I61EQno2IIT9nSFfAGk5JXuV59k/edit?usp=drivesdk) | 使用者同意發 IG | 未核實 |
+| [再試一次](runs/2026-W47/reels/M02/bookshop/DELIVERY.md) | [雙人 v1 · 16.25 秒](https://drive.google.com/file/d/1kH_C0I1yHmgT44k2C-b3tRJN35h8MS50/view?usp=drivesdk) | [文案](https://docs.google.com/document/d/16y1zKBf_-p8puo7qu-4CJqMVdPkreuCPEWdX4mWy2yc/edit?usp=drivesdk) | 使用者指定雙人版供 IG，文案為交付時另擬 | 未核實 |
+| [還有一張？](runs/2026-W47/reels/M01/early_shadow/DELIVERY.md) | [H3 · 16.04 秒](https://drive.google.com/file/d/1hA8m0v1oy4dosGd72o4wBvjxn7s7x13j/view?usp=drivesdk) | [文案](https://docs.google.com/document/d/1l19X9aCw1oklW9rli4uwNdvWYaLtVWHEAbGOKo48IoA/edit?usp=drivesdk) | **暫緩發布**。僅交接，公開使用許可待核對，文案為草稿 | 未核實 |
+
+**12A《誰學誰？》仍在製作。** [接續卡](workflow_audits/2026-12-15_scarf12/RESUME.md)記錄已選的 B 版動作。14 秒預演與 6.04 秒試剪均不交給 bot。完整成片、核准、內容週與交付尚待完成。W51 尚無週排程。
+
+## 每次交接怎麼做
+
+1. 製作端在[跨週交接](MIRA_EDITORIAL_HANDOFF.md)找到本案最新版本，核對使用者對成片、文案、上傳與發布各自的指示及例外。核准試剪或同意存檔時，保留原授權範圍。遇到暫緩事項，寫明解除條件。
+2. 在確認的內容週交付已選 MP4 與[依規格製作的文案](../09_sops/mira_instagram_caption_sop.md)。回讀兩份檔案，核對所在資料夾、片長、大小與可取得的 SHA-256，確認要貼的正文不含交接提示。若出現新版，列明哪個版本取代舊版並告知發布端，保留歷史收據。
+3. 將同一組影片、文案與核准依據連回本頁。交給發布端時逐片列出，僅讓已有發布指示且無暫緩事項的版本進入發布流程。對方須能讀取這兩份檔案。未收到接手證據時保持「交付完成，接手未核實」。不要因沒有回執而重送。
+4. 發布端先查正確帳號、過往貼文與現有排程，避免重複。按本片指示取用指定原檔與文案正文。完成後回傳 IG 貼文網址、台北時間及對應版本。若只排程，記預定時間及排程依據。失敗記原因，先查是否已送出，再處理重試。
+5. 製作端或有寫入權的接手者將回執更新到單片紀錄與本表，記載實際狀態和證據。若 bot 無法寫 GitHub，由接手者依回執補登。依[主流程](CANONICAL_WORKFLOW.md)回收 24 小時、72 小時與 7 天成效，記實際觀測時間，缺值留空。避免把登入資料或私人憑證寫入公開庫。
+
+### 逐片交接欄位
+
+| 由誰填寫 | 必要資訊 |
+|---|---|
+| 製作端 | 內容週、片名、模特兒、版本、片長、影片及文案連結、核准原話或收據、暫緩事項、交付時間 |
+| 發布端 | 接手確認、目標帳號、重複檢查結果、排程或暫緩狀態、實際貼文網址與台北時間、失敗原因 |
+| 追蹤端 | 對應版本、各時點的實際觀測時間及成效紀錄位置 |
+
+### 查核與歷史範例
+
+[W41 Grok bot 交接清單](https://docs.google.com/document/d/1KnN0c7g4mbRwn3_R-Y_XaK9J-l5MZulKjqfDbZpGSts/edit?usp=drivesdk)示範批次交接。[舊發布盤點](../03_research/publishing_inventory_2026-10-16/inventory.json)可追溯 W37、W41。舊批次的發文時段、音樂與使用方式不能套作現行 bot 設定。W47 資料夾的直接子項沒有同類總清單。以下為本次從 Drive 回讀的檔案識別，方便換機核對。
+
+| 片名 | 位元組 | SHA-256 |
+|---|---:|---|
+| 窗框去哪了 | 5314243 | `bbf274af150049b51bc184251898ff00a049d32f0de4f97899575c8e9ee1681a` |
+| 幫朋友留個位子 | 3610283 | `33e85f8cabd49b81f735ad150d1e37aa37bc9e76af34585dc777913c6e761307` |
+| 再試一次 | 6815960 | `ee8e64506fa23309fa0b97f9711833010bd2647b9d1eae22737cebf33d24c9d2` |
+| 還有一張？ | 6640556 | `3d9663c0c46e9adddc7e65d90d5a43a79afe8b1bfe994d0f4c9a35f4a869bcec` |

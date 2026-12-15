@@ -1,5 +1,5 @@
 {
-  "updated_date": "2026-10-22",
+  "updated_date": "2026-12-15",
   "source": "User-requested Drive organization, verified by connector readback",
   "root": {
     "name": "800.Codex IG",
@@ -10,6 +10,40 @@
   "week_assignment": "Content ISO week, not generation or upload calendar date",
   "creation_policy": "Search inside the exact root for the content week's folder; reuse its verified ID or create it if absent. Keep research versions distinct from first-wave media. Preserve existing file IDs/links when reorganizing.",
   "weeks": {
+    "2026-W42": {
+      "id": "1wmy-aZDvaAMeEHxmOkY1k-roZ7Hpp_nX",
+      "name": "2026-W42",
+      "parent_id": "1hFZQo0CI6noDgrawSnx9xqtq6RVO3DH_",
+      "path": "800.Codex IG/2026-W42",
+      "url": "https://drive.google.com/drive/folders/1wmy-aZDvaAMeEHxmOkY1k-roZ7Hpp_nX",
+      "folder_verified": "2026-12-15"
+    },
+    "2026-W44": {
+      "id": "1F73DNU3SKQdyncofEMrOHWdb-lpfbC7W",
+      "name": "2026-W44",
+      "parent_id": "1hFZQo0CI6noDgrawSnx9xqtq6RVO3DH_",
+      "path": "800.Codex IG/2026-W44",
+      "url": "https://drive.google.com/drive/folders/1F73DNU3SKQdyncofEMrOHWdb-lpfbC7W",
+      "folder_verified": "2026-12-15"
+    },
+    "2026-W45": {
+      "id": "1gMCuKhScFxqIWSjuT29Ue5y7d-df3KN9",
+      "name": "2026-W45",
+      "parent_id": "1hFZQo0CI6noDgrawSnx9xqtq6RVO3DH_",
+      "path": "800.Codex IG/2026-W45",
+      "url": "https://drive.google.com/drive/folders/1gMCuKhScFxqIWSjuT29Ue5y7d-df3KN9",
+      "folder_verified": "2026-12-15"
+    },
+    "2026-W47": {
+      "id": "1vQhzg7Bih3JcC7Q_iSlNQ7hEStvW-Eax",
+      "name": "2026-W47",
+      "parent_id": "1hFZQo0CI6noDgrawSnx9xqtq6RVO3DH_",
+      "path": "800.Codex IG/2026-W47",
+      "url": "https://drive.google.com/drive/folders/1vQhzg7Bih3JcC7Q_iSlNQ7hEStvW-Eax",
+      "folder_verified": "2026-12-15",
+      "delivery_index": "10_automation/IG_HANDOFF.md",
+      "content": "Four MP4 files paired with four Google Docs. Delivery alone does not confirm release or posting."
+    },
     "2026-W37": {
       "id": "1_8YdyNeRMzEWYomVYuqrT5roxCXuYNMK",
       "name": "2026-W37",

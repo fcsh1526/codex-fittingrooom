@@ -1,5 +1,7 @@
 # W47｜冷暖之間，換一個看得見的細節
 
+12/15｜[四支成片、文案及 Grok bot 交接狀態](../../IG_HANDOFF.md)。下方各日期的發文狀態只描述當次交接。
+
 12/10 定版｜[快照亭交接](reels/M01/early_shadow/DELIVERY.md)。H3 版已接受並交付，尚未發布。
 
 12/10｜[快照亭 H3 版](reels/M01/early_shadow/REVIEW.md)只重拍第四次反應。已交付私人預覽，未核准發布。
