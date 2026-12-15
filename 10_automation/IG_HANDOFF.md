@@ -19,7 +19,11 @@
 | [再試一次](runs/2026-W47/reels/M02/bookshop/DELIVERY.md) | [雙人 v1 · 16.25 秒](https://drive.google.com/file/d/1kH_C0I1yHmgT44k2C-b3tRJN35h8MS50/view?usp=drivesdk) | [文案](https://docs.google.com/document/d/16y1zKBf_-p8puo7qu-4CJqMVdPkreuCPEWdX4mWy2yc/edit?usp=drivesdk) | 使用者指定雙人版供 IG，文案為交付時另擬 | 未核實 |
 | [還有一張？](runs/2026-W47/reels/M01/early_shadow/DELIVERY.md) | [H3 · 16.04 秒](https://drive.google.com/file/d/1hA8m0v1oy4dosGd72o4wBvjxn7s7x13j/view?usp=drivesdk) | [文案](https://docs.google.com/document/d/1l19X9aCw1oklW9rli4uwNdvWYaLtVWHEAbGOKo48IoA/edit?usp=drivesdk) | **暫緩發布**。僅交接，公開使用許可待核對，文案為草稿 | 未核實 |
 
-**12A《誰學誰？》仍在製作。** [接續卡](workflow_audits/2026-12-15_scarf12/RESUME.md)記錄已選的 B 版動作。14 秒預演與 6.04 秒試剪均非發文用素材。完整成片、核准、內容週與交付尚待完成。W51 尚無週排程。
+**12/15 再核對。** W47 四支 Drive MP4 的 SHA-256 及文案內容與上次一致。前三支可交 Muse 先核對 IG 既有貼文及排程。查不到回執不代表尚未發文。H3 暫緩。這次沒有執行發文或排程。
+
+**12A《誰學誰？》待整片試看。** [14 秒有聲初剪](workflow_audits/2026-12-15_scarf12/fullcut.md)放在私人製作資料夾。另有 14 秒幾何預演與 6.04 秒試剪。均非發布檔。W51 尚無週排程。[10B](workflow_audits/2026-12-14_home/10B_edit.md)收到正面回饋，還沒有指定版本及發布核准。
+
+**歷史查重範圍。** W42 兩支、W43 通勤、W44 初批五支與追加五支、W45 五支仍有 Drive 素材。查 [Drive 索引](google_drive_archive_registry.json)與各片收據。W44 追加 M02 取[重做 11 秒版](runs/2026-W44/M02_restart_2026-10-30/PUBLISHING_HANDOFF.txt)，原同路線片廢棄。W45 M01／M02 的[上傳核准](runs/2026-W45/approvals/M01_M02_drive_upload_approval_2026-11-10.json)沒有授權代發。舊批次不自動加入新排程。
 
 ## 每次交接怎麼做
 

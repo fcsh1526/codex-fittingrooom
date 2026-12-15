@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/15｜[12A 14 秒有聲初剪 v1](workflow_audits/2026-12-15_scarf12/fullcut.md)已存私人製作資料夾，等整片試看。近期 [W47 三支可交接查重](IG_HANDOFF.md)，IG 是否已發仍待核實。W44 追加 M02 後續另有[核准的 11 秒赴約版](runs/2026-W44/M02_restart_2026-10-30/PUBLISHING_HANDOFF.txt)，下方「廢棄」僅指舊同路線版本。
+
 12/15｜[12A 雲端素材入口](workflow_audits/2026-12-15_scarf12/RESUME.md)。私人 Drive 以資料夾名 `12A_誰學誰_製作素材_勿發布` 尋找，優先讀取選定的 B v2。可讀版本庫不代表已取得媒體，也不代表有播放能力。
 
 12/15｜[Dot 雲端移植與重製驗證](portable_reel/TESTS.md)。H3 快照亭成片、12A 動作 B 和兩支預演重製後與原檔相同。新 notebook 只完成離線驗證。12A 正式長版與發布狀態不變。
