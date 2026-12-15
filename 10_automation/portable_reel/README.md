@@ -9,6 +9,9 @@
 5. 準備 [導演表](assets/director-sheet.template.md)、[提示詞](prompts/TEMPLATES.md)、[後製與驗收](guide/POST.md) 與 [交付收據](assets/HANDOFF.md)。預設不開外部帳號、不發布、不消耗生成額度。
 
 ## 目前先做什麼
+
+12A 請在私人 Drive 列出 006-Mira/12A_誰學誰_製作素材_勿發布。00_START_12A.txt 內有檔案直達連結。B 版不能播放時可先讀 12A_B_v2_frames.jpg。分鏡在 Drive 改名 12A_storyboard_ONLY_14s.mp4，原本機 ZIP 仍叫 boards/12A.mp4。12B 預演仍只在原本機媒體包。
+
 [12A《誰學誰？》](https://github.com/fcsh1526/codex-fittingrooom/blob/main/10_automation/workflow_audits/2026-12-15_scarf12/RESUME.md) 第 4 步。使用者選狗先歪頭的動作 B，要求 14 秒完整版。現有 6.04 秒 B 試剪及 14 秒幾何預演均不可發布。先確認原圖、原片和 B v2 能否解碼，檢查兩條紅巾的 V 邊對位。近景不足時另做核准圖。由人巾揭露狗巾，狗先歪、人晚半拍學，笑開後收尾。沒有授權用 H3 自動重拍這支。W51 未建週排程，沿用跨週單案。
 
 ## 六步與依賴

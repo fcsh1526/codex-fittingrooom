@@ -4,6 +4,8 @@
 
 ## 先核對素材
 
+12/15 補交。原本媒體索引指向本機 ZIP，Muse 無法由 GitHub 直接取得。現已在私人 Google Drive 的 `006-Mira/12A_誰學誰_製作素材_勿發布` 分檔保存，先按資料夾名稱尋找，再直接列出子項。只讀 GitHub 不會取得私人 Drive 權限。先看 `12A_dog_first_v2.mp4`。若平台只能讀圖，可用 `12A_B_v2_frames.jpg` 檢查構圖與順序，另行標記未播放。原片與定裝沿用下方檔名，14 秒預演在 Drive 另名 `12A_storyboard_ONLY_14s.mp4`。這些檔案未進入發布資料夾。
+
 路徑相對於工作根目錄。檔名和校驗碼見[定裝](hero.md)、[動作試拍](motion01.md)、[預演與造型](README.md)。GitHub 的製作紀錄不代表媒體已同步。若缺片，先索取對應檔案，避免重送試拍。
 
 - tmp/mira-scarf12/12A/reel/12A_M02_reel_candidate_A.png 是核准的 M02 與狗同框造型。
