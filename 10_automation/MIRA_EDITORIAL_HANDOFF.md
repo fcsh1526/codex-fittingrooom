@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/15｜[《到家了》10B 三回試剪 v2](workflow_audits/2026-12-14_home/10B_edit.md)。第三回 5 秒表演已接受，前兩回各拍一次。第 5 步，先看本機 tmp/mira-home10/10B/trio_v2/10B_reveal_v2.mp4，再比較 10B_wide_v2.mp4。兩版均為關門後的 13.67 秒，待看片，勿重送生成或發布。W51 週排程仍缺。
+
 12/14｜[《到家了》10B 三套造型](workflow_audits/2026-12-14_home/10B.md)皆已核准。第 4 步，[第三回 Grok 試拍及 H3 撤單紀錄](workflow_audits/2026-12-14_home/10B_motion.md)。第三套已生成一次，待看本機 tmp/mira-home10/10B/motion03/grok01/10B_03_grok_5s.mp4。先看提鞋和併腳是否有趣。H3 已撤，勿重送。前兩回未拍，未定版或發布。
 
 12/14｜[《到家了》10A、10B 兩版分鏡](workflow_audits/2026-12-14_home/README.md)。第 3 步已輸出兩支 15 秒靜音動畫，位置 tmp/mira-home10/10a.mp4 與 10b.mp4。待首看，先驗第三回的動作是否能看懂。未動用生成額度，尚未選案。
