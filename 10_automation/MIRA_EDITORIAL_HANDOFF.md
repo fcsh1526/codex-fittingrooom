@@ -1,6 +1,8 @@
 # Mira 跨週編輯交接
 
-12/15｜[第 11 輪五案評選與預演](workflow_audits/2026-12-15_lab11/README.md)。第 3 步，先看 tmp/mira-lab11/v2/11A.mp4 和 11B.mp4。尚無使用者選案，未生成或發布。看完再開[研究與逐筆選衣查核](workflow_audits/2026-12-15_lab11/research.md)。開放新企劃採至少五案、兩支預演、擇一製作。指定單案及局部修剪延續上次決定。
+12/15｜[第 12 輪三角巾與兩支預演](workflow_audits/2026-12-15_scarf12/README.md)。第 4 步，導演選 12A，M02 v3 與小狗的[全身定裝候選](workflow_audits/2026-12-15_scarf12/hero.md)待看圖，沒有送動態。W51 週排程未建。
+
+12/15｜[第 11 輪試看回饋](workflow_audits/2026-12-15_lab11/README.md)。11A 與 11B 都未讓使用者明顯看出趣味，舊素材可能是限制之一。保留[逐筆選衣查核](workflow_audits/2026-12-15_lab11/research.md)，不重剪該輪。
 
 12/15｜[《到家了》10B 三回試剪 v2 與回饋](workflow_audits/2026-12-14_home/10B_edit.md)。第 5 步，使用者回覆「還不錯」，未指定偏好。保留本機 tmp/mira-home10/10B/trio_v2/ 的 10B_reveal_v2.mp4 和 10B_wide_v2.mp4，均為關門後的 13.67 秒。尚未定版或核准發布。W51 週排程仍缺。
 
