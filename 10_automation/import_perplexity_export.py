@@ -1,10 +1,16 @@
 ﻿import argparse
 import csv
+import datetime as dt
 import io
 import re
 import sys
 import urllib.request
 from pathlib import Path
+
+if __package__:
+    from .check_trend_notes import check as check_trend_notes
+else:
+    from check_trend_notes import check as check_trend_notes
 
 
 DATABASE_FIELDS = [
@@ -166,6 +172,15 @@ def import_rows(source, database_path, week, dry_run=False):
     if not normalized:
         raise ValueError("CSV was found, but no usable prompt rows had trend_name and clothing_item.")
 
+    # Existing weekly inputs remain usable. Never silently promote them to verified trends.
+    as_of = dt.date.today()
+    issues = [{"id": row["id"], "missing_or_invalid": problems} for row in normalized
+              if (problems := check_trend_notes(row["notes"], as_of))]
+    if issues:
+        print(f"Trend evidence needs review for {len(issues)}/{len(normalized)} rows: "
+              + ", ".join(item["id"] for item in issues)
+              + ". Treat as styling ideas only pending source review.", file=sys.stderr)
+
     existing = load_database(database_path)
     replacement_keys = {(row["week"], row["id"]) for row in normalized}
     kept = [row for row in existing if (clean(row.get("week")), clean(row.get("id"))) not in replacement_keys]
@@ -176,6 +191,7 @@ def import_rows(source, database_path, week, dry_run=False):
 
     return {
         "source_rows": len(source_rows),
+        "trend_evidence_issues": issues,
         "imported_rows": len(normalized),
         "kept_rows": len(kept),
         "total_rows": len(merged),

@@ -179,6 +179,9 @@ CSV 規則：
 - affiliate_links 先留空。
 - status 固定填 draft。
 - notes 以固定順序放入 `audience_problem=...; editorial_answer=...; opening_hook=...; visual_proof=...; practical_rule=...;`，其後才補全球趨勢來源脈絡、適合平台或台灣落地提醒。不要在這些值內使用分號。
+- 以上五項後在同一列 notes 補足款式證據。固定格式如下，日期用實際刊期，網址直達文章。
+  source_1_url=文章直連; source_1_date=YYYY-MM-DD; source_1_claim=這篇支持的款式特徵; source_2_url=另一網域的文章直連; source_2_date=YYYY-MM-DD; source_2_claim=第二篇支持的特徵; taiwan_localization=具體場景與改動; screen_test=哪個動作能看出差異;
+- 兩個來源可重用，仍要按該列衣物說明支持範圍。台灣商品頁另列 local_url，款式有差異需指出。海外報導與商品上架都無法單獨證明台灣熱度。證據不足的點子留在候選附註。
 - 欄位內如果有逗號，請用雙引號包住，避免 CSV 壞掉。
 
 ## 9. Codex Production 備忘

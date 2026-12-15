@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/15｜[第 11 輪五案評選與預演](workflow_audits/2026-12-15_lab11/README.md)。第 3 步，先看 tmp/mira-lab11/v2/11A.mp4 和 11B.mp4。尚無使用者選案，未生成或發布。看完再開[研究與逐筆選衣查核](workflow_audits/2026-12-15_lab11/research.md)。開放新企劃採至少五案、兩支預演、擇一製作。指定單案及局部修剪延續上次決定。
+
 12/15｜[《到家了》10B 三回試剪 v2 與回饋](workflow_audits/2026-12-14_home/10B_edit.md)。第 5 步，使用者回覆「還不錯」，未指定偏好。保留本機 tmp/mira-home10/10B/trio_v2/ 的 10B_reveal_v2.mp4 和 10B_wide_v2.mp4，均為關門後的 13.67 秒。尚未定版或核准發布。W51 週排程仍缺。
 
 12/14｜[《到家了》10B 三套造型](workflow_audits/2026-12-14_home/10B.md)皆已核准。第 4 步，[第三回 Grok 試拍及 H3 撤單紀錄](workflow_audits/2026-12-14_home/10B_motion.md)。第三套已生成一次，待看本機 tmp/mira-home10/10B/motion03/grok01/10B_03_grok_5s.mp4。先看提鞋和併腳是否有趣。H3 已撤，勿重送。前兩回未拍，未定版或發布。

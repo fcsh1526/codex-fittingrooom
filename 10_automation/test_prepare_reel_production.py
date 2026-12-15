@@ -64,7 +64,11 @@ class ProductionTests(unittest.TestCase):
         self.assertEqual(len(briefs), 5)
         for brief in briefs:
             sheet = brief.read_text(encoding='utf-8')
-            self.assertIn('先留三案', sheet)
+            self.assertIn('先留五案', sheet)
+            for idea in 'ABCDE':
+                self.assertIn(f'| {idea} |', sheet)
+            self.assertIn('製作可行性', sheet)
+            self.assertIn('兩個不同網域', sheet)
             self.assertIn('先看後說', sheet)
             self.assertIn('目前步驟', sheet)
             self.assertIn('有效核准', sheet)
