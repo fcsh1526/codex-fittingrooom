@@ -1,6 +1,6 @@
 # Mira 雲端製作交接
 
-成片、配對文案、Grok bot 接手和 IG 貼文回填見 [Reel 交接總表](IG_HANDOFF.md)。接手既有片先核對版本與發文證據。
+成片、配對文案、Muse 直接發布和 IG 貼文回填見 [Reel 交接總表](IG_HANDOFF.md)。接手既有片先核對版本與發文證據。
 
 12/08｜[Colab 試拍及操作偏好](workflow_audits/2026-12-07_colab/README.md)。用內建瀏覽器，不操作本機桌面。優先交次級模型處理，依實際權限分工。試拍依可用 GPU 選規格。
 

@@ -4,7 +4,7 @@ This repository is the shared production workspace for computer A, computer B, a
 
 ## Start Here
 
-[Mira Reel 交接總表｜Muse、Codex、Grok bot](10_automation/IG_HANDOFF.md) · [跨週製作進度](10_automation/MIRA_EDITORIAL_HANDOFF.md)
+[Mira Reel 交接總表｜Muse、Codex 與 IG 發布](10_automation/IG_HANDOFF.md) · [跨週製作進度](10_automation/MIRA_EDITORIAL_HANDOFF.md)
 
 1. Pull GitHub:
 
