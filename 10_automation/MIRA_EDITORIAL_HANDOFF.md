@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/16 續｜[13B 人物試拍 01](workflow_audits/2026-12-16_dot13/motion01.md)。使用者接受 B 與 M01 v1 定裝，Grok 已拍一次。6 秒有聲反應試剪與手持飲料前景候選等試看，尚未合成 14 秒。先讀新收據，避免重送。
+
 12/16｜[13 圓點裙](workflow_audits/2026-12-16_dot13/README.md)為跨週獨立單片。[兩支 14 秒無聲分鏡與 13B 定裝 v1](workflow_audits/2026-12-16_dot13/REVIEW.md)已備妥。導演預選 B，待使用者看 M01 定裝與故事。媒體在本機，尚未試拍。接續前先查核准版本。12A 維持已交 Muse 待發布回報。
 
 12/15 最新｜[12A 交付收據](workflow_audits/2026-12-15_scarf12/DELIVERY.md)。使用者核准 14 秒有聲 v1 並指定 Muse 發布。已交付 [W51 單案](runs/2026-W51/publishing_structure.md) 成片、文案與指示，待 Muse 回報實際貼文。舊待審狀態已結束。
