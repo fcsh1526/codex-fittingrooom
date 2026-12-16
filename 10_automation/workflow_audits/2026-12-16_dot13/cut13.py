@@ -116,7 +116,7 @@ def sample():
         for k,f in enumerate(marks[j*15:j*15+15]):
             img.paste(render(f).resize((180,320),Image.Resampling.LANCZOS),(k%5*180,k//5*320))
         img.save(D/f'layout{j}.jpg',quality=94)
-if arg.test:
+if arg.test and __name__=='__main__':
     sample()
     sys.exit(0)
 def score():
@@ -209,4 +209,4 @@ def encode():
                     for im in pool.map(render,range(j,j+12)):pipe.write(im.tobytes())
             if proc.wait():raise RuntimeError("encode failed")
     print(out,hashlib.sha256(out.read_bytes()).hexdigest())
-encode()
+if __name__=='__main__':encode()
