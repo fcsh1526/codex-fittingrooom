@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/16｜[13 圓點裙](workflow_audits/2026-12-16_dot13/README.md)為跨週獨立單片。[兩支 14 秒無聲分鏡與 13B 定裝 v1](workflow_audits/2026-12-16_dot13/REVIEW.md)已備妥。導演預選 B，待使用者看 M01 定裝與故事。媒體在本機，尚未試拍。接續前先查核准版本。12A 維持已交 Muse 待發布回報。
+
 12/15 最新｜[12A 交付收據](workflow_audits/2026-12-15_scarf12/DELIVERY.md)。使用者核准 14 秒有聲 v1 並指定 Muse 發布。已交付 [W51 單案](runs/2026-W51/publishing_structure.md) 成片、文案與指示，待 Muse 回報實際貼文。舊待審狀態已結束。
 
 12/15｜[12A 14 秒有聲初剪 v1](workflow_audits/2026-12-15_scarf12/fullcut.md)已存私人製作資料夾，等整片試看。近期 [W47 三支可交接查重](IG_HANDOFF.md)，IG 是否已發仍待核實。W44 追加 M02 後續另有[核准的 11 秒赴約版](runs/2026-W44/M02_restart_2026-10-30/PUBLISHING_HANDOFF.txt)，下方「廢棄」僅指舊同路線版本。
