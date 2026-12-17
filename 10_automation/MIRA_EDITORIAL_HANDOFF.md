@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/17 驗收｜[14B v2 雲端交叉驗收](workflow_audits/2026-12-17_dot14/CROSS_REVIEW.md)。指定 B 後已由 Dot 完成 Grok 版本，技術交付通過。流蘇連戲、尾拍受力與核准紀錄回填仍有缺口。待獨立首看，未核准發布。14B H3 未測。
+
 12/17 續｜[Dot 試片字幕核對](workflow_audits/2026-12-17_dot14/DOT.md)及 [v1.2 雲端接手](portable_reel/DOT_START.md)。[14A／14B](workflow_audits/2026-12-17_dot14/README.md) 在第 3 步無聲預演，未用生成額度。12A、13B 的 Muse 交接維持原狀。
 
 12/17 更新｜使用者已指定 [13B v4 連同文案交接](workflow_audits/2026-12-16_dot13/DELIVERY.md)。[W51](runs/2026-W51/publishing_structure.md) 已放正式影片、IG 正文及 Muse 指示。下方定版時的待交接狀態已結束，接手與發文待回報。
