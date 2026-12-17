@@ -12,6 +12,7 @@
 穿搭證據另寫「同一人、同一套，特寫 [衣料／縫線／配色]，不改造衣服」。輪播 A 全身、B 場景、C 配件獨立處理。
 
 ## 04｜Grok 或 H3 單鏡
+只送動作、光線和連續性。英文結尾固定帶入 “Silent physical performance. Clean photographic image throughout. No speech, subtitles, captions, title cards, typography, graphic overlays or watermarks.” 首幀先看有沒有文字。禁止將 IG 內文、分鏡標示、評論或對白當成生成提示的一部分。
 “Start exactly on the approved frame. One continuous [duration] shot. [Who] notices [specific target] at [screen direction]. First [cause], then [visible response], after [short pause] [second action]. Finish on [pose, eyeline, natural expression] with a usable editing handle. Camera [locked / route]. Preserve [face, clothing details, floor contact, props, light]. No cuts, text or dialogue.”
 H3 只把改好的動作描述放入 notebook 的 prompt。不能直接把這份卡丟進監看佇列。先檢查原片的實際動作，允許合理變體。
 
@@ -19,4 +20,5 @@ H3 只把改好的動作描述放入 notebook 的 prompt。不能直接把這份
 「根據 [逐鏡實際可用格] 寫兩種尾拍和剪輯表，分列預測與實測。用 [有權使用的音樂／原創音效] 呼應兩次動作，於 [反應] 前留半拍。標記原聲去留、接點、重複格、聲畫同步、人物與道具連續性、不能證明的項目。先交中性編號影片，別預告答案。」
 
 ## 06｜文案
+另存 IG_caption.txt 或獨立 Google 文件。不得回灌影片或交給自動字幕工具。
 「照 [核准成片] 中看得見的服裝細節寫繁中短文。第一句指出一個搭配問題，第二句給能直接照做的方法。不要捏造品牌、合作或試穿。依個案處理必要揭露。把實際貼文正文和內部交接備註分開，先依 guide/mira_instagram_caption_sop.md 查核。」

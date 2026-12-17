@@ -1,4 +1,5 @@
 # H3｜可驗證的界線
+動作提示依 [單鏡模板](../prompts/TEMPLATES.md) 製作。執行後先保留未剪 MP4，再按 [無字流程](../DOT_START.md) 查核原片。歷史範例與 notebook 的預設值保留作對照，勿將 IG 正文加進工作。
 - 2026-12-10 的 [Mira 製作紀錄](https://github.com/fcsh1526/codex-fittingrooom/blob/main/10_automation/runs/2026-W47/reels/M01/early_shadow/REVIEW.md) 與私人 Drive done、receipt.json、surprise01.mp4 對應。只摘錄不含帳號等資訊的 [history.json](history.json)。G4、A100 當時未取得，實際為 L4。歷史工作以 h3run.py 為入口，收據顯示退出碼 0、單鏡完成。5 秒、9:16、720P、seed 1210、intensity off 的原始輸出為 704×1280、5.17 秒。交接時沿用未核實公開使用許可的暫緩狀態。
 - 沒有找到可證明當時執行的 .ipynb。原執行環境版本也未記錄。Mira_H3_Colab.ipynb 把相同工作格式移到可手動開啟的 Colab，沿用 [dseditor 的 Runner](https://github.com/dseditor/h3-colab-skill) 所用的遠端程式架構。未把 Wan、Toybox 或一般範例冒作原檔。嵌入文字檔含上游 MIT 授權與各來源 Git blob ID，涵蓋 remote_job.py、h3graph.py、三種 API 工作流及 selftest_graph.py。只選取影片路徑。外部 ComfyUI、模型、節點及套件於執行時取得，各有條款且版本可能改變。
 - [example.json](example.json) 保留成功的單鏡參數，將首幀路徑改為 first.png、年齡描述泛化。只可作為範例，不可直接投遞到 Drive。這是歷史鏡頭設定，不代表有新一輪使用 GPU 或發布的授權。

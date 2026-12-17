@@ -1,4 +1,6 @@
 # Mira Reel｜Dot 雲端接手包
+**2026-12-17 · v1.2** 先讀 [Dot 開工與無字試片檢查](DOT_START.md)。預設原片、預演、粗剪與交片均不加字幕、片頭字卡或解說。IG caption 是貼文正文，獨立存放。切換工具時隨片交接原片與剪輯版的證據。下方為初版基準。
+
 2026-12-15 · v1 · 文件與程式以 Mira main 的 5868d00 為基準。這份包可在具備檔案與終端機的雲端工作區使用。若 Dot 只能讀檔，請先核對素材、做分鏡和寫剪輯表，將需要執行的步驟移交可執行 Python 或 Colab 的環境。先讀[即時製作狀態](https://github.com/fcsh1526/codex-fittingrooom/blob/main/10_automation/MIRA_EDITORIAL_HANDOFF.md)及[發片交接](https://github.com/fcsh1526/codex-fittingrooom/blob/main/10_automation/IG_HANDOFF.md)。
 
 ## 五分鐘接手
@@ -8,7 +10,9 @@
 4. [H3 notebook](h3/Mira_H3_Colab.ipynb) 可單獨上傳 Colab，內含程式與工作流，無需桌面端監看。先看[驗證範圍](h3/README.md)。**已跑通的紀錄屬 Runner 任務，這份重建的 notebook 只通過離線測試。**
 5. 準備 [導演表](assets/director-sheet.template.md)、[提示詞](prompts/TEMPLATES.md)、[後製與驗收](guide/POST.md) 與 [交付收據](assets/HANDOFF.md)。預設不開外部帳號、不發布、不消耗生成額度。
 
-## 目前先做什麼
+## 歷史範例與最新狀態
+
+12A 和 [13B v4](https://github.com/fcsh1526/codex-fittingrooom/blob/main/10_automation/workflow_audits/2026-12-16_dot13/DELIVERY.md) 已交接，勿重跑。第 14 支見[工作表](https://github.com/fcsh1526/codex-fittingrooom/blob/main/10_automation/workflow_audits/2026-12-17_dot14/README.md)。以即時製作狀態決定接手點。
 
 12A 請在私人 Drive 列出 006-Mira/12A_誰學誰_製作素材_勿發布。00_START_12A.txt 內有檔案直達連結。B 版不能播放時可先讀 12A_B_v2_frames.jpg。分鏡在 Drive 改名 12A_storyboard_ONLY_14s.mp4，原本機 ZIP 仍叫 boards/12A.mp4。12B 預演仍只在原本機媒體包。
 

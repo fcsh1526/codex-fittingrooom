@@ -19,13 +19,21 @@ n=90*160
 count=len(raw)//n
 timing=[float(t) for t in re.findall(r'\bn:\s*\d+\s+pts:\s*-?\d+\s+pts_time:\s*([.eE+\d-]+)',log)]
 sizes=sorted(set(re.findall(r'\bs:(\d+x\d+)\s',log)))
-audio='Audio:' in log.split('Stream mapping:')[0]
+inputs=log.split('Stream mapping:')[0]
+audio='Audio:' in inputs
+subtitles=[s.strip() for s in inputs.splitlines() if re.search(r'Stream #\d+:\d+.*:\s*Subtitle:',s)]
 duplicates=[i for i in range(1,count) if raw[(i-1)*n:i*n]==raw[i*n:(i+1)*n]]
 bad=[i for i in range(1,len(timing)) if abs(timing[i]-timing[i-1]-1/a.fps)>0.001]
-fail=not count or len(raw)%n or len(timing)!=count or bool(bad) or (a.audio and not audio) or (a.frames is not None and count!=a.frames)
+decode_fail=not count or len(raw)%n or len(timing)!=count or bool(bad) or (a.audio and not audio) or (a.frames is not None and count!=a.frames)
 if a.vertical:
-    fail=fail or len(sizes)!=1 or any(int(w)*16!=int(h)*9 for w,h in (s.split('x') for s in sizes))
+    decode_fail=decode_fail or len(sizes)!=1 or any(int(w)*16!=int(h)*9 for w,h in (s.split('x') for s in sizes))
+fail=decode_fail or bool(subtitles)
+from text_review import candidates
+suspects=candidates(str(a.video),a.fps)
 print(json.dumps(dict(file=a.video.name,frames=count,size=sizes,audio=audio,pts=len(timing),timing_warnings=bad,
-                      repeated_thumbnail_review=duplicates,decode_timing_check='FAIL' if fail else 'PASS',
+                      repeated_thumbnail_review=duplicates,decode_timing_check='FAIL' if decode_fail else 'PASS',
+                      subtitle_streams=subtitles,subtitle_track_check='FAIL' if subtitles else 'PASS',
+                      fixed_text_candidates=suspects,burned_in_text_review='inspect flagged frames' if suspects else 'pending',
+                      technical_check='FAIL' if fail else 'PASS',
                       visual_review='pending',sha256=hashlib.sha256(a.video.read_bytes()).hexdigest()),ensure_ascii=False))
 raise SystemExit(1 if fail else 0)

@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/17 續｜[Dot 試片字幕核對](workflow_audits/2026-12-17_dot14/DOT.md)及 [v1.2 雲端接手](portable_reel/DOT_START.md)。[14A／14B](workflow_audits/2026-12-17_dot14/README.md) 在第 3 步無聲預演，未用生成額度。12A、13B 的 Muse 交接維持原狀。
+
 12/17 更新｜使用者已指定 [13B v4 連同文案交接](workflow_audits/2026-12-16_dot13/DELIVERY.md)。[W51](runs/2026-W51/publishing_structure.md) 已放正式影片、IG 正文及 Muse 指示。下方定版時的待交接狀態已結束，接手與發文待回報。
 
 12/17｜[13B v4 已定版](workflow_audits/2026-12-16_dot13/ACCEPTED.md)。已核對私人 Drive 備份與文案草稿。使用者接受影片，未指示發布。12A 的 Muse 發布指示僅適用於 12A。

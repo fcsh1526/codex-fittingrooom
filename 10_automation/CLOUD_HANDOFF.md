@@ -1,5 +1,7 @@
 # Mira 雲端製作交接
 
+12/17｜Dot 先讀 [v1.2 開工與無字驗收](portable_reel/DOT_START.md)。新環境可重建第 14 支兩案，先不使用額度。若回報讀到舊包，改取 main 的整個 portable_reel，勿混用新舊檔。[字幕案例與證據界線](workflow_audits/2026-12-17_dot14/DOT.md)。
+
 12/15｜[Dot 可攜包](portable_reel/README.md)含無金鑰的六步流程、素材索引、後製、預檢及 [MiniMax H3 notebook](portable_reel/h3/Mira_H3_Colab.ipynb)。12/10 成功收據屬 Runner 任務。此移植版通過離線組圖，尚待 Colab GPU 實測，沒有原始執行筆記本的證據。
 
 成片、配對文案、Muse 直接發布和 IG 貼文回填見 [Reel 交接總表](IG_HANDOFF.md)。接手既有片先核對版本與發文證據。

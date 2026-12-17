@@ -26,5 +26,5 @@ if ed.get('mix'):
     ins+=['-i',local(ed['mix'])]
     audio=['-map',f'{len(tags)}:a:0','-af',f'aresample=48000,apad,atrim=duration={total/24:.9f},asetpts=PTS-STARTPTS','-c:a','aac','-b:a','192k']
 a.output.parent.mkdir(parents=True,exist_ok=True)
-sp.run([os.getenv('FFMPEG','ffmpeg'),'-v','error','-n','-xerror',*ins,'-filter_complex',';'.join(filters),'-map','[v]',*audio,'-fps_mode','passthrough','-c:v','libx264','-crf','16','-movflags','+faststart',str(a.output)],check=True)
+sp.run([os.getenv('FFMPEG','ffmpeg'),'-v','error','-n','-xerror',*ins,'-filter_complex',';'.join(filters),'-map','[v]',*audio,'-sn','-fps_mode','passthrough','-c:v','libx264','-crf','16','-movflags','+faststart',str(a.output)],check=True)
 sp.run([sys.executable,str(Path(__file__).with_name('qa.py')),str(a.output),'--frames',str(total),'--vertical']+(['--audio'] if ed.get('mix') else []),check=True)
