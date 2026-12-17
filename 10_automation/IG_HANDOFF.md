@@ -10,6 +10,8 @@
 
 ## 2026-W51｜給 Muse 的發布交接
 
+12/17 使用者指定 **14B《窗邊的紅布》窗台重拍 R1** 交接發 IG。請 Muse 在 @mira.fitroom.ai 確認無重複貼文與排程後發布一次。見 [Muse 指示](https://docs.google.com/document/d/1AZUvD_pQ36KfiuiJLoV4LphuZeC2T8wSd5OMrAjU7Pg/edit?usp=drivesdk)、[正式影片](https://drive.google.com/file/d/1e-9BNxmEE-cIDImFgDJ3swIedqlxzc1L/view?usp=drivesdk)、[IG 正文](https://docs.google.com/document/d/1XOpTHp91CXEj4_uLjYphJQeXbuaMdpAKlxWKmciMZOo/edit?usp=drivesdk)及[交付收據](workflow_audits/2026-12-17_dot14/DELIVERY.md)。已完成 Drive 交接，接手及發文待回報。
+
 12/17 使用者確認 **13B《圓點裙》14 秒有聲 v4** 連同文案交接。請 Muse 先查 @mira.fitroom.ai 是否已發或排程，確認無重複再發布一次。見[發布指示](https://docs.google.com/document/d/1x8MDQdO4_Kk_x6jEak9oWr4fYuLJXXFsO2ulkAVJY3Q/edit?usp=drivesdk)、[正式影片](https://drive.google.com/file/d/1REPxcizBDuuis5nHotHSJt6Z9_ZCTtEu/view?usp=drivesdk)、[IG 正文](https://docs.google.com/document/d/1IrQj2h5tDq6woq3q00N9lm25yqpR0YNCF8wj0D9MV3M/edit?usp=drivesdk)及[單片收據](workflow_audits/2026-12-16_dot13/DELIVERY.md)。請保留原音並回填台北時間和貼文網址。交接檔已備，待接手回執。
 
 12/15 使用者已核准 **12A《誰學誰？》14 秒有聲 v1**，請 Muse 查重後在 @mira.fitroom.ai 發布一次。見[交接指示](https://docs.google.com/document/d/14jOmygb9l5_GFLHNRGIe0pyN4BwlJC1R0Ms5J4uyauc/edit?usp=drivesdk)、[正式影片](https://drive.google.com/file/d/1nW4Fv2CVZ8sj_y29CN6e7R5LhASZGSbd/view?usp=drivesdk)、[IG 正文](https://docs.google.com/document/d/1OfuGUxGN773gXtwmb1o6hC19TIF3IO5J7RyNVgzwNQc/edit?usp=drivesdk)及[單片收據](workflow_audits/2026-12-15_scarf12/DELIVERY.md)。保留原創配樂。交片完成，尚未收到 Muse 接手或 IG 排程／發文回報。請回填時間與貼文網址。

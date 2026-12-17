@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/17 交接｜[14B 窗邊的紅布 R1](workflow_audits/2026-12-17_dot14/DELIVERY.md)已核准交 Muse 發 IG 一次，W51 檔案齊備，待回報。[Dot 導演練習](workflow_audits/2026-12-17_dot14/DOT_DIRECTING.md)分開驗證提案、依試看修訂與實際拍攝。
+
 12/17 回填｜[14B 窗台重拍 R1 整片接受](workflow_audits/2026-12-17_dot14/R1_ACCEPTED.md)。使用者回覆「超好」。保留 14 秒有聲版，結束待試看狀態。未交接或發布。
 
 12/17 最新｜[14B 窗台重拍 R1 有聲試看版](workflow_audits/2026-12-17_dot14/R1_GROK.md)。使用者已核准新圖及 Grok 重拍。兩支全新鏡頭完成 14 秒無字試剪，待整片反應。尚未交接或發布。
