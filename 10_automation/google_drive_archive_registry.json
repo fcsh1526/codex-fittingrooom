@@ -1,5 +1,5 @@
 {
-  "updated_date": "2026-12-15",
+  "updated_date": "2026-12-17",
   "source": "User-requested Drive organization, verified by connector readback",
   "root": {
     "name": "800.Codex IG",
@@ -16,8 +16,12 @@
       "parent_id": "1hFZQo0CI6noDgrawSnx9xqtq6RVO3DH_",
       "path": "800.Codex IG/2026-W51",
       "url": "https://drive.google.com/drive/folders/1u_bjbV-21HaoXWZ_Ggo3aNlSy0QjaWf7",
-      "folder_verified": "2026-12-15",
-      "delivery_receipt": "10_automation/workflow_audits/2026-12-15_scarf12/DELIVERY.md"
+      "folder_verified": "2026-12-17",
+      "delivery_receipt": "10_automation/workflow_audits/2026-12-15_scarf12/DELIVERY.md",
+      "delivery_receipts": {
+        "12A": "10_automation/workflow_audits/2026-12-15_scarf12/DELIVERY.md",
+        "13B": "10_automation/workflow_audits/2026-12-16_dot13/DELIVERY.md"
+      }
     },
     "2026-W42": {
       "id": "1wmy-aZDvaAMeEHxmOkY1k-roZ7Hpp_nX",

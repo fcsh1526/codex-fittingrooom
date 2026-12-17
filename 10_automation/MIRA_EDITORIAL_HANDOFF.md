@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/17 更新｜使用者已指定 [13B v4 連同文案交接](workflow_audits/2026-12-16_dot13/DELIVERY.md)。[W51](runs/2026-W51/publishing_structure.md) 已放正式影片、IG 正文及 Muse 指示。下方定版時的待交接狀態已結束，接手與發文待回報。
+
 12/17｜[13B v4 已定版](workflow_audits/2026-12-16_dot13/ACCEPTED.md)。已核對私人 Drive 備份與文案草稿。使用者接受影片，未指示發布。12A 的 Muse 發布指示僅適用於 12A。
 
 12/16 續｜[13B v4 手邊錯視](workflow_audits/2026-12-16_dot13/v4.md)。依使用者截圖改用左側手部近景，小白點、傘尖出框，同一把傘移開才見白裙。v3 全身換裙方向已退回。v4 本機待試看，未交 Muse 或發布。
