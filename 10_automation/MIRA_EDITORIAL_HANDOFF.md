@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/17 續｜[14B 窗邊重拍 R1](workflow_audits/2026-12-17_dot14/RESHOOT_R1.md)。使用者指定重做，停止舊片重剪。新全景待看圖。窗簾錯認與人貓靠近收尾取代起身再抓的尾拍。15 號是 Dot 另案。
+
 12/17 驗收｜[14B v2 雲端交叉驗收](workflow_audits/2026-12-17_dot14/CROSS_REVIEW.md)。指定 B 後已由 Dot 完成 Grok 版本，技術交付通過。流蘇連戲、尾拍受力與核准紀錄回填仍有缺口。待獨立首看，未核准發布。14B H3 未測。
 
 12/17 續｜[Dot 試片字幕核對](workflow_audits/2026-12-17_dot14/DOT.md)及 [v1.2 雲端接手](portable_reel/DOT_START.md)。[14A／14B](workflow_audits/2026-12-17_dot14/README.md) 在第 3 步無聲預演，未用生成額度。12A、13B 的 Muse 交接維持原狀。
