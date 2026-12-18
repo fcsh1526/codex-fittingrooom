@@ -1,5 +1,6 @@
 """Original Mira 16 blocking study. Python+Pillow, FFmpeg on PATH or FFMPEG."""
 import os,sys,random,subprocess as sp
+REVEAL='--reveal' in sys.argv
 from pathlib import Path
 from math import cos,sin,pi
 from PIL import Image,ImageDraw
@@ -256,7 +257,13 @@ def finger(x,y,curl):
 def dance(t):
     # Key settles, the finger offers a pivot. Pause after the curtsy.
     z=1.37-.43*e(t,.1,2.72)+.38*e(t,3.05,5.64)-.26*e(t,7.45,9.59)+.36*e(t,9.66,11.69)
-    camera(170+15*e(t,3,5),396-69*e(t,0,2.66)-85*e(t,3,5.63)+51*e(t,7.48,9.65)-32*e(t,9.68,11.6),z)
+    cy=396-69*e(t,0,2.66)-85*e(t,3,5.63)+51*e(t,7.48,9.65)-32*e(t,9.68,11.6)
+    if REVEAL:
+        # Keep platform below frame until the turn is established.
+        move=e(t,1.43,3.18)
+        z=mix(2.92-.16*e(t,0,1.55),z,move)
+        cy=mix(250,cy,move)
+    camera(170+15*e(t,3,5),cy,z)
     room(t);pedestal(t)
     global X,Y,S
     save=X,Y,S
@@ -266,6 +273,7 @@ def dance(t):
     dip=e(t,9.85,10.61)-e(t,10.92,11.72)
     spin=e(t,5.76,9.07)
     a=pi+pi*3*e(t,-.45,3.23)+pi*4*spin
+    if REVEAL:a-=1.24*(1-e(t,0,3.23))
     smile=e(t,4.2,5.87)
     look=e(t,3,4.3)
     speed=.68*sin(pi*e(t,-1.6,3.23))+sin(pi*spin)
@@ -291,13 +299,15 @@ def frame(k,i):
     return im.resize((540,960),Image.Resampling.LANCZOS)
 if __name__=='__main__':
     path=Path(sys.argv[1]);path.mkdir(exist_ok=True,parents=True)
-    for k in 'AB':
+    for k in ('B' if REVEAL else 'AB'):
         sheet=Image.new('RGB',(6*162,576))
-        for j,t in enumerate([0,1.53,2.35,3.7,4.55,5.65,6.95,7.8,9.2,10.6,12.23,13.84]):
+        times=[0,.8,1.5,2,2.2,2.4,2.6,2.8,3.2,5.65,10.6,12.23] if REVEAL else [0,1.53,2.35,3.7,4.55,5.65,6.95,7.8,9.2,10.6,12.23,13.84]
+        for j,t in enumerate(times):
             sheet.paste(frame(k,round(t*24)).resize((162,288)),(j%6*162,j//6*288))
-        sheet.save(path/('check'+k+'.jpg'),quality=94)
+        name=k+('_R2' if REVEAL else '')
+        sheet.save(path/('check'+name+'.jpg'),quality=94)
         if '--movies' not in sys.argv:continue
-        out=path/('16'+k+'.mp4')
+        out=path/('16'+name+'.mp4')
         if out.exists():raise FileExistsError(out)
         enc=sp.Popen([os.getenv('FFMPEG','ffmpeg'),'-v','error','-n','-f','rawvideo','-pix_fmt','rgb24','-s','540x960','-r','24','-i','pipe:0','-an','-c:v','libx264','-crf','16','-pix_fmt','yuv420p','-movflags','faststart',str(out)],stdin=sp.PIPE)
         for i in range(336):enc.stdin.write(frame(k,i).tobytes())
