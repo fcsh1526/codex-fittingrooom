@@ -1,0 +1,13 @@
+# 16B《再跳一次》｜M01 俏麗版首幀 v6
+
+使用者看過 [M04 v5](OPENING_V5.md) 後，希望這支改用更年輕、俏麗的模特兒。導演選 M01 試一張，柔和臉頰、短髮甩動及忍不住笑的瞬間配合邀舞。這是單片選角候選，未核定換角，未改其他片或角色設定。保留 M04 舊版，未送 Grok 或交付。
+
+以 M01_start_v4_face.png 及 M01_start_v4_full.png 為角色參考，v5 只作造型、半身取景及雪窗光線參考。本機 `10_automation/runs/2026-W51/generated_images/16/looks/16_M01/reel/16B_M01_reel_opening_v6.png`，941 × 1672，SHA-256 `08EF5DA32B8174895DE0CBB224BF11AEECB63B828F0ECFE498E0A8BA4F8F71D6`。
+
+面部接近正面，雙眼清楚，微露齒笑，髮尾揚起。腰帶入畫，沒有露出台面。視線實際偏畫左，與提示所寫方向不同。若採用，先完成轉身，等手指從右上方伸來才抬眼看右上。需另做 M01 全景和互動，勿混接 M04 人物。保持紅絨近景、同一小金盤及右腳支點，避免再由全景大幅裁近。靜態待使用者目視，動態尚未驗證。
+
+## 生成原文
+
+Photograph a new opening frame for a live-action fashion short. One beautiful natural photograph edge to edge vertical 9:16. Recast the dancer in the scene of image 3 with the specific young adult woman of images 1 and 2. Use image 1 as sole facial likeness reference, image 2 for her frontal features and petite-to-medium natural adult proportions. Keep her true early twenties adult East Asian appearance, soft cheeks, delicate jaw, the same bright warm brown eyes, eyelids, brows, nose, natural lips and fresh skin texture. Hair worn loose as a short dark brown jaw-length bob with her familiar soft near-center part and delicate flyaway strands. Image 3 is strictly the wardrobe, location, crop and light reference. Do not blend the faces.
+Capture a tiny, irresistibly playful moment mid-waltz: she has just caught a friend's eye very slightly to the right of the lens, and looks as though she is about to burst into laughter at a private joke. Her cheeks lift, a quick mischievous smile just showing the edge of her upper teeth, slight lively tilt of her chin. Both eyes wide awake and tack sharp, brows gently lifted. Her face almost fully frontal, body turning on the diagonal, one shoulder leading, both arms lightly extended to dance through the sides of frame. A springy outward flick of her short bob and a sweeping curl of her ivory skirt convey movement. Youthful, candid, lighthearted.
+Match the gorgeous ivory tonal silk jacquard fitted long sleeved dress with small high collar, uninterrupted wide flat black velvet sash at the front waist, bow tied at the back only, tiny stud earrings. Dark evergreen arched window and softly blurred snowy winter street behind her with the same little amber lights. Soft luminous daylight across both eyes, left golden rim-light catching fine strands of moving hair. Natural optical detail, delicate skin texture, vivid clean color, realistic photography. At eye level, camera physically close. Whole head with space above, her face prominent in the upper third. Crop below the belt through the flowing skirt. She seems life-size. Keep floor, miniature props, extra people, text and graphics completely out of view.
