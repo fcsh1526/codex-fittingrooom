@@ -1,0 +1,13 @@
+# 16B《再跳一次》｜M01 首幀 v7
+
+使用者指出 [v6](OPENING_V6.md)「不太像M01」。v6 角色一致性未過，撤下試拍候選。當時我把眼神、笑容與動勢評得太重。前版含另一位模特兒的場景圖，又改變髮型、視線和笑容，無法單獨確定哪項造成差異。
+
+這次只給 M01_start_v4_face.png 和 M01_start_v4_full.png，依臉部定裝角度向外延伸，文字描述環境。保留定裝的低束髮、微張嘴唇和接近正面的視線，轉動感來自碎髮、肩線與裙襬。俏皮表情可留待她看到舞伴再展開。洋裝花紋較明顯，窗格也有改變。髮頂貼近上緣，動態前需補足轉身空間。若選用，後續應統一新造型、窗景，勿直接接舊 M04 鏡頭。
+
+本機 `10_automation/runs/2026-W51/generated_images/16/looks/16_M01/reel/16B_M01_reel_opening_v7.png`，941 × 1672，SHA-256 `C3FE59FA13838CC7E0446733A49CBADE3C1EA190E8481F9856C3827C0452CC50`。靜態待使用者目視，未試拍、交付或發布。
+
+## 生成原文
+
+Edit the FIRST reference portrait by extending the scene around the very same young adult woman into a vertical 9:16 live-action fashion film frame. The first photo is the master. Retain the face of that portrait as faithfully as possible, including her expression, natural asymmetries, skin texture, eye shape and spacing, understated eyelids, straight soft brows, cheek fullness, delicate chin and the precise relaxed contours of her lips. Keep the same gentle near-frontal angle slightly toward screen right, and the same gaze, both clear brown eyes open. Her lips are softly parted as in the reference, the faintest suggestion of a smile just starting. The second photo is a second view of this same woman for body proportions. Preserve the center part, natural dark hair loosely tucked back low at the nape, with wispy tendrils lifting away from her cheeks as she spins. Let the movement be playful, with no change to her facial structure or makeup.
+Reframe to an intimate eye-level medium close-up of her at the start of a waltz, from a little above her whole head down to just below the waist. Face large, in the upper third, beautifully resolved with soft clear light like the first photo. Her head is steady and turned almost toward camera as her shoulders are turning gracefully to screen right. Both arms float outward, forearms continuing out of the two side edges. Dress her in an ivory long-sleeved, tailored, finely woven floral silk jacquard dress with a small high round stand collar, slightly gathered shoulder crowns, fitted bodice, and a wide flat black velvet sash wrapped around her natural waist, tied only at the back. A wave of full ivory skirt catches light along the bottom edge. Tiny stud earrings.
+Behind her a very tall dark forest-green arched window, a softly defocused snowy old city street at dusk with honey-gold festive lights outside. A soft gold rim light from the left catches the wisps of hair and the folds of her dress; her complexion retains its natural neutral daylight color. Spontaneous photographic realism, clear eyes and fine detail, no retouching. She appears life size. No floor or props in view, no other people, no lettering. One edge-to-edge portrait, native vertical 9:16.
