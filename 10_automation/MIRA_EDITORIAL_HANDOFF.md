@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/18 雙案續作｜使用者偏好 16A，指定兩案都做。[16A v1、16B v2 寫實首幀](workflow_audits/2026-12-18_bow16/OPENINGS.md)分別待目視確認。B v1 已淘汰。未進動態。
+
 12/18 預演｜[16A 與 16B 導演紀錄及重建程式](workflow_audits/2026-12-18_bow16/README.md)。兩支 14 秒無字靜音分鏡待首看，先看片再讀導演紀錄。與 Dot 的 15 分開。未進寫實生成。
 
 12/17 交接｜[14B 窗邊的紅布 R1](workflow_audits/2026-12-17_dot14/DELIVERY.md)已核准交 Muse 發 IG 一次，W51 檔案齊備，待回報。[Dot 導演練習](workflow_audits/2026-12-17_dot14/DOT_DIRECTING.md)分開驗證提案、依試看修訂與實際拍攝。
