@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/21 試看｜[16B M01 V11 開場光影](workflow_audits/2026-12-18_bow16/LIGHT.md)。使用者認可 V10 後段，指出開場光影不合。僅調整前 1.5 秒，後段及音軌比對一致。看片用 Mira_16B_M01_v11_WindowLight_16s.mp4，未交付。
+
 12/21 試看｜[16B M01 v10 連戲重拍](workflow_audits/2026-12-18_bow16/ENCORE.md)。v9 指尖有接觸但後段跳接，Grok 重拍後 10 秒一鏡到底，看片用 Mira_16B_M01_v10_OneTake_16s_v2.mp4。未交付。
 
 12/18 試看｜[16B M01 v9 指尖邀舞](workflow_audits/2026-12-18_bow16/GAZE.md)。先看右上方指尖再碰觸，用既有原片重組第二圈和謝幕。試看 Mira_16B_M01_v9_Encore_16s_v2.mp4。右腳全程固定仍待驗，未交付。
