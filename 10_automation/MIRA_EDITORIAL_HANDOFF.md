@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/21 試看｜[16B M01 v10 連戲重拍](workflow_audits/2026-12-18_bow16/ENCORE.md)。v9 指尖有接觸但後段跳接，Grok 重拍後 10 秒一鏡到底，看片用 Mira_16B_M01_v10_OneTake_16s_v2.mp4。未交付。
+
 12/18 試看｜[16B M01 v9 指尖邀舞](workflow_audits/2026-12-18_bow16/GAZE.md)。先看右上方指尖再碰觸，用既有原片重組第二圈和謝幕。試看 Mira_16B_M01_v9_Encore_16s_v2.mp4。右腳全程固定仍待驗，未交付。
 
 12/18 試看｜[16B M01 v8 全景與 R4 節奏](workflow_audits/2026-12-18_bow16/M01_V8_TRIAL.md)。使用者核准 v8，Grok 送出一次。看片選 Mira_16B_M01_v8_R4_16s_v2.mp4，保留 M01 近景和 R4 音軌及發條。指尖後側身謝幕，待回饋，未交付。
