@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/21 交付｜[16B《再跳一次》V11](workflow_audits/2026-12-18_bow16/DELIVERY.md) 已獲使用者核准，影片、正文和 Muse 發布指示已放入 [W52](runs/2026-W52/publishing_structure.md) 的私人 Drive 資料夾。查重後發 IG 一次，待回報。下方試看狀態已結束。
+
 12/21 試看｜[16B M01 V11 開場光影](workflow_audits/2026-12-18_bow16/LIGHT.md)。使用者認可 V10 後段，指出開場光影不合。僅調整前 1.5 秒，後段及音軌比對一致。看片用 Mira_16B_M01_v11_WindowLight_16s.mp4，未交付。
 
 12/21 試看｜[16B M01 v10 連戲重拍](workflow_audits/2026-12-18_bow16/ENCORE.md)。v9 指尖有接觸但後段跳接，Grok 重拍後 10 秒一鏡到底，看片用 Mira_16B_M01_v10_OneTake_16s_v2.mp4。未交付。
