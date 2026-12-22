@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "plan_id": "rain01-crouch-R1",
+  "status": "draft",
+  "path_base": "project",
+  "weeks": {
+    "source": [],
+    "content": null,
+    "delivery": null
+  },
+  "editorial": {
+    "audience": "靜音直式短片觀眾",
+    "takeaway": "她把傘讓給狗，第二次學會拿雨帽防牠。",
+    "visual_theme": "藍綠街角、紅傘、黃雨帽、甩耳的棕白狗",
+    "selection_rationale": "對照同一個甩耳預兆。蹲低讓耳朵、臉、帽繩在同框內互有因果。"
+  },
+  "presentation": {
+    "layout_id": "single_sequential",
+    "recipe_id": "everyday_sequence"
+  },
+  "models": [
+    {
+      "id": "M01",
+      "identity_asset_ids": []
+    }
+  ],
+  "looks": [
+    {
+      "id": "rain",
+      "model_id": "M01",
+      "wardrobe_summary": "黃抽繩雨衣、深藍長褲、紅雨靴、紅傘",
+      "source_asset_ids": []
+    }
+  ],
+  "film": {
+    "fps": 24,
+    "frame_count": 300,
+    "duration_seconds": 12.5,
+    "aspect_ratio": "9:16",
+    "native_speed": true,
+    "baked_text": false
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "frames": [
+        0,
+        30
+      ],
+      "clothing_purpose": "靴尖和濕狗並置，建立距離。",
+      "clear_read_intervals": [
+        [
+          0,
+          30
+        ]
+      ],
+      "look_ids": [
+        "rain"
+      ],
+      "storyboard_asset_id": null,
+      "previs_asset_id": "r1",
+      "input_asset_ids": [],
+      "scene_reference_asset_ids": [],
+      "space_mode": "independent"
+    },
+    {
+      "id": "S02",
+      "frames": [
+        30,
+        300
+      ],
+      "clothing_purpose": "看全身輪廓、雨帽戴上、下蹲挪傘及收繩擋水。",
+      "clear_read_intervals": [
+        [
+          30,
+          52
+        ],
+        [
+          100,
+          126
+        ],
+        [
+          198,
+          219
+        ],
+        [
+          240,
+          273
+        ]
+      ],
+      "look_ids": [
+        "rain"
+      ],
+      "storyboard_asset_id": null,
+      "previs_asset_id": "r1",
+      "input_asset_ids": [],
+      "scene_reference_asset_ids": [],
+      "space_mode": "independent"
+    }
+  ],
+  "transitions": [
+    {
+      "from_shot": "S01",
+      "to_shot": "S02",
+      "frames": [
+        30,
+        30
+      ],
+      "overlap_frames": 0,
+      "method": "cut"
+    }
+  ],
+  "space": null,
+  "shared_space_asset_id": null,
+  "assets": [
+    {
+      "id": "r1",
+      "kind": "previs",
+      "path": "tmp/mira-rain22/Mira_Rain_01_R1.mp4",
+      "sha256": "39d81d99e3d0b04b7ca8e1bbbc97d4c579bb0f5bac0c4cc3aa233f1c1147a506"
+    }
+  ],
+  "approvals": [],
+  "missing_assets": [
+    "本輪只交動態預演。待首看意見，寫實試拍前另核 M01 身分參考、服裝及兩個景別的核准圖。"
+  ]
+}
