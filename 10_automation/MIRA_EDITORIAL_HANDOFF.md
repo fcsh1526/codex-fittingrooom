@@ -1,6 +1,6 @@
 # Mira 跨週編輯交接
 
-12/22 首幀｜[黃雨衣與小狗 R1](workflow_audits/2026-12-22_rain/README.md) 使用者看過後認為更有趣。[M01 人物首幀 A1](workflow_audits/2026-12-22_rain/A1.md) 待看圖確認，右手持傘。尚未寫實試拍。
+12/22 試拍｜[黃雨衣與小狗 R1](workflow_audits/2026-12-22_rain/README.md) 使用者認為較有趣，核准 [M01 A1](workflow_audits/2026-12-22_rain/A1.md) 試拍。[Grok G1](workflow_audits/2026-12-22_rain/G1.md) 15 秒，蹲姿、甩耳、貼臉可見，收帽未成。待看試片。
 
 12/22 驗收｜[Dot 黃雨衣、15A、15B 原檔對照](workflow_audits/2026-12-22_dot15/AUDIT.md)。已核對 Drive 封存，三案有完整預演及單次短測。黃雨衣先驗潑水距離，15A 要同框看到盒子如何通過，15B 先驗紙角接領片。下方待查原檔狀態已結束，未重製或發布。
 
