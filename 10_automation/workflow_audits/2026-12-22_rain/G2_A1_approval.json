@@ -1,0 +1,10 @@
+{
+  "actor": "user",
+  "decision": "approved",
+  "scope": "still",
+  "target_sha256": "7a36c77f296b285794fe797a31491a65461a618d65c261173a9d61873263a36a",
+  "quote": "可以",
+  "recorded_at": "2026-12-24",
+  "source": "G2_A1.md 末次蹲姿近景確認",
+  "purpose": "僅這張 M01 G2 A1 蹲姿近景進 Grok 試拍 6 秒，未核准成片或發布。"
+}
