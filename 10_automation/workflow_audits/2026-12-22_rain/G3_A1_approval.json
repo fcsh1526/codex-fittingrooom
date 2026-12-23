@@ -1,0 +1,10 @@
+{
+  "actor": "user",
+  "decision": "approved",
+  "scope": "still",
+  "target_sha256": "5f3b7f1e2f8bbc0d343734a62eb74b6bad73bf8d05e56d7ac8f9e1791321db27",
+  "quote": "這張可以，繼續用Grok試拍G3",
+  "recorded_at": "2026-12-24",
+  "source": "G3_A1.md 濕臉反應首幀確認",
+  "purpose": "以這張 M01 G3 A1 濕臉首幀進 Grok 試拍反應鏡，未核准成片或發布。"
+}
