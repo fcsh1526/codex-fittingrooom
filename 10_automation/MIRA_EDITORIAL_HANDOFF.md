@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/24 改剪｜[黃雨衣 G1c](workflow_audits/2026-12-22_rain/G1c.md)。G1b 仍被讀成眼睛噴水。改取 G1 的狗耳特寫與閉眼反應，刪除原片錯向水柱。14.25 秒待試看，第二次收帽未解決。
+
 12/23 修正｜[黃雨衣 G1b](workflow_audits/2026-12-22_rain/G1b.md)。使用者發現第一次水花像從眼角噴出。已局部修正，另出半速對照，待試看。第二次收帽仍未解決。
 
 12/22 試拍｜[黃雨衣與小狗 R1](workflow_audits/2026-12-22_rain/README.md) 使用者認為較有趣，核准 [M01 A1](workflow_audits/2026-12-22_rain/A1.md) 試拍。[Grok G1](workflow_audits/2026-12-22_rain/G1.md) 15 秒，蹲姿、甩耳、貼臉可見，收帽未成。待看試片。
