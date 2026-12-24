@@ -8,6 +8,12 @@
 2. **Google Drive** 使用 [800.Codex IG](https://drive.google.com/drive/folders/1hFZQo0CI6noDgrawSnx9xqtq6RVO3DH_) 下的內容週資料夾，按企劃所屬週歸檔。先查既有資料夾 ID，避免以今天的週次另開重複資料夾。成片 MP4 配一份 Google 文件。私人備援、試片、生成任務與發片交付分開存放。GitHub 的連結不會授予 Drive 權限。
 3. **Muse → Instagram**。Muse 可以從 Drive 取用指定的影片與文案，自行在已授權的 IG 帳號發布，無須另派或等待其他發布代理。執行前確認當前環境能操作目標帳號，核對逐片發布指示、暫緩事項、已發布內容及既有排程。僅有檔案或舊紀錄缺回執，無法證明尚未發過。
 
+## 2026-W52｜給 Muse 的發布交接
+
+12/25 使用者確認 **《黃雨衣與小狗》G5b 17 秒無聲版**，請 Muse 先查 @mira.fitroom.ai 已發與排程，無同片再發布一次。見 [Muse 指示](https://docs.google.com/document/d/1wZUxRlK3zKdWFFGnhJpdli9pPN2ckGcR1Cr_bkcSWDs/edit?usp=drivesdk)、[正式影片](https://drive.google.com/file/d/1QISzh75DlGBJTO7C1bz1gsWl-_YzxZqt/view?usp=drivesdk)、[IG 正文](https://docs.google.com/document/d/1QTU1W904c-t7GGaOxLcGHkxjhm3New5-TR2MM4BTZ18/edit?usp=drivesdk)及[交付收據](workflow_audits/2026-12-22_rain/DELIVERY.md)。保留無聲，待回報貼文網址或排程時間。
+
+12/21 [16B《再跳一次》V11](workflow_audits/2026-12-18_bow16/DELIVERY.md) 依原收據另案核對。
+
 ## 2026-W51｜給 Muse 的發布交接
 
 12/17 使用者指定 **14B《窗邊的紅布》窗台重拍 R1** 交接發 IG。請 Muse 在 @mira.fitroom.ai 確認無重複貼文與排程後發布一次。見 [Muse 指示](https://docs.google.com/document/d/1AZUvD_pQ36KfiuiJLoV4LphuZeC2T8wSd5OMrAjU7Pg/edit?usp=drivesdk)、[正式影片](https://drive.google.com/file/d/1e-9BNxmEE-cIDImFgDJ3swIedqlxzc1L/view?usp=drivesdk)、[IG 正文](https://docs.google.com/document/d/1XOpTHp91CXEj4_uLjYphJQeXbuaMdpAKlxWKmciMZOo/edit?usp=drivesdk)及[交付收據](workflow_audits/2026-12-17_dot14/DELIVERY.md)。已完成 Drive 交接，接手及發文待回報。

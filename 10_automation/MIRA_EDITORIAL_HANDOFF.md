@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/25 交付｜[《黃雨衣與小狗》G5b](workflow_audits/2026-12-22_rain/DELIVERY.md) 17 秒無聲完整版已接受。影片、IG 文案與 [Muse 發布單](https://docs.google.com/document/d/1wZUxRlK3zKdWFFGnhJpdli9pPN2ckGcR1Cr_bkcSWDs/edit?usp=drivesdk) 已放入私人 W52，待接手及發布回執。
+
 12/25 修接點｜[黃雨衣 G5b](workflow_audits/2026-12-22_rain/G5b.md)。依 G5 回饋取消 4.29 秒的突然放大，逐步轉慢，閉眼切特寫、睜眼回兩者同框。17 秒全片與 3～7 秒並排對照待試看。
 
 12/24 修訂｜[黃雨衣 G5 17 秒](workflow_audits/2026-12-22_rain/G5.md)。回應 G4 前段表情過早誇張、缺少水飛到臉上的畫面。改用低頭與紅靴開場，首波濺水在同鏡慢放合成。暫接 B 後段，待試看，未交付。
