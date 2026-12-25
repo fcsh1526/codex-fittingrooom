@@ -1,0 +1,47 @@
+{
+  "id": "17A-local-r2",
+  "marks": [
+    {
+      "key": "tap",
+      "frame": 23,
+      "shot": "A1",
+      "visible": "腳尖著地，鞋緣下亮起四趾。"
+    },
+    {
+      "key": "lift",
+      "frame": 98,
+      "shot": "A1",
+      "visible": "人物與地上整個金印同框。"
+    },
+    {
+      "key": "cover",
+      "frame": 142,
+      "shot": "A1",
+      "visible": "地上無第二個印，兩鞋都有豹紋。"
+    },
+    {
+      "key": "touch",
+      "frame": 201,
+      "shot": "A1",
+      "visible": "伸爪接觸，斑紋沿前腿移向背部。"
+    },
+    {
+      "key": "after",
+      "frame": 243,
+      "shot": "A1",
+      "visible": "貓收爪，背部和額頭有斑點，右側鞋只剩蝴蝶結。"
+    },
+    {
+      "key": "response",
+      "frame": 275,
+      "shot": "A2",
+      "visible": "近景手抬至嘴角。"
+    },
+    {
+      "key": "pair",
+      "frame": 332,
+      "shot": "A3",
+      "visible": "鞋面一花一素，貓咪回望。"
+    }
+  ]
+}

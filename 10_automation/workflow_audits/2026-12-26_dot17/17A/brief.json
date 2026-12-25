@@ -1,0 +1,42 @@
+{
+  "id": "17A-local-r2",
+  "question": "第一腳留下什麼，最後是哪一位穿走豹紋？",
+  "misread": "地板自己亮，貓從入場就有斑紋。",
+  "beats": [
+    {
+      "key": "tap",
+      "see": "雙鞋都仍有花紋，鞋踩下才亮。",
+      "link": "start"
+    },
+    {
+      "key": "lift",
+      "see": "抬鞋後才讀出掌形，留著等人物看見。",
+      "link": "same"
+    },
+    {
+      "key": "cover",
+      "see": "原腳復位蓋印，接觸後印消失。",
+      "link": "same"
+    },
+    {
+      "key": "touch",
+      "see": "黑貓觸鞋，花紋從鞋離開。",
+      "link": "same"
+    },
+    {
+      "key": "after",
+      "see": "貓身有豹紋，接觸的那一隻鞋變素黑。",
+      "link": "same"
+    },
+    {
+      "key": "response",
+      "see": "M05 看向鞋與貓才掩嘴笑。",
+      "link": "cut"
+    },
+    {
+      "key": "pair",
+      "see": "兩鞋與貓同框可比較。",
+      "link": "cut"
+    }
+  ]
+}
