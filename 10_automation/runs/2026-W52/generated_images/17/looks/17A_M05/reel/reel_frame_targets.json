@@ -1,0 +1,29 @@
+{
+  "look_id": "17A_M05",
+  "model_profile_id": "M05",
+  "delivery_surface": "reel",
+  "version": "v1",
+  "target": [
+    1080,
+    1920
+  ],
+  "source": [
+    992,
+    1586
+  ],
+  "framing_guides_xywh": {
+    "opening": [
+      279,
+      960,
+      342,
+      608
+    ],
+    "full": [
+      49,
+      1,
+      891,
+      1584
+    ]
+  },
+  "status": "pending_user_visual_review"
+}
