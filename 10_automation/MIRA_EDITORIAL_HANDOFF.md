@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/25 工作流｜[Dot v1.3 導演交接](workflow_audits/2026-12-22_dot15/DOT_V13.md)已補試拍與選案比對、接點定位。15A、15B 等待 Dot 新預演回測。最近接受片仍為 G5b。
+
 12/25 交付｜[《黃雨衣與小狗》G5b](workflow_audits/2026-12-22_rain/DELIVERY.md) 17 秒無聲完整版已接受。影片、IG 文案與 [Muse 發布單](https://docs.google.com/document/d/1wZUxRlK3zKdWFFGnhJpdli9pPN2ckGcR1Cr_bkcSWDs/edit?usp=drivesdk) 已放入私人 W52，待接手及發布回執。
 
 12/25 修接點｜[黃雨衣 G5b](workflow_audits/2026-12-22_rain/G5b.md)。依 G5 回饋取消 4.29 秒的突然放大，逐步轉慢，閉眼切特寫、睜眼回兩者同框。17 秒全片與 3～7 秒並排對照待試看。

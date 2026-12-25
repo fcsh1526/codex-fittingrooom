@@ -1,8 +1,12 @@
-# Dot 開工｜Mira Reel v1.2
+# Dot 開工｜Mira Reel v1.3
+
+先讀[第一筆試拍](guide/first-trial.md)與[六步](guide/six-steps.md)。回測先交 15A、15B 兩支無字靜音預演，導演答案分開。新片沿用同一檢查方法。已交付的 G5b 留作案例，勿重送。下方 14A/B 僅供環境測試。
 
 先回報讀到的包版本、跨週交接最上方的片號與版號、目前步驟、可讀的原片、可否執行 Python 與 FFmpeg。文件、工作區檔案、雲端帳號及 GPU 分開核實。沒有原片就列缺件。不得拿預演當成片，也不要啟動付費任務測連通性。
 
 ## 在雲端先不生成
+
+執行 `python -X utf8 scripts/check.py`，含試拍範圍回歸測試。選案後保留 brief.json，按實際首輪試拍內容另填 trial.json。送出前執行 `python -X utf8 scripts/trial.py brief.json trial.json`。先報漏拍和誤讀風險。LISTED_ONLY 仍需看片。下列無字排查用於已有影像時。
 
 若沒有私人原片，先以 `python scripts/boards14.py trial14 --movies` 重建 14A 和 14B 無聲示意片，再對兩片各跑 `python scripts/qa.py trial14/14A.mp4 --frames 336 --vertical`（第二支替換片名）。需要已安裝 requirements.txt 與 FFmpeg 的工作區。兩片各 540×960、24 fps。只驗證執行、編碼與檢查。此步不涉及登入、真人圖、生成服務或 GPU。
 

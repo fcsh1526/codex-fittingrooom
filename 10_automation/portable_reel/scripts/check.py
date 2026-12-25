@@ -24,6 +24,7 @@ def main():
         require(hashlib.sha256(data).hexdigest()==digest,'Integrity error: '+f)
     for p in ROOT.rglob('*.py'):ast.parse(p.read_text(encoding='utf8'),str(p))
     for p in ROOT.rglob('*.json'):json.loads(p.read_text(encoding='utf8'))
+    subprocess.run([sys.executable,'-B','-X','utf8',str(ROOT/'scripts/test_trial.py')],check=True)
     nb=json.loads((ROOT/'h3/Mira_H3_Colab.ipynb').read_text(encoding='utf8'))
     ctx={}
     with tempfile.TemporaryDirectory(dir=Path.cwd()) as wd:

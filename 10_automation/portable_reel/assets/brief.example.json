@@ -1,0 +1,27 @@
+{
+  "id": "15A-rehearsal-1",
+  "question": "她把包抱到胸前，對方為什麼就能過去了？",
+  "misread": "她在伸手接盒子。",
+  "beats": [
+    {
+      "key": "block",
+      "link": "start",
+      "see": "包和紙盒卡在同一個窄口。"
+    },
+    {
+      "key": "mirror",
+      "link": "same",
+      "see": "兩人往畫面同側讓，又堵住。"
+    },
+    {
+      "key": "lift",
+      "link": "same",
+      "see": "她雙手只抓包，將包收向胸前。"
+    },
+    {
+      "key": "pass",
+      "link": "same",
+      "see": "盒子從包空出的位置整個穿過。"
+    }
+  ]
+}

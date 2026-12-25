@@ -1,4 +1,6 @@
 # Mira Reel｜Dot 雲端接手包
+
+**2026-12-25 · v1.3** 從 [Dot 開工](DOT_START.md) 進入，先看[第一筆試拍與兩案回測](guide/first-trial.md)。新增選案對試拍檢查、連續動作接點定位及[實測紀錄](TESTS.md)。舊版背景如下。
 **2026-12-17 · v1.2** 先讀 [Dot 開工與無字試片檢查](DOT_START.md)。預設原片、預演、粗剪與交片均不加字幕、片頭字卡或解說。IG caption 是貼文正文，獨立存放。切換工具時隨片交接原片與剪輯版的證據。下方為初版基準。
 
 2026-12-15 · v1 · 文件與程式以 Mira main 的 5868d00 為基準。這份包可在具備檔案與終端機的雲端工作區使用。若 Dot 只能讀檔，請先核對素材、做分鏡和寫剪輯表，將需要執行的步驟移交可執行 Python 或 Colab 的環境。先讀[即時製作狀態](https://github.com/fcsh1526/codex-fittingrooom/blob/main/10_automation/MIRA_EDITORIAL_HANDOFF.md)及[發片交接](https://github.com/fcsh1526/codex-fittingrooom/blob/main/10_automation/IG_HANDOFF.md)。

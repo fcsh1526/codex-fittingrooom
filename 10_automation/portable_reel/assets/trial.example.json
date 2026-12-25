@@ -1,0 +1,29 @@
+{
+  "id": "15A-rehearsal-1",
+  "marks": [
+    {
+      "key": "block",
+      "frame": 8,
+      "shot": "A",
+      "visible": "柱子和牆之間，包的右緣對著盒的左角。"
+    },
+    {
+      "key": "mirror",
+      "frame": 34,
+      "shot": "A",
+      "visible": "包和盒一起往左，兩人停住對視。"
+    },
+    {
+      "key": "lift",
+      "frame": 62,
+      "shot": "A",
+      "visible": "包底高過盒頂，手指勾著提把。"
+    },
+    {
+      "key": "pass",
+      "frame": 99,
+      "shot": "A",
+      "visible": "盒子後角越過原包位，兩人回頭笑。"
+    }
+  ]
+}
