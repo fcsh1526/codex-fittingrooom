@@ -1,5 +1,7 @@
 # Mira Current Status
 
+2026-12-26｜[Perplexity W48–W52 與 Dot v1.4](10_automation/workflow_audits/2026-12-26_perplexity_v14/README.md)已補 100 筆草案。17A/B 先做獨立導演預演。單片最新狀態查[跨週交接](10_automation/MIRA_EDITORIAL_HANDOFF.md)。
+
 2026-11-19｜W47 M01 使用者指出第二鏡縮放不佳。[4.67 秒 v3](10_automation/runs/2026-W47/reels/M01/full_edit_v3/M01_W47_v3.mp4) 剪去 greeting 開頭 36 格，直接切入已見雙鞋的全身，採 [36,72) 原速招手至放手，接原並排收尾。已完整解碼並檢視匯出檔 112 格，腳位未朝玻璃移動。待整片回饋。
 
 2026-11-18｜W47 M01 的 9.33 秒 v1 經使用者指出「人物整個撞上玻璃」退件。已重剪 [6.17 秒 v2](10_automation/runs/2026-W47/reels/M01/full_edit_v2/M01_W47_v2.mp4)。開場取 wind [68,102)，全身招手取 greeting [0,72)，在雙腳仍站定、手已放下時接並排。並排左 wind [102,144)，右閉領素材 [16,58)。24 fps 共 148 格，已逐格檢視匯出檔中的身體、腳位、玻璃邊界與接點。此版待使用者觀看。

@@ -1,5 +1,7 @@
 # Mira Canonical Production Workflow
 
+2026-12-26｜v1.4 新 Reel 選案先按[週報接手](portable_reel/guide/trend-intake.md)檢查 Perplexity 最新正式 ISO 週與前四週，核對單品、來源及可見動作。從 portable_reel 目錄執行 `python -B -X utf8 scripts/check.py --live --out research-01`，選案保存 choices.json。離線標記資料截止週，無來源核對先作造型提案。既有核准案不重啟。[五週回補紀錄](workflow_audits/2026-12-26_perplexity_v14/README.md)
+
 2026-12-03｜新片及換模型接手依[六步製作與換手](../11_skills/mira-reel-director/references/six-steps.md)。單片工作表頂端保留當前步驟、證據、權限及下一動作，退回時寫明理由。導演與製作可分工，也可由同一模型接續。最新授權以對應版本收據為準。
 
 2026-12-15｜開放新 Reel 企劃 先依[創意選案與試看](../11_skills/mira-reel-director/references/directing-to-edit.md)比較至少五個不同觀看理由、製作兩支可播放預演，再選劇本與素材。手動案與週簡報共用[導演工作表](../11_skills/mira-reel-director/assets/director-sheet.template.md)。指定單案、局部修剪及既有稿接續最近一次決定。首剪先讓觀眾看片再解說，回填哪一拍值得留下及何處失去期待。[實例與檢驗方式](workflow_audits/2026-12-03_creative/REVIEW.md)

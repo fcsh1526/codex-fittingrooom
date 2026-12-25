@@ -1,6 +1,8 @@
-# Dot 開工｜Mira Reel v1.3
+# Dot 開工｜Mira Reel v1.4
 
-先讀[第一筆試拍](guide/first-trial.md)與[六步](guide/six-steps.md)。回測先交 15A、15B 兩支無字靜音預演，導演答案分開。新片沿用同一檢查方法。已交付的 G5b 留作案例，勿重送。下方 14A/B 僅供環境測試。
+新題先看[週報接手](guide/trend-intake.md)。在包根執行 `python -B -X utf8 scripts/check.py --live --out research-01`，每次改用新輸出目錄。回報查閱日期、LIVE 或 SNAPSHOT、最新研究週和前四期、資料缺口。離線不可聲稱已連線。選案用 choices.json 核對單品與畫面，再按照[六步](guide/six-steps.md)及[第一筆試拍](guide/first-trial.md)。
+
+第 17 支為獨立導演測試。從週報和外部研究自行提五案，選兩案交 17A、17B 可播無字靜音預演，自評與答案分檔。已有提案先查造型依據，保留有效創意。只做研究與預演，不送正式圖、Grok、H3 或發布。15A/B 已交回測，G5b 已交付，勿重開。下方 14A/B 僅供環境測試。
 
 先回報讀到的包版本、跨週交接最上方的片號與版號、目前步驟、可讀的原片、可否執行 Python 與 FFmpeg。文件、工作區檔案、雲端帳號及 GPU 分開核實。沒有原片就列缺件。不得拿預演當成片，也不要啟動付費任務測連通性。
 

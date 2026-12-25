@@ -1,5 +1,7 @@
 # Mira Reel 六步製作與換手
 
+2026-12-26 v1.4｜新題在第 1 步先依[五週研究](../../../10_automation/portable_reel/guide/trend-intake.md)比對 Perplexity 最新正式週與前四週，第 2 步記錄選用理由、研究週與單品 ID，第 3 步看畫面能否證明，第 6 步隨片留存。接續核准案沿用其研究版本。
+
 2026-12-03 試行。每支片維護一份[導演工作表](../assets/director-sheet.template.md)或等效的既有製作紀錄。六步決定先做什麼、憑什麼繼續。六種呈現方法另見[方法庫](../../../09_sops/mira_reel_method_catalog.md)，可自由組合。
 
 ## 每一步留下什麼

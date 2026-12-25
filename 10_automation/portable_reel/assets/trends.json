@@ -1,0 +1,927 @@
+{
+  "as_of": "2026-12-26",
+  "index": "https://mika-lin-weekly.pplx.app/data/index.json",
+  "evidence": "report_links_only",
+  "weeks": [
+    {
+      "week": "2026-W48",
+      "summary": "用一件可穿脫外層、一處秋冬色和一個清楚圖案，完成適合北台灣雨涼天的日常穿搭。",
+      "report": "https://mika-lin-weekly.pplx.app/weeks/2026-W48.html",
+      "csv": "https://mika-lin-weekly.pplx.app/data/2026-W48.csv",
+      "csv_sha256_lf": "697a57c9b12d24ac6a82febf37c1c760d64c3902846600e5d7d5e2e3e16e8dad",
+      "groups": [
+        {
+          "trend": "柔化剪裁配薄層，通勤不必穿厚外套",
+          "references": [
+            {
+              "url": "https://www.vogue.com/article/fall-winter-2026-fashion-trends",
+              "label": "Vogue · 2026-11-09 · Fall/Winter 2026 趨勢"
+            },
+            {
+              "url": "https://www.net-a-porter.com/en-us/porter/article-c99dca08ba956cfc/fashion/art-of-style/fw26-fashion-trends",
+              "label": "NET-A-PORTER · 2026-09-07 · FW26 穿搭趨勢"
+            }
+          ],
+          "items": [
+            {
+              "id": "W48-P001",
+              "clothing_item": "無鋪棉西裝外套、細針織、炭灰直筒褲",
+              "styling_rules": "外套可敞開穿，內搭薄長袖，雨日選止滑鞋。"
+            },
+            {
+              "id": "W48-P002",
+              "clothing_item": "深灰單排扣薄外套、酒紅細針織、黑色直筒褲",
+              "styling_rules": "只留酒紅上衣一處彩色，外套保持敞開。"
+            },
+            {
+              "id": "W48-P003",
+              "clothing_item": "柔肩西裝外套、霧白上衣、深藍直筒丹寧",
+              "styling_rules": "以短褲長和止滑平底鞋處理濕地，不穿拖地褲。"
+            },
+            {
+              "id": "W48-P004",
+              "clothing_item": "霧白細針織、灰棕薄西外、深色直筒長褲",
+              "styling_rules": "上下只用三種中性色，外層作為可穿脫的一層。"
+            }
+          ]
+        },
+        {
+          "trend": "格紋襯衫只留一件，層次不打架",
+          "references": [
+            {
+              "url": "https://www.glamourmagazine.co.uk/article/autumn-winter-2026-fashion-trends-to-know",
+              "label": "Glamour UK · 2026-11-02 · AW26 趨勢穿法"
+            },
+            {
+              "url": "https://www.vogue.com/fall-2026-shopping-list",
+              "label": "Vogue · 2026-10-21 · Fall 2026 Shopping List"
+            }
+          ],
+          "items": [
+            {
+              "id": "W48-P005",
+              "clothing_item": "酒紅細格紋棉襯衫、奶油白長袖、深藍直筒褲",
+              "styling_rules": "格紋只留在外層襯衫，內搭與褲子都選素色。"
+            },
+            {
+              "id": "W48-P006",
+              "clothing_item": "墨綠格紋襯衫、炭灰針織上衣、黑色直筒褲",
+              "styling_rules": "襯衫當輕外層，不再加格紋包或花襪。"
+            },
+            {
+              "id": "W48-P007",
+              "clothing_item": "細格紋長袖襯衫、黑色針織背心、炭灰長褲",
+              "styling_rules": "格紋只露在領口和袖口，其他區域用純色。"
+            },
+            {
+              "id": "W48-P008",
+              "clothing_item": "細格紋棉襯衫、素色長袖上衣、深棕直筒褲",
+              "styling_rules": "溫度下降時加薄防風外套，格紋仍只留一件。"
+            }
+          ]
+        },
+        {
+          "trend": "黑灰穿膩了，用酒紅點一處",
+          "references": [
+            {
+              "url": "https://www.vogue.com/article/fall-2026-color-trends",
+              "label": "Vogue · 2026-08-21 · Fall 2026 色彩趨勢"
+            },
+            {
+              "url": "https://www.net-a-porter.com/en-us/porter/article-c99dca08ba956cfc/fashion/art-of-style/fw26-fashion-trends",
+              "label": "NET-A-PORTER · 2026-09-07 · FW26 穿搭趨勢"
+            }
+          ],
+          "items": [
+            {
+              "id": "W48-P009",
+              "clothing_item": "酒紅細針織、炭灰直筒褲、黑色短外套",
+              "styling_rules": "酒紅只放上衣，鞋包留黑或炭灰。"
+            },
+            {
+              "id": "W48-P010",
+              "clothing_item": "酒紅圓領上衣、深藍直筒丹寧、灰色薄西外",
+              "styling_rules": "衣褲維持基本版型，只讓酒紅成為色彩焦點。"
+            },
+            {
+              "id": "W48-P011",
+              "clothing_item": "酒紅薄針織、黑色中長直裙、黑色平底鞋",
+              "styling_rules": "只用酒紅和黑兩色，配件不再加亮色。"
+            },
+            {
+              "id": "W48-P012",
+              "clothing_item": "酒紅長袖上衣、炭灰寬直筒褲、深棕肩背包",
+              "styling_rules": "酒紅面積限於上身，包鞋用深色低彩度。"
+            }
+          ]
+        },
+        {
+          "trend": "圖案針織配素色下身，視覺不會亂",
+          "references": [
+            {
+              "url": "https://www.vogue.com/fall-2026-shopping-list",
+              "label": "Vogue · 2026-10-21 · Fall 2026 Shopping List"
+            },
+            {
+              "url": "https://www.joor.com/insights/womens-fall-fashion-trend-report",
+              "label": "JOOR · 2026-10-26 · Fall 2026 女裝趨勢報告"
+            }
+          ],
+          "items": [
+            {
+              "id": "W48-P013",
+              "clothing_item": "幾何提花圓領針織、黑色直筒長褲",
+              "styling_rules": "圖案只留在上半身，鞋包都選純色。"
+            },
+            {
+              "id": "W48-P014",
+              "clothing_item": "多色提花短版針織、深藍直筒丹寧",
+              "styling_rules": "短版上衣配純色長褲，不加花圍巾。"
+            },
+            {
+              "id": "W48-P015",
+              "clothing_item": "酒紅白色菱格針織、炭灰中長直裙",
+              "styling_rules": "菱格針織是唯一圖案，裙子維持霧面純色。"
+            },
+            {
+              "id": "W48-P016",
+              "clothing_item": "深藍幾何針織、灰色薄外套、黑色直筒褲",
+              "styling_rules": "冷時加薄外套，室內脫下仍保留完整穿搭。"
+            }
+          ]
+        },
+        {
+          "trend": "暗花上衣配直筒褲，平日也能穿",
+          "references": [
+            {
+              "url": "https://www.thezoereport.com/fashion/fall-2026-fashion-print-trends",
+              "label": "The Zoe Report · 2026-09-18 · Fall 2026 印花趨勢"
+            },
+            {
+              "url": "https://www.vogue.com/article/fall-winter-2026-fashion-trends",
+              "label": "Vogue · 2026-11-09 · Fall/Winter 2026 趨勢"
+            }
+          ],
+          "items": [
+            {
+              "id": "W48-P017",
+              "clothing_item": "墨藍底暗花襯衫、炭灰直筒西裝褲",
+              "styling_rules": "暗花只留在襯衫，褲子與鞋包維持素面。"
+            },
+            {
+              "id": "W48-P018",
+              "clothing_item": "深底花卉襯衫、黑色中長直裙、薄針織外套",
+              "styling_rules": "花色只出現一件，外套與下身用純色。"
+            },
+            {
+              "id": "W48-P019",
+              "clothing_item": "暗紅花卉長袖上衣、深藍直筒丹寧、深棕短外套",
+              "styling_rules": "以直筒丹寧降低印花的正式感，配件不加亮面。"
+            },
+            {
+              "id": "W48-P020",
+              "clothing_item": "深底小花襯衫、炭灰長褲、黑色薄外套",
+              "styling_rules": "花色尺度選小至中型，其他單品保持純色和霧面。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": "2026-W49",
+      "summary": "透膚疊穿、柔肩西外、提花針織、莓紅配件與深底花卉，皆轉成適合台灣溫差的單一穿搭規則。",
+      "report": "https://mika-lin-weekly.pplx.app/weeks/2026-W49.html",
+      "csv": "https://mika-lin-weekly.pplx.app/data/2026-W49.csv",
+      "csv_sha256_lf": "acd2e411e440a4519e2552b9188d59155e1ef0c2cc5c1d0f16175e2d57015285",
+      "groups": [
+        {
+          "trend": "透膚疊穿配不透內搭，平日也有層次",
+          "references": [
+            {
+              "url": "https://www.vogue.com/article/fall-winter-2026-fashion-trends",
+              "label": "Vogue · 2026-11-09 · Fall/Winter 2026 趨勢整理"
+            },
+            {
+              "url": "https://www.marieclaire.com/fashion/winter-fashion/resort-2027-winter-fashion-trends/",
+              "label": "Marie Claire · 2026-11-03 · Winter 2026 趨勢整理"
+            }
+          ],
+          "items": [
+            {
+              "id": "W49-P001",
+              "clothing_item": "霧白透膚襯衫、同色不透背心、炭灰直筒西裝褲、黑色平底鞋",
+              "styling_rules": "不透背心完整覆住胸前，透膚只留在襯衫袖子與外層。"
+            },
+            {
+              "id": "W49-P002",
+              "clothing_item": "霧灰薄透長袖上衣、黑色不透背心、深藍直筒丹寧褲、短版薄外套",
+              "styling_rules": "透膚上衣只罩在完整不透背心外，褲子維持單色直筒。"
+            },
+            {
+              "id": "W49-P003",
+              "clothing_item": "米白透膚襯衫、米白不透背心、深棕直筒長褲、炭灰薄針織外套",
+              "styling_rules": "中午單穿兩層上衣，進冷氣房再加薄針織外套。"
+            },
+            {
+              "id": "W49-P004",
+              "clothing_item": "黑色透膚長袖襯衫、黑色不透背心、炭灰中長直裙、黑色平底鞋",
+              "styling_rules": "透膚與內搭同色，裙子選霧面純色，避免再疊加花紋。"
+            }
+          ]
+        },
+        {
+          "trend": "柔肩西外配直筒丹寧，上班不必穿整套",
+          "references": [
+            {
+              "url": "https://www.vogue.com/article/fall-winter-2026-fashion-trends",
+              "label": "Vogue · 2026-11-09 · Fall/Winter 2026 趨勢整理"
+            },
+            {
+              "url": "https://www.vogue.co.uk/article/autumn-winter-2026-fashion-trends",
+              "label": "British Vogue · 2026-11-04 · Autumn/Winter 2026 趨勢整理"
+            }
+          ],
+          "items": [
+            {
+              "id": "W49-P005",
+              "clothing_item": "炭灰柔肩西外、霧白薄針織、深藍直筒丹寧褲、黑色平底鞋",
+              "styling_rules": "西外保留一件正式感，下身改搭深色直筒丹寧。"
+            },
+            {
+              "id": "W49-P006",
+              "clothing_item": "深棕無鋪棉西外、霧白圓領上衣、炭灰直筒西裝褲、黑色平底樂福鞋",
+              "styling_rules": "上身選柔肩單排釦外套，褲子維持直筒，避免上下都過寬。"
+            },
+            {
+              "id": "W49-P007",
+              "clothing_item": "黑色柔肩短西外、酒紅細針織上衣、深藍直筒丹寧褲、黑色平底鞋",
+              "styling_rules": "短西外配直筒丹寧，內搭只用一個深色亮點。"
+            },
+            {
+              "id": "W49-P008",
+              "clothing_item": "淺灰柔肩西外、黑色薄棉上衣、黑色直筒褲、黑色平底鞋",
+              "styling_rules": "只保留柔肩西外作結構，內搭與下身用黑色簡化配色。"
+            }
+          ]
+        },
+        {
+          "trend": "提花針織只留上身，花色不用全身配",
+          "references": [
+            {
+              "url": "https://www.marieclaire.com/fashion/winter-fashion/resort-2027-winter-fashion-trends/",
+              "label": "Marie Claire · 2026-11-03 · Winter 2026 趨勢整理"
+            },
+            {
+              "url": "https://www.whowhatwear.com/fashion/winter/winter-fashion-trends-2026",
+              "label": "Who What Wear · 2026-11-24 · The Only 5 Winter Trends Chic People Are Wearing Right Now"
+            }
+          ],
+          "items": [
+            {
+              "id": "W49-P009",
+              "clothing_item": "酒紅奶油白提花針織、炭灰直筒西裝褲、黑色平底鞋",
+              "styling_rules": "圖案只放在針織上衣，下身只選一個深色。"
+            },
+            {
+              "id": "W49-P010",
+              "clothing_item": "深藍幾何針織上衣、霧白直筒丹寧褲、深棕平底鞋",
+              "styling_rules": "選中小型幾何圖案，配純色丹寧，不再加印花圍巾。"
+            },
+            {
+              "id": "W49-P011",
+              "clothing_item": "奶油白酒紅菱格針織、黑色中長直裙、黑色平底鞋",
+              "styling_rules": "上衣有菱格時，裙子選單色直線條。"
+            },
+            {
+              "id": "W49-P012",
+              "clothing_item": "酒紅提花圓領針織、薄灰開襟外套、深藍直筒丹寧褲、黑色平底鞋",
+              "styling_rules": "早上加薄開襟外套，中午脫下仍保留完整的提花上衣與素色下身。"
+            }
+          ]
+        },
+        {
+          "trend": "莓紅配件點一處，黑灰衣櫃有新色",
+          "references": [
+            {
+              "url": "https://www.whowhatwear.com/fashion/winter/winter-fashion-trends-2026",
+              "label": "Who What Wear · 2026-11-24 · The Only 5 Winter Trends Chic People Are Wearing Right Now"
+            },
+            {
+              "url": "https://www.marieclaire.com/fashion/winter-fashion/resort-2027-winter-fashion-trends/",
+              "label": "Marie Claire · 2026-11-03 · Winter 2026 趨勢整理"
+            }
+          ],
+          "items": [
+            {
+              "id": "W49-P013",
+              "clothing_item": "炭灰細針織上衣、深藍直筒褲、黑色薄外套、莓紅小肩背包",
+              "styling_rules": "衣服只用黑灰深藍，莓紅只出現在一個包款。"
+            },
+            {
+              "id": "W49-P014",
+              "clothing_item": "霧白圓領上衣、炭灰直筒丹寧褲、莓紅小型肩背包、黑色平底鞋",
+              "styling_rules": "以莓紅包作唯一高彩度色塊，衣服保持兩種中性色。"
+            },
+            {
+              "id": "W49-P015",
+              "clothing_item": "黑色薄針織上衣、深棕直筒長褲、莓紅小包、黑色平底鞋",
+              "styling_rules": "莓紅只留在包，深色衣褲不加另一個亮色配件。"
+            },
+            {
+              "id": "W49-P016",
+              "clothing_item": "深藍細針織上衣、黑色直筒丹寧、莓紅肩背包、黑色平底鞋",
+              "styling_rules": "先用衣櫃已有的深色上衣與褲子，只替換一個莓紅配件。"
+            }
+          ]
+        },
+        {
+          "trend": "深底花襯衫配直筒褲，花卉平日也能穿",
+          "references": [
+            {
+              "url": "https://www.vogue.com/article/fall-winter-2026-fashion-trends",
+              "label": "Vogue · 2026-11-09 · Fall/Winter 2026 趨勢整理"
+            },
+            {
+              "url": "https://www.irishtimes.com/life-style/fashion/2026/11/24/10-ways-to-refresh-your-wardrobe-for-winter-2026/",
+              "label": "The Irish Times · 2026-11-24 · 10 ways to refresh your wardrobe for winter 2026"
+            }
+          ],
+          "items": [
+            {
+              "id": "W49-P017",
+              "clothing_item": "墨藍底暗紅花襯衫、炭灰直筒西裝褲、黑色平底鞋",
+              "styling_rules": "花色只留在上衣，下身與鞋包維持素色霧面。"
+            },
+            {
+              "id": "W49-P018",
+              "clothing_item": "暗色花卉長袖上衣、深藍直筒丹寧、深棕平底鞋",
+              "styling_rules": "用深色直筒丹寧降低印花正式感，配件不再加亮面。"
+            },
+            {
+              "id": "W49-P019",
+              "clothing_item": "深底花卉襯衫、炭灰中長直裙、黑色薄針織外套",
+              "styling_rules": "印花只出現在襯衫，裙與外套用素色建立清楚分區。"
+            },
+            {
+              "id": "W49-P020",
+              "clothing_item": "墨藍暗花襯衫、霧白不透背心、深藍直筒丹寧、炭灰薄西外",
+              "styling_rules": "花襯衫敞開當外層，內搭與下身都選純色。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": "2026-W50",
+      "summary": "冬季趨勢不用整套搬進台灣衣櫃：用一件紫色針織、一條微光澤長褲或一個小包，先解決每天出門的搭配問題。",
+      "report": "https://mika-lin-weekly.pplx.app/weeks/2026-W50.html",
+      "csv": "https://mika-lin-weekly.pplx.app/data/2026-W50.csv",
+      "csv_sha256_lf": "66ced54bcfb7dca5a993c2b2c66d5004aed5bd7ebc2aa3d1ba49faf755693dec",
+      "groups": [
+        {
+          "trend": "紫色針織配巧克力棕長褲，冬衣加一個亮點",
+          "references": [
+            {
+              "url": "https://www.independent.co.uk/celebrity-news/clare-chambers-stylists-saoirse-ronan-chanel-bottega-veneta-b3071262.html",
+              "label": "The Independent・秋冬五大色彩趨勢・2026-12-02"
+            },
+            {
+              "url": "https://www.whowhatwear.com/fashion/winter/winter-fashion-trends-2026",
+              "label": "Who What Wear・本季五個冬季趨勢・2026-11-24"
+            }
+          ],
+          "items": [
+            {
+              "id": "W50-P001",
+              "clothing_item": "紫色細針織圓領上衣",
+              "styling_rules": "以紫色上衣配棕色長褲，鞋包不加亮色"
+            },
+            {
+              "id": "W50-P002",
+              "clothing_item": "巧克力棕寬直筒西裝褲",
+              "styling_rules": "上衣紮前片露出腰頭，鞋包維持深色"
+            },
+            {
+              "id": "W50-P003",
+              "clothing_item": "皇家紫短版開襟針織",
+              "styling_rules": "用深藍直筒褲平衡亮紫，只留一件主色"
+            },
+            {
+              "id": "W50-P004",
+              "clothing_item": "紫色針織背心",
+              "styling_rules": "內搭白襯衫配棕色長褲，圖案維持素面"
+            }
+          ]
+        },
+        {
+          "trend": "花樣針織配素色下身，圖案不會太滿",
+          "references": [
+            {
+              "url": "https://www.marieclaire.com/fashion/winter-fashion/the-winter-2026-sweater-trends-defining-the-season/",
+              "label": "Marie Claire・2026 冬季七種針織趨勢・2026-11-26"
+            },
+            {
+              "url": "https://www.whowhatwear.com/fashion/jumpers-sweaters/winter-sweater-trends-2026",
+              "label": "Who What Wear・本季針織趨勢・2026-11-07"
+            }
+          ],
+          "items": [
+            {
+              "id": "W50-P005",
+              "clothing_item": "奶油白底傳統幾何圖樣針織",
+              "styling_rules": "圖樣只留上身，下身穿深色直筒褲"
+            },
+            {
+              "id": "W50-P006",
+              "clothing_item": "酒紅與奶油白菱格針織",
+              "styling_rules": "內搭白襯衫，避免再加格紋裙或印花包"
+            },
+            {
+              "id": "W50-P007",
+              "clothing_item": "傳統幾何圖樣針織背心",
+              "styling_rules": "搭白襯衫與深色長褲，暖日可單穿襯衫"
+            },
+            {
+              "id": "W50-P008",
+              "clothing_item": "細針織短袖翻領上衣",
+              "styling_rules": "以小面積學院風條紋配素色下身"
+            }
+          ]
+        },
+        {
+          "trend": "微光澤長褲配霧面針織，白天晚餐都能穿",
+          "references": [
+            {
+              "url": "https://www.instyle.com/nyc-cool-girl-winter-trends-2026-12166015",
+              "label": "InStyle・紐約冬季五種穿搭趨勢・2026-11-28"
+            },
+            {
+              "url": "https://www.tmcnet.com/usubmit/-faux-fur-sat-and-statement-prints-shaping-december-/2026/12/03/10491009.htm",
+              "label": "LTK December Most Loved・光澤長褲與針織・2026-12-03"
+            }
+          ],
+          "items": [
+            {
+              "id": "W50-P009",
+              "clothing_item": "深咖啡微光澤直筒長褲",
+              "styling_rules": "微光澤下身配霧面針織，不加亮片"
+            },
+            {
+              "id": "W50-P010",
+              "clothing_item": "黑色塔夫綢寬直筒褲",
+              "styling_rules": "上身選柔軟薄針織，控制褲管份量"
+            },
+            {
+              "id": "W50-P011",
+              "clothing_item": "莓果紅光澤長褲",
+              "styling_rules": "紅色只放下身，上身穿炭灰素針織"
+            },
+            {
+              "id": "W50-P012",
+              "clothing_item": "霧面針織短袖上衣",
+              "styling_rules": "搭一件光澤長褲，暖日不必加外套"
+            }
+          ]
+        },
+        {
+          "trend": "斑點印花放在小包，日常不必整身換風格",
+          "references": [
+            {
+              "url": "https://www.glamourmagazine.co.uk/article/pony-hair-animal-print-fashion",
+              "label": "Glamour UK・馬毛感與動物紋配件・2026-12-03"
+            },
+            {
+              "url": "https://www.whowhatwear.com/fashion/shopping/what-to-buy-in-december-2026",
+              "label": "Who What Wear・十二月值得留意的十件單品・2026-12-02"
+            }
+          ],
+          "items": [
+            {
+              "id": "W50-P013",
+              "clothing_item": "黑白斑點迷你肩背包",
+              "styling_rules": "印花只留在包款，服裝用純色"
+            },
+            {
+              "id": "W50-P014",
+              "clothing_item": "棕黑細斑點小型托特包",
+              "styling_rules": "用一件斑點小包替換素色包，其餘不變"
+            },
+            {
+              "id": "W50-P015",
+              "clothing_item": "斑點印花平底鞋",
+              "styling_rules": "鞋為唯一印花，褲管露出鞋面"
+            },
+            {
+              "id": "W50-P016",
+              "clothing_item": "黑白小型印花肩背包",
+              "styling_rules": "用簡單黑灰搭配，讓小面積印花清楚可見"
+            }
+          ]
+        },
+        {
+          "trend": "仿毛圍巾只留一處，外套照穿平日款",
+          "references": [
+            {
+              "url": "https://www.whowhatwear.com/fashion/trends/faux-fur-fashion-trend-2026",
+              "label": "Who What Wear・仿毛穿搭趨勢・2026-12-03"
+            },
+            {
+              "url": "https://www.elle.com/fashion/shopping/a74577875/winter-2026-2027-coat-trends/",
+              "label": "ELLE・2026 冬季外套五種趨勢・2026-12-04"
+            }
+          ],
+          "items": [
+            {
+              "id": "W50-P017",
+              "clothing_item": "奶油白仿毛短圍巾",
+              "styling_rules": "毛感只出現在頸部，外套選薄款"
+            },
+            {
+              "id": "W50-P018",
+              "clothing_item": "深咖啡毛絨窄版披肩",
+              "styling_rules": "外套領口不重疊毛料，暖時取下"
+            },
+            {
+              "id": "W50-P019",
+              "clothing_item": "灰棕色毛感圍巾",
+              "styling_rules": "只在降溫日加上，日間暖時收進包"
+            },
+            {
+              "id": "W50-P020",
+              "clothing_item": "可收納輕量鋪棉外套",
+              "styling_rules": "搭薄針織與直筒褲，避免厚外套疊厚外套"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": "2026-W51",
+      "summary": "北部冷雨、週末降溫，南部白天仍暖；用短外套、燈芯絨與一件小亮點，照所在地氣溫調整。",
+      "report": "https://mika-lin-weekly.pplx.app/weeks/2026-W51.html",
+      "csv": "https://mika-lin-weekly.pplx.app/data/2026-W51.csv",
+      "csv_sha256_lf": "0d4cce66d861b04edd30655da7b402fc11d82f046f70c75c0033d92d445f34ba",
+      "groups": [
+        {
+          "trend": "燈芯絨直筒褲配薄針織，冷天換下牛仔褲",
+          "references": [
+            {
+              "url": "https://www.whowhatwear.com/fashion/pants-trousers/best-cord-trousers-2026",
+              "label": "Who What Wear・The Best Cord Trousers for Women in Winter 2026・2026-12-09"
+            },
+            {
+              "url": "https://www.marieclaire.com/fashion/winter-fashion/under-350-winter-fashion-finds-december-2026/",
+              "label": "Marie Claire・30 Chic Winter Fashion Finds Under $350・2026-12-11"
+            }
+          ],
+          "items": [
+            {
+              "id": "W51-P001",
+              "clothing_item": "深棕中細條燈芯絨寬直筒褲",
+              "styling_rules": "粗紋理只留在褲子，上身用平滑針織，鞋包採深色素面。"
+            },
+            {
+              "id": "W51-P002",
+              "clothing_item": "奶油白中細條燈芯絨直筒褲",
+              "styling_rules": "淺色褲配炭灰素色針織，腰線清楚，配件不加圖案。"
+            },
+            {
+              "id": "W51-P003",
+              "clothing_item": "橄欖綠中細條燈芯絨九分褲",
+              "styling_rules": "九分褲配白色長袖上衣與黑鞋，避免上下身同時寬大。"
+            },
+            {
+              "id": "W51-P004",
+              "clothing_item": "深藍細條燈芯絨微喇長褲",
+              "styling_rules": "微喇褲配短版上衣，外層選無厚鋪棉款。"
+            }
+          ]
+        },
+        {
+          "trend": "短外套疊薄針織與白上衣，出門溫差好調整",
+          "references": [
+            {
+              "url": "https://www.harpersbazaar.com/fashion/trends/a74314163/best-winter-outfits/",
+              "label": "Harper's Bazaar・Winter Outfit Ideas That Make Cold-Weather Dressing Easy・2026-12-08"
+            },
+            {
+              "url": "https://www.marieclaire.com/fashion/winter-fashion/under-350-winter-fashion-finds-december-2026/",
+              "label": "Marie Claire・30 Chic Winter Fashion Finds Under $350・2026-12-11"
+            }
+          ],
+          "items": [
+            {
+              "id": "W51-P005",
+              "clothing_item": "燕麥色短版車款外套",
+              "styling_rules": "短外套罩在兩層薄上衣外，室內脫下後保留完整內搭。"
+            },
+            {
+              "id": "W51-P006",
+              "clothing_item": "深藍短版輕毛呢外套",
+              "styling_rules": "外層只選一件短外套，內搭白襯衫與薄針織。"
+            },
+            {
+              "id": "W51-P007",
+              "clothing_item": "灰棕色可雙面穿短外套",
+              "styling_rules": "可雙面外套配單色內搭，避免兩面都搭大圖案。"
+            },
+            {
+              "id": "W51-P008",
+              "clothing_item": "灰棕細格短版外套",
+              "styling_rules": "細格只出現在外套，其餘服裝維持純色。"
+            }
+          ]
+        },
+        {
+          "trend": "微光澤長褲搭霧面針織，白天晚餐都能接",
+          "references": [
+            {
+              "url": "https://www.marieclaire.com/fashion/winter-fashion/taffeta-pants-trend/",
+              "label": "Marie Claire・Sorry, Jeans—I'm Wearing Taffeta Pants Well Into 2027・2026-12-04"
+            },
+            {
+              "url": "https://www.cosmopolitan.com/style-beauty/fashion/a74604306/satin-outfit-ideas-winter/",
+              "label": "Cosmopolitan・These Satin Outfit Ideas Make Cold-Weather Dressing Feel Instantly More Luxe・2026-12-07"
+            }
+          ],
+          "items": [
+            {
+              "id": "W51-P009",
+              "clothing_item": "黑色微光澤直筒長褲",
+              "styling_rules": "只讓褲子反光，上身與外套用霧面材質。"
+            },
+            {
+              "id": "W51-P010",
+              "clothing_item": "香檳米塔夫綢寬褲",
+              "styling_rules": "淺色光澤褲配素白針織與深棕鞋包。"
+            },
+            {
+              "id": "W51-P011",
+              "clothing_item": "深海軍藍緞面寬直筒褲",
+              "styling_rules": "深藍緞面褲配灰色霧面上衣，鞋包不再加金屬光。"
+            },
+            {
+              "id": "W51-P012",
+              "clothing_item": "黑色微光澤錐形長褲",
+              "styling_rules": "錐形褲配略短上衣與低跟平底鞋，避免褲管堆在鞋面。"
+            }
+          ]
+        },
+        {
+          "trend": "紅色絲巾留在領口，黑灰衣櫃多一個重點",
+          "references": [
+            {
+              "url": "https://www.harpersbazaar.com/fashion/trends/a74314163/best-winter-outfits/",
+              "label": "Harper's Bazaar・Winter Outfit Ideas That Make Cold-Weather Dressing Easy・2026-12-08"
+            },
+            {
+              "url": "https://www.whowhatwear.com/fashion/winter/winter-fashion-trends-2026",
+              "label": "Who What Wear・The Only 5 Winter Trends Chic People Are Wearing Right Now・2026-11-24"
+            }
+          ],
+          "items": [
+            {
+              "id": "W51-P013",
+              "clothing_item": "磚紅色薄絲巾",
+              "styling_rules": "紅色只放領口一處，外套與下身維持深色純色。"
+            },
+            {
+              "id": "W51-P014",
+              "clothing_item": "深紅色細針織上衣",
+              "styling_rules": "紅色只放上衣，襯衫領口與鞋包保留中性色。"
+            },
+            {
+              "id": "W51-P015",
+              "clothing_item": "酒紅色小型肩背包",
+              "styling_rules": "酒紅只留在包款，衣服以黑灰純色延續。"
+            },
+            {
+              "id": "W51-P016",
+              "clothing_item": "磚紅色短版襯衫式外套",
+              "styling_rules": "紅色外層配白上衣與黑褲，不再加入其他亮色。"
+            }
+          ]
+        },
+        {
+          "trend": "單枚胸針別在翻領，基本外套不必換新款",
+          "references": [
+            {
+              "url": "https://www.marieclaire.com/fashion/anatomy-of-a-season-winter-dressing/",
+              "label": "Marie Claire・Winter Dressing Is an Art Form, and These Trends Prove It・2026-11-30"
+            },
+            {
+              "url": "https://facesmag.com/fashion-en/winter-accessories-trends-2026/",
+              "label": "FACES・Winter Accessories 2026/27: Hats Off, Scarves On, Gloves Up・2026-12-02"
+            }
+          ],
+          "items": [
+            {
+              "id": "W51-P017",
+              "clothing_item": "單枚金色花形胸針",
+              "styling_rules": "一枚胸針配素色翻領，耳飾只留小型款。"
+            },
+            {
+              "id": "W51-P018",
+              "clothing_item": "單枚珍珠銀色胸針",
+              "styling_rules": "胸針與上衣同色系，其他配件保持低反光。"
+            },
+            {
+              "id": "W51-P019",
+              "clothing_item": "單枚深紅琺瑯胸針",
+              "styling_rules": "深紅只出現在胸針，避免再加紅色絲巾或包款。"
+            },
+            {
+              "id": "W51-P020",
+              "clothing_item": "單枚霧金葉形胸針",
+              "styling_rules": "葉形胸針配簡潔領型，避免與圖案針織重疊。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": "2026-W52",
+      "summary": "寬鬆丹寧、中薄刷毛、深梅紫、動物紋鞋與節慶絨面，轉成符合台灣溫差的可照穿規則。",
+      "report": "https://mika-lin-weekly.pplx.app/weeks/2026-W52.html",
+      "csv": "https://mika-lin-weekly.pplx.app/data/2026-W52.csv",
+      "csv_sha256_lf": "dacaddb0bd1961cd88eb5644eaa917d3bf36d58a353c226d6bd7d1a5bb567839",
+      "groups": [
+        {
+          "trend": "寬鬆直筒丹寧配合身上衣，褲量感就不壓身",
+          "references": [
+            {
+              "url": "https://www.elle.com/fashion/shopping/a74642831/2027-denim-trends/",
+              "label": "ELLE · 2026-12-14 · The Biggest 2027 Denim Trends Are a Mix of Nostalgia and Fresh Shapes"
+            },
+            {
+              "url": "https://www.whowhatwear.com/fashion/trends/loose-jeans-outfit-ideas-2027",
+              "label": "Who What Wear · 2026-12-11 · Before You Try This Growing Denim Trend, Check Out How It Girls Wear It First"
+            }
+          ],
+          "items": [
+            {
+              "id": "W52-P001",
+              "clothing_item": "深靛藍高腰寬直筒丹寧褲",
+              "styling_rules": "深靛藍寬直筒褲搭奶油白合身羅紋上衣並紮入前襬，外加炭灰短西外，配黑樂福鞋與深棕小包。"
+            },
+            {
+              "id": "W52-P002",
+              "clothing_item": "中藍色寬鬆直筒牛仔褲",
+              "styling_rules": "中藍直筒牛仔褲搭霧白合身長袖上衣，外加深棕薄開襟外套，配黑色平底鞋與小型肩背包。"
+            },
+            {
+              "id": "W52-P003",
+              "clothing_item": "黑藍色寬鬆直筒丹寧褲",
+              "styling_rules": "黑藍直筒丹寧配淺灰合身薄針織與黑色短版外套，鞋包維持黑色，腰帶只留一條細款。"
+            },
+            {
+              "id": "W52-P004",
+              "clothing_item": "深灰色鬆量直筒牛仔褲",
+              "styling_rules": "深灰直筒牛仔褲配莓紫合身針織上衣與黑色薄短外套，搭黑色皮鞋和深色小包。"
+            }
+          ]
+        },
+        {
+          "trend": "中薄刷毛外層配薄內搭，室內外都好調整",
+          "references": [
+            {
+              "url": "https://www.instyle.com/editor-loved-fleece-jackets-12236851",
+              "label": "InStyle · 2026-11-04 · So, It Seems Like Everyone Is Searching for Fleece Jackets Right Now"
+            },
+            {
+              "url": "https://www.womenshealthmag.com/style/a74640226/lightweight-winter-coats-2026/",
+              "label": "Women's Health · 2026-12-15 · An El Niño Winter Calls for a Lighter Coat—These Styles Keep You Cozy Without Overheating"
+            }
+          ],
+          "items": [
+            {
+              "id": "W52-P005",
+              "clothing_item": "燕麥色中薄立領刷毛外套",
+              "styling_rules": "燕麥色刷毛外套敞開搭霧白薄長袖與深藍直筒褲，配深色橡膠底鞋和輕量斜背包。"
+            },
+            {
+              "id": "W52-P006",
+              "clothing_item": "深藍半開襟薄刷毛上衣",
+              "styling_rules": "深藍半開襟刷毛配灰白合身長袖與卡其直筒長褲，領口保持敞開，鞋包採深色素面。"
+            },
+            {
+              "id": "W52-P007",
+              "clothing_item": "霧灰短版刷毛拉鍊外套",
+              "styling_rules": "霧灰短版刷毛外套配黑色薄長袖與奶油白直筒褲，外套敞開穿，搭黑色平底鞋與簡約肩包。"
+            },
+            {
+              "id": "W52-P008",
+              "clothing_item": "黑色輕量刷毛背心",
+              "styling_rules": "黑色刷毛背心疊霧白薄長袖與深灰直筒褲，配黑色平底鞋和小型斜背包，避免再加厚圍巾。"
+            }
+          ]
+        },
+        {
+          "trend": "深梅紫針織只加一件，黑灰衣櫃有色彩焦點",
+          "references": [
+            {
+              "url": "https://www.cosmopolitan.com/style-beauty/fashion/a74724282/plum-winter-fashion-trend/",
+              "label": "Cosmopolitan · 2026-12-16 · Plum Is the Moodiest Color Trend Taking Over Winter—Here’s How to Wear It"
+            },
+            {
+              "url": "https://www.independent.co.uk/celebrity-news/clare-chambers-stylists-saoirse-ronan-chanel-bottega-veneta-b3071262.html",
+              "label": "The Independent · 2026-12-02 · 5 colour trends the fashion crowd are wearing this autumn/winter"
+            }
+          ],
+          "items": [
+            {
+              "id": "W52-P009",
+              "clothing_item": "深梅紫細針織圓領上衣",
+              "styling_rules": "深梅紫合身針織搭炭灰直筒西裝褲與黑色薄開襟外套，鞋包都維持黑色。"
+            },
+            {
+              "id": "W52-P010",
+              "clothing_item": "莓紫色薄針織開襟上衣",
+              "styling_rules": "莓紫薄開襟上衣搭霧白圓領內搭與深藍直筒牛仔褲，黑色皮鞋和深棕小包收尾。"
+            },
+            {
+              "id": "W52-P011",
+              "clothing_item": "深紫色合身長袖針織上衣",
+              "styling_rules": "深紫合身針織配黑色直筒長褲與霧灰薄西外，配件只留細銀耳環。"
+            },
+            {
+              "id": "W52-P012",
+              "clothing_item": "深梅紫輕薄圍巾",
+              "styling_rules": "黑色薄針織與深藍直筒丹寧維持中性色，深梅紫窄圍巾只繞一圈，鞋包不再加彩色。"
+            }
+          ]
+        },
+        {
+          "trend": "動物紋平底鞋配素色長褲，印花只留一處",
+          "references": [
+            {
+              "url": "https://www.instyle.com/cool-winter-trends-los-angeles-new-york-12338831",
+              "label": "InStyle · 2026-12-06 · Cool Fashion People in L.A. and NYC Are Already Wearing These 6 Incredibly Chic Winter Trends on Repeat"
+            },
+            {
+              "url": "https://www.elle.com/fashion/shopping/a74679606/2027-fashion-trends/",
+              "label": "ELLE · 2026-12-15 · Zebra Print, Bra Tops, and Jazzed-Up Jeans Are Already Defining 2027 Fashion"
+            }
+          ],
+          "items": [
+            {
+              "id": "W52-P013",
+              "clothing_item": "黑底豹紋低跟芭蕾平底鞋",
+              "styling_rules": "豹紋平底鞋配黑色九分直筒褲、霧白上衣與炭灰薄外套，鞋面保持唯一印花。"
+            },
+            {
+              "id": "W52-P014",
+              "clothing_item": "黑白斑馬紋方頭平底鞋",
+              "styling_rules": "斑馬紋平底鞋搭深藍直筒丹寧與灰色薄針織，外套與包包用黑色素面款。"
+            },
+            {
+              "id": "W52-P015",
+              "clothing_item": "深棕蛇紋樂福平底鞋",
+              "styling_rules": "深棕蛇紋樂福鞋配霧白長袖上衣與炭灰直筒褲，外層和包款維持深色純面。"
+            },
+            {
+              "id": "W52-P016",
+              "clothing_item": "豹紋低筒休閒鞋",
+              "styling_rules": "豹紋低筒鞋搭霧白上衣與黑色直筒長褲，配短版素色外套和黑色斜背包。"
+            }
+          ]
+        },
+        {
+          "trend": "天鵝絨留一件作主角，年末聚餐不必全身亮片",
+          "references": [
+            {
+              "url": "https://www.marieclaire.com/fashion/celebrity-style/black-velvet-holiday-dressing-winter-trend-2026/",
+              "label": "Marie Claire · 2026-12-13 · Step Aside, Sequins—Fashion People Are Dressing for the Holiday Season in Velvet"
+            },
+            {
+              "url": "https://www.glamour.com/story/how-to-style-the-velvet-trend-for-the-holidays-and-beyond",
+              "label": "Glamour · 2026-12-07 · How to Style the Velvet Trend for the Holidays and Beyond"
+            }
+          ],
+          "items": [
+            {
+              "id": "W52-P017",
+              "clothing_item": "黑色天鵝絨中長直筒裙",
+              "styling_rules": "黑色絨面中長裙搭霧白薄針織與無鋪棉短西外，配黑色平底鞋和小型手提包。"
+            },
+            {
+              "id": "W52-P018",
+              "clothing_item": "黑色天鵝絨瑪莉珍平底鞋",
+              "styling_rules": "天鵝絨平底鞋配炭灰直筒長褲與霧白薄上衣，外套選黑色短版素面款。"
+            },
+            {
+              "id": "W52-P019",
+              "clothing_item": "深棕天鵝絨短版外套",
+              "styling_rules": "深棕絨面短外套作唯一亮面感，搭奶油白薄針織與黑色直筒褲，鞋包維持霧面黑。"
+            },
+            {
+              "id": "W52-P020",
+              "clothing_item": "黑色天鵝絨中長裙",
+              "styling_rules": "天鵝絨中長裙搭灰白合身圓領上衣與深紅棕薄外套，配黑色平底鞋及小型素面包。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

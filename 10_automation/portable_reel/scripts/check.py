@@ -1,4 +1,4 @@
-"""Offline check in a trusted copy of the bundle. No GPU or account needed."""
+"""Offline by default. Add --live --out NEW_DIR to check public reports too."""
 import ast, csv, hashlib, json, os, shutil, subprocess, sys, tempfile
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
@@ -18,6 +18,9 @@ def main():
             bad+=int(bool(files) and not correct)
         require(found and not bad,'No matches or mismatched files')
         return
+    args=sys.argv[1:]
+    if args and (len(args)!=3 or args[:2]!=['--live','--out']):
+        raise SystemExit('Usage: check.py [--live --out NEW_DIR | --assets DIR]')
     for l in (ROOT/'SHA256SUMS').read_text(encoding='utf8').splitlines():
         digest,f=l.split('  ',1)
         data=(ROOT/f).read_bytes().replace(b'\r\n',b'\n')
@@ -25,6 +28,10 @@ def main():
     for p in ROOT.rglob('*.py'):ast.parse(p.read_text(encoding='utf8'),str(p))
     for p in ROOT.rglob('*.json'):json.loads(p.read_text(encoding='utf8'))
     subprocess.run([sys.executable,'-B','-X','utf8',str(ROOT/'scripts/test_trial.py')],check=True)
+    subprocess.run([sys.executable,'-B','-X','utf8',str(ROOT/'scripts/test_trends.py')],check=True)
+    snap=subprocess.run([sys.executable,'-B','-X','utf8',str(ROOT/'scripts/trends.py')])
+    require(snap.returncode in (0,3),'Trend snapshot failed')
+    if snap.returncode==3:print('Bundled research is out of date. Check the live index before planning.')
     nb=json.loads((ROOT/'h3/Mira_H3_Colab.ipynb').read_text(encoding='utf8'))
     ctx={}
     with tempfile.TemporaryDirectory(dir=Path.cwd()) as wd:
@@ -49,4 +56,7 @@ def main():
             lib=__import__(name)
             print(name,lib.__version__)
         except ImportError: print(name,'missing (media steps)')
+    if args:
+        sys.stdout.flush()
+        raise SystemExit(subprocess.call([sys.executable,'-B','-X','utf8',str(ROOT/'scripts/trends.py'),*args]))
 if __name__=='__main__':main()

@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/26｜[工作流 v1.4 與五期研究](workflow_audits/2026-12-26_perplexity_v14/README.md)已匯入 W48–W52 共 100 筆。第 17 支採 [Dot v1.4](portable_reel/DOT_START.md)，先查最新一期並對照前四期。研究週與發布週分開。G5b 交付狀態不變。
+
 12/26 回測｜[Dot v1.3 兩案交叉驗收](workflow_audits/2026-12-22_dot15/V13_REVIEW.md)已收到兩支 r2。15A 看得出收包讓路，錯讓仍需加強。15B 紙邊接翻領成立。僅評預演，獨立首看、新題、實拍均待驗。最近接受片仍為 G5b。
 
 12/25 工作流｜[Dot v1.3 導演交接](workflow_audits/2026-12-22_dot15/DOT_V13.md)已補試拍與選案比對、接點定位。15A、15B 等待 Dot 新預演回測。最近接受片仍為 G5b。

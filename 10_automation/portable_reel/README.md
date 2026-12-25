@@ -1,5 +1,7 @@
 # Mira Reel｜Dot 雲端接手包
 
+**2026-12-26 · v1.4** [Dot 開工](DOT_START.md) → [Perplexity 五週研究與單片選用](guide/trend-intake.md) → [六步](guide/six-steps.md)。新題先執行 `python -B -X utf8 scripts/check.py --live --out research-01`。內附 W48–W52 [離線快照](assets/trends.json)。下列舊版紀錄保留供追溯。
+
 **2026-12-25 · v1.3** 從 [Dot 開工](DOT_START.md) 進入，先看[第一筆試拍與兩案回測](guide/first-trial.md)。新增選案對試拍檢查、連續動作接點定位及[實測紀錄](TESTS.md)。舊版背景如下。
 **2026-12-17 · v1.2** 先讀 [Dot 開工與無字試片檢查](DOT_START.md)。預設原片、預演、粗剪與交片均不加字幕、片頭字卡或解說。IG caption 是貼文正文，獨立存放。切換工具時隨片交接原片與剪輯版的證據。下方為初版基準。
 

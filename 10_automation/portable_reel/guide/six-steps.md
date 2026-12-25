@@ -1,5 +1,7 @@
 # Mira Reel 六步製作與換手
 
+v1.4｜第 1 步先讀[最新五期週報](trend-intake.md)，再比較觀看理由。第 2 步用 choices.json 記錄週次、單品與畫面。第 3 步用實際預演核對，第 6 步連回原檔。週報的內容建議供取捨。
+
 v1.3｜第 2 步保存選案必要畫面，第 3 步對照[第一筆試拍](first-trial.md)與預演，第 4 步核對送出內容，第 5 步檢查連續動作接點。第 6 步保留未聽過解說者的原話。
 
 2026-12-03 試行。每支片維護一份[導演工作表](https://github.com/fcsh1526/codex-fittingrooom/blob/5868d002acecda3fb196574d1bf7e53750f74a20/11_skills/mira-reel-director/assets/director-sheet.template.md)或等效的既有製作紀錄。六步決定先做什麼、憑什麼繼續。六種呈現方法另見[方法庫](https://github.com/fcsh1526/codex-fittingrooom/blob/5868d002acecda3fb196574d1bf7e53750f74a20/09_sops/mira_reel_method_catalog.md)，可自由組合。

@@ -1,5 +1,7 @@
 # Mira 雲端製作交接
 
+12/26｜新環境請取 main 完整 [Dot v1.4](portable_reel/DOT_START.md)。新題先查[最新五週](portable_reel/guide/trend-intake.md)，交接研究週、來源及選用紀錄。[W48–W52 匯入與測試](workflow_audits/2026-12-26_perplexity_v14/README.md)。17A/B 僅研究與無字預演，保留獨立選案。
+
 12/26｜[Dot v1.3 回測結果](workflow_audits/2026-12-22_dot15/V13_REVIEW.md)取代下方待交狀態。兩支 r2 已交。後續只需局部驗證 15A 錯讓，15B 保留動作中切點。未授權實拍。
 
 12/25｜Dot 取 main 完整 [v1.3 開工包](portable_reel/DOT_START.md)。[首輪試拍](portable_reel/guide/first-trial.md)先對照選案和實際送拍內容。15A、15B 先做無字預演回測，G5b 已交付，勿重送。[驗證界線與來源](workflow_audits/2026-12-22_dot15/DOT_V13.md)。
