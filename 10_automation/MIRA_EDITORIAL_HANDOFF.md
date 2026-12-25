@@ -1,5 +1,7 @@
 # Mira 跨週編輯交接
 
+12/26 回測｜[Dot v1.3 兩案交叉驗收](workflow_audits/2026-12-22_dot15/V13_REVIEW.md)已收到兩支 r2。15A 看得出收包讓路，錯讓仍需加強。15B 紙邊接翻領成立。僅評預演，獨立首看、新題、實拍均待驗。最近接受片仍為 G5b。
+
 12/25 工作流｜[Dot v1.3 導演交接](workflow_audits/2026-12-22_dot15/DOT_V13.md)已補試拍與選案比對、接點定位。15A、15B 等待 Dot 新預演回測。最近接受片仍為 G5b。
 
 12/25 交付｜[《黃雨衣與小狗》G5b](workflow_audits/2026-12-22_rain/DELIVERY.md) 17 秒無聲完整版已接受。影片、IG 文案與 [Muse 發布單](https://docs.google.com/document/d/1wZUxRlK3zKdWFFGnhJpdli9pPN2ckGcR1Cr_bkcSWDs/edit?usp=drivesdk) 已放入私人 W52，待接手及發布回執。

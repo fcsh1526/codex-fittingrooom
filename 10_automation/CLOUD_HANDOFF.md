@@ -1,5 +1,7 @@
 # Mira 雲端製作交接
 
+12/26｜[Dot v1.3 回測結果](workflow_audits/2026-12-22_dot15/V13_REVIEW.md)取代下方待交狀態。兩支 r2 已交。後續只需局部驗證 15A 錯讓，15B 保留動作中切點。未授權實拍。
+
 12/25｜Dot 取 main 完整 [v1.3 開工包](portable_reel/DOT_START.md)。[首輪試拍](portable_reel/guide/first-trial.md)先對照選案和實際送拍內容。15A、15B 先做無字預演回測，G5b 已交付，勿重送。[驗證界線與來源](workflow_audits/2026-12-22_dot15/DOT_V13.md)。
 
 12/17｜[Dot 導演案例與驗收](workflow_audits/2026-12-17_dot14/DOT_DIRECTING.md)說明如何使用試看回饋改寫場景，先拍尾鏡再做首尾幀拉遠。14B 已交接，學習時勿重送生成。
