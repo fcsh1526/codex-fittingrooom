@@ -1,6 +1,8 @@
 # Mira 跨週編輯交接
 
-17A｜[G7 從碰鞋的爪尖擴散](workflow_audits/2026-12-26_dot17/17A/G7.md)。使用者偏好 G3 的方向感，退回 [G6](workflow_audits/2026-12-26_dot17/17A/G6.md) 整體由暗轉亮的效果。一次連續傳遞，從鞋結經前爪和肩膀到頭、背與尾。20.29 秒待看，未交付或發布。
+12/27 交付｜[17A《豹紋鞋》G7](workflow_audits/2026-12-26_dot17/17A/DELIVERY.md) 20.29 秒完整版已接受。[Muse 發布單](https://docs.google.com/document/d/1LexrdmySpQQKpnBvrY1yRNWKWEROASLa8H3eBmAa0X4/edit?usp=drivesdk)、影片與 IG 文案已放入私人 W52，待 Muse 接手及發布回執。
+
+17A｜[G7 從碰鞋的爪尖擴散](workflow_audits/2026-12-26_dot17/17A/G7.md)。使用者偏好 G3 的方向感，退回 [G6](workflow_audits/2026-12-26_dot17/17A/G6.md) 整體由暗轉亮的效果。獲接受的版本從鞋結經前爪和肩膀連續擴散至頭、背與尾。
 
 12/26｜[17A G3 伸爪、帶走豹紋](workflow_audits/2026-12-26_dot17/17A/G3.md)。使用者接受 G12 A。G3 實拍爪子跨到畫面左鞋，據此保留右鞋花紋，15 秒連剪及 5.67 秒單鏡待看。未發布或交付。
 
