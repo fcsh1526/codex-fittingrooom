@@ -22,5 +22,5 @@
   "role": "first visible M02 after pullback",
   "needs_separate_opening_detail": true,
   "status": "accepted_still",
-  "motion_candidate": {"version":"v2","file":"18A_M02_reel_front_v2.png","source":[941,1672],"status":"pending_user_visual_review"}
+  "motion_candidate": {"version":"v2","file":"18A_M02_reel_front_v2.png","source":[941,1672],"status":"approved_for_G1_trial"}
 }

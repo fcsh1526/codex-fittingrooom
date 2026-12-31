@@ -1,0 +1,32 @@
+{
+  "id": "18A-R1",
+  "question": "包上的風景能取下來嗎？",
+  "misread": "人物看普通帆船印花。",
+  "beats": [
+    {
+      "key": "sea",
+      "see": "白帆與紅旗在波浪上。",
+      "link": "start"
+    },
+    {
+      "key": "bag",
+      "see": "同一艘船連續拉遠後看見藍包縫線與包帶。",
+      "link": "same"
+    },
+    {
+      "key": "notice",
+      "see": "M02 注意藍包。",
+      "link": "same"
+    },
+    {
+      "key": "reach",
+      "see": "右手往桅杆靠近。",
+      "link": "cut"
+    },
+    {
+      "key": "pin",
+      "see": "小船離開包面，落在另一側翻領。",
+      "link": "any"
+    }
+  ]
+}

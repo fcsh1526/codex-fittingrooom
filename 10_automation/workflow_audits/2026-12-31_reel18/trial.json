@@ -1,0 +1,35 @@
+{
+  "id": "18A-R1",
+  "marks": [
+    {
+      "key": "sea",
+      "frame": 6,
+      "shot": "A",
+      "visible": "白帆與紅旗在波浪上。"
+    },
+    {
+      "key": "bag",
+      "frame": 79,
+      "shot": "A",
+      "visible": "同一艘船連續拉遠後看見藍包縫線與包帶。"
+    },
+    {
+      "key": "notice",
+      "frame": 108,
+      "shot": "A",
+      "visible": "M02 注意藍包。"
+    },
+    {
+      "key": "reach",
+      "frame": 133,
+      "shot": "B",
+      "visible": "右手往桅杆靠近。"
+    },
+    {
+      "key": "pin",
+      "frame": 218,
+      "shot": "C",
+      "visible": "小船離開包面，落在另一側翻領。"
+    }
+  ]
+}
