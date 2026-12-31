@@ -1,0 +1,25 @@
+{
+  "look_id": "18A_M02",
+  "model_profile_id": "M02",
+  "delivery_surface": "reel",
+  "version": "v1",
+  "target": [
+    1080,
+    1920
+  ],
+  "source": [
+    941,
+    1672
+  ],
+  "framing_guides_xywh": {
+    "full": [
+      2,
+      4,
+      936,
+      1664
+    ]
+  },
+  "role": "first visible M02 after pullback",
+  "needs_separate_opening_detail": true,
+  "status": "pending_user_visual_review"
+}
