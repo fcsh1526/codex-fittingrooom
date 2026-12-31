@@ -1,6 +1,8 @@
 # Mira 跨週編輯交接
 
-12/31｜18A M02 [正面中景 v2](workflow_audits/2026-12-31_reel18/18A_M02_FRONT_V2.md)、[G1](workflow_audits/2026-12-31_reel18/G1.md)、[G2](workflow_audits/2026-12-31_reel18/G2.md)、[G3 金色胸針](workflow_audits/2026-12-31_reel18/G3.md) 已接受。[G4 低頭笑與胸針輕晃、21.38 秒連剪](workflow_audits/2026-12-31_reel18/G4.md) 待看。Grok 已引用 Mira M02 v3 與 G3 尾格，雙參照限 720p，胸針輕晃由後製補足。W53 發布結構缺檔，未排程。
+12/31 交付｜[18A M02《帆船胸針》G4](workflow_audits/2026-12-31_reel18/DELIVERY.md) 21.38 秒完整連剪已核准。[Muse 發布單](https://docs.google.com/document/d/1-tkbbpyJvcEg9te4pRTQ6NXMjYRgg_Us8pabV0sIAMQ/edit?usp=drivesdk)、影片與文案已放入私人 W53。待 Muse 取件及回報，W53 發布結構缺檔，未指定時段。
+
+18A｜[正面中景 v2](workflow_audits/2026-12-31_reel18/18A_M02_FRONT_V2.md)、[G1](workflow_audits/2026-12-31_reel18/G1.md)、[G2](workflow_audits/2026-12-31_reel18/G2.md)、[G3 金色胸針](workflow_audits/2026-12-31_reel18/G3.md)、[G4 低頭笑與胸針輕晃](workflow_audits/2026-12-31_reel18/G4.md)。Grok 已引用 Mira M02 v3 與 G3 尾格，雙參照限 720p，胸針輕晃由後製補足。
 
 12/27 交付｜[17A《豹紋鞋》G7](workflow_audits/2026-12-26_dot17/17A/DELIVERY.md) 20.29 秒完整版已接受。[Muse 發布單](https://docs.google.com/document/d/1LexrdmySpQQKpnBvrY1yRNWKWEROASLa8H3eBmAa0X4/edit?usp=drivesdk)、影片與 IG 文案已放入私人 W52，待 Muse 接手及發布回執。
 
