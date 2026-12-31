@@ -1,6 +1,6 @@
 # Mira 跨週編輯交接
 
-12/31｜18A M02 [正面中景 v2](workflow_audits/2026-12-31_reel18/18A_M02_FRONT_V2.md) 與 [G1](workflow_audits/2026-12-31_reel18/G1.md) 已接受。[G2 取船與連剪](workflow_audits/2026-12-31_reel18/G2.md) 待看。手捏桅頂，船離水，水紋留在包面。留意船底與包緣重疊、右側肩帶和開場清晰度。尚未拍胸針。W53 發布結構缺檔，未排程。
+12/31｜18A M02 [正面中景 v2](workflow_audits/2026-12-31_reel18/18A_M02_FRONT_V2.md)、[G1](workflow_audits/2026-12-31_reel18/G1.md) 和 [G2 取船與連剪](workflow_audits/2026-12-31_reel18/G2.md) 已接受。[G3 金色胸針與 16.67 秒連剪](workflow_audits/2026-12-31_reel18/G3.md) 待看。留意原片背帶疊影、胸針尺寸、落點及開場清晰度。未拍人物反應。W53 發布結構缺檔，未排程。
 
 12/27 交付｜[17A《豹紋鞋》G7](workflow_audits/2026-12-26_dot17/17A/DELIVERY.md) 20.29 秒完整版已接受。[Muse 發布單](https://docs.google.com/document/d/1LexrdmySpQQKpnBvrY1yRNWKWEROASLa8H3eBmAa0X4/edit?usp=drivesdk)、影片與 IG 文案已放入私人 W52，待 Muse 接手及發布回執。
 
